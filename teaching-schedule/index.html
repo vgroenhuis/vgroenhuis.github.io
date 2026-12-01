@@ -79,6 +79,9 @@ header.page p{margin:0;color:var(--text-2);font-size:14px}
 .act .badge.tc{background-color:var(--tcol);color:var(--t-ink)}
 .act .badge.tc.t-col{background-image:linear-gradient(90deg,var(--t-hc) 50%,var(--t-wc) 50%)}
 .act .badge.tc.t-ins,.act .badge.tc.t-proj{background-image:repeating-linear-gradient(135deg,transparent 0 4px,rgba(255,255,255,.45) 4px 8px)}
+.modmode .chip.tc:not(.mine){background-image:none}
+.modmode .chip.tc.t-col:not(.mine){background-image:linear-gradient(90deg,var(--t-hc) 50%,var(--t-wc) 50%)}
+.modmode .chip.tc.t-ins:not(.mine),.modmode .chip.tc.t-proj:not(.mine){background-image:repeating-linear-gradient(135deg,transparent 0 4px,rgba(255,255,255,.45) 4px 8px)}
 .legend-types{display:flex;gap:4px 12px;flex-wrap:wrap;font-size:12px;color:var(--text-2);width:100%}
 .legend-types .swatch{display:inline-block;width:12px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
 .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:1.5rem}
@@ -244,7 +247,7 @@ td.today{box-shadow:inset 0 0 0 2.5px var(--accent)}
     <button type="button" id="viewList" aria-pressed="false">List</button>
   </div>
   <button class="today" id="jumpToday">Jump to today</button>
-  <div class="legend">
+  <div class="legend" id="legendMain">
     <span><span class="swatch mine"></span><span id="legendMine">You're teaching</span></span>
     <span><span class="swatch other"></span>Other course in module (paler)</span>
   </div>
@@ -304,15 +307,22 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
     acts.forEach(a => { a.mine = !!person.te && a.docent.split(',').map(x => x.trim()).includes(person.te); });
     modules.forEach(m => m.courses.forEach(c => { c.mine = acts.some(a => a.mine && a.code === c.code); }));
   }
+  const MODMODE = !!DATA.moduleMode;
+  const modList = MODMODE ? DATA.moduleMode.modules : [];
+  let curModule = null;
+  if (MODMODE){
+    curModule = modList[0].code;
+    try { const v = localStorage.getItem('te_module'); if (modList.some(m => m.code === v)) curModule = v; } catch(e){}
+  }
   if (GROUP){
     let pi = Math.max(0, persons.findIndex(p => p.name === DATA.defaultPerson));
     try { const j = persons.findIndex(p => p.name === localStorage.getItem('te_person_name')); if (j >= 0) pi = j; } catch(e){}
     setPerson(pi);
   }
 
-  function storageKey(code){ return "te_course_"+code; }
+  function storageKey(code){ return (MODMODE ? "te_mcourse_" : "te_course_") + code; }
   modules.forEach(m => m.courses.forEach(c => {
-    let v = false;
+    let v = MODMODE;
     try {
       const raw = localStorage.getItem(storageKey(c.code));
       if (raw !== null) v = raw === "1";
@@ -326,9 +336,54 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
   }
   const filtersEl = document.getElementById('filters');
   const youLabel = () => GROUP ? '(teaching)' : '(you)';
+  function buildModuleCard(){
+    const m = modules.find(x => x.code === curModule);
+    visibleModules.add(curModule);
+    const card = document.createElement('div');
+    card.className = 'filter-card';
+    const fh = document.createElement('div');
+    fh.className = 'fh';
+    const h3 = document.createElement('h3');
+    h3.textContent = 'Courses in ' + (modList.find(x => x.code === curModule) || {}).label;
+    fh.appendChild(h3);
+    const boxes = [];
+    const selBtn = document.createElement('button');
+    selBtn.className = 'sel';
+    selBtn.type = 'button';
+    selBtn.textContent = 'toggle all';
+    selBtn.addEventListener('click', () => {
+      const allOn = m.courses.every(c => state.checked.has(c.code));
+      m.courses.forEach(c => {
+        if (allOn) state.checked.delete(c.code); else state.checked.add(c.code);
+        try { localStorage.setItem(storageKey(c.code), allOn ? "0" : "1"); } catch(e){}
+      });
+      boxes.forEach(cb => { cb.checked = !allOn; });
+      render();
+    });
+    fh.appendChild(selBtn);
+    card.appendChild(fh);
+    m.courses.forEach(c => {
+      const lab = document.createElement('label');
+      const cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.checked = state.checked.has(c.code);
+      cb.addEventListener('change', () => {
+        if (cb.checked) state.checked.add(c.code); else state.checked.delete(c.code);
+        try { localStorage.setItem(storageKey(c.code), cb.checked ? "1" : "0"); } catch(e){}
+        render();
+      });
+      boxes.push(cb);
+      lab.appendChild(cb);
+      lab.appendChild(document.createTextNode(' ' + c.course));
+      if (abbrHint(c)) lab.insertAdjacentHTML('beforeend', abbrHint(c));
+      card.appendChild(lab);
+    });
+    filtersEl.appendChild(card);
+  }
   function buildFilters(){
   filtersEl.innerHTML = '';
   visibleModules.clear();
+  if (MODMODE){ buildModuleCard(); return; }
   modules.forEach(m => {
     if (GROUP && !m.courses.some(c => c.mine)) return;
     visibleModules.add(m.code);
@@ -558,7 +613,9 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
     hideTip();
     Object.keys(viewBtns).forEach(k => viewBtns[k].setAttribute('aria-pressed', state.view === k));
     document.getElementById('wrap').classList.toggle('wide', state.view === 'acad');
-    const visible = acts.filter(a => (a.mine || (state.checked.has(a.code) && a.modules.some(m => visibleModules.has(m)))) && matchesQuery(a, state.query));
+    const visible = MODMODE
+      ? acts.filter(a => a.modules.includes(curModule) && state.checked.has(a.code) && matchesQuery(a, state.query))
+      : acts.filter(a => (a.mine || (state.checked.has(a.code) && a.modules.some(m => visibleModules.has(m)))) && matchesQuery(a, state.query));
     if (GROUP && !person.n){
       const note = document.createElement('p');
       note.className = 'empty';
@@ -906,6 +963,26 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
       const done = () => { copyBtn.textContent = 'Copied'; setTimeout(() => { copyBtn.textContent = 'Copy link'; }, 2000); };
       const fallback = () => { urlInput.focus(); urlInput.select(); };
       try { navigator.clipboard.writeText(url).then(done, fallback); } catch(e){ fallback(); }
+    });
+  }
+
+  if (MODMODE){
+    document.getElementById('wrap').classList.add('modmode');
+    document.getElementById('legendMain').hidden = true;
+    const pick = document.createElement('div');
+    pick.className = 'person-pick';
+    pick.innerHTML = '<label for="moduleSel">Module</label>';
+    const msel = document.createElement('select');
+    msel.id = 'moduleSel';
+    modList.forEach(m => msel.add(new Option(m.label, m.code)));
+    msel.value = curModule;
+    pick.appendChild(msel);
+    headerEl.appendChild(pick);
+    msel.addEventListener('change', () => {
+      curModule = msel.value;
+      try { localStorage.setItem('te_module', curModule); } catch(e){}
+      buildFilters();
+      render();
     });
   }
 
