@@ -14,6 +14,9 @@
   --border:#e3e1d8; --border-strong:#cfcdc0; --accent:#1d6e5c; --accent-bg:#e1f1eb; --accent-text:#0f4b3d;
   --mine-bg:#fbf6e9; --mine-border:#c9a227; --mine-text:#6b5308;
   --chip:#edeae0; --danger:#b3261e;
+  --t-hc:#8fb0e6; --t-wc:#a9d18e; --t-pr:#fde28a; --t-ex:#d27a78; --t-pres:#bfe5da; --t-proj:#e2b4e2;
+  --t-self:#d9d2f0; --t-info:#ffd6cc; --t-oth:#e4e2da; --t-ink:#1d1d1b; --t-ink2:#3d3c37;
+  --fade:color-mix(in srgb, var(--surface) 55%, transparent);
   --ac-edu:#e4f5f6; --ac-edu-text:#1d3a3c; --ac-exam:#0aa0c8; --ac-hol:#35ae99; --ac-special:#999a1e; --ac-open:#f48fa0;
   --ac-resit:#c0bf74; --ac-msc:#ae80d6; --ac-self:#fbe21d; --ac-line:#3a3936; --ac-weekend:#ffffff;
   --font-display:'Space Grotesk',Inter,system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
@@ -25,6 +28,8 @@
     --border:#39372f; --border-strong:#4a473b; --accent:#5fc4a8; --accent-bg:#1d332d; --accent-text:#9fe3cc;
     --mine-bg:#332b14; --mine-border:#c9a227; --mine-text:#e8cf72;
     --chip:#302e27; --danger:#ff8a80;
+    --t-hc:#3d5585; --t-wc:#4a6b3a; --t-pr:#7a6a26; --t-ex:#8a3f3d; --t-pres:#2f6356; --t-proj:#6e3f6e;
+    --t-self:#4c4570; --t-info:#7a4f46; --t-oth:#45433c; --t-ink:#f2f0ea; --t-ink2:#d6d3c8;
     --ac-edu:#183a3d; --ac-edu-text:#d3eced; --ac-line:#5e5c53; --ac-weekend:#242320;
   }
 }
@@ -34,9 +39,12 @@
   --border:#39372f; --border-strong:#4a473b; --accent:#5fc4a8; --accent-bg:#1d332d; --accent-text:#9fe3cc;
   --mine-bg:#332b14; --mine-border:#c9a227; --mine-text:#e8cf72;
   --chip:#302e27; --danger:#ff8a80;
+  --t-hc:#3d5585; --t-wc:#4a6b3a; --t-pr:#7a6a26; --t-ex:#8a3f3d; --t-pres:#2f6356; --t-proj:#6e3f6e;
+  --t-self:#4c4570; --t-info:#7a4f46; --t-oth:#45433c; --t-ink:#f2f0ea; --t-ink2:#d6d3c8;
   --ac-edu:#183a3d; --ac-edu-text:#d3eced; --ac-line:#5e5c53; --ac-weekend:#242320;
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.5;
   padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px));}
 .wrap{max-width:860px;margin:0 auto;padding-block:1.5rem 4rem;}
@@ -55,8 +63,24 @@ header.page p{margin:0;color:var(--text-2);font-size:14px}
 .toolbar button.today:hover{background:var(--surface-2)}
 .legend{display:flex;gap:1rem;font-size:12px;color:var(--text-2);align-items:center;flex-wrap:wrap}
 .legend .swatch{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
-.swatch.mine{background:var(--mine-border)}
-.swatch.other{background:var(--text-3)}
+.swatch.mine{background:transparent;box-shadow:inset 0 0 0 2px var(--mine-border)}
+.swatch.other{background:var(--t-oth)}
+.t-hc{--tcol:var(--t-hc)} .t-wc{--tcol:var(--t-wc)} .t-col{--tcol:var(--t-hc)} .t-pr{--tcol:var(--t-pr)} .t-ex,.t-ins{--tcol:var(--t-ex)}
+.t-pres{--tcol:var(--t-pres)} .t-proj{--tcol:var(--t-proj)} .t-self{--tcol:var(--t-self)} .t-info{--tcol:var(--t-info)} .t-oth{--tcol:var(--t-oth)}
+.tc,.chip.tc{background-color:var(--tcol)}
+.tc.t-col{background-image:linear-gradient(90deg,var(--t-hc) 50%,var(--t-wc) 50%)}
+.tc.t-ins,.tc.t-proj{background-image:repeating-linear-gradient(135deg,transparent 0 4px,rgba(255,255,255,.45) 4px 8px)}
+.chip.tc:not(.mine){background-image:linear-gradient(var(--fade),var(--fade))}
+.chip.tc.t-col:not(.mine){background-image:linear-gradient(var(--fade),var(--fade)),linear-gradient(90deg,var(--t-hc) 50%,var(--t-wc) 50%)}
+.chip.tc.t-ins:not(.mine),.chip.tc.t-proj:not(.mine){background-image:linear-gradient(var(--fade),var(--fade)),repeating-linear-gradient(135deg,transparent 0 4px,rgba(255,255,255,.45) 4px 8px)}
+.chip.tc.mine{border:1.5px solid var(--mine-border);box-shadow:inset 3px 0 0 var(--mine-border)}
+.chip.tc .cn{color:var(--t-ink)}
+.chip.tc .ct,.chip.tc .cm,.chip.tc .cr{color:var(--t-ink2)}
+.act .badge.tc{background-color:var(--tcol);color:var(--t-ink)}
+.act .badge.tc.t-col{background-image:linear-gradient(90deg,var(--t-hc) 50%,var(--t-wc) 50%)}
+.act .badge.tc.t-ins,.act .badge.tc.t-proj{background-image:repeating-linear-gradient(135deg,transparent 0 4px,rgba(255,255,255,.45) 4px 8px)}
+.legend-types{display:flex;gap:4px 12px;flex-wrap:wrap;font-size:12px;color:var(--text-2);width:100%}
+.legend-types .swatch{display:inline-block;width:12px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
 .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:1.5rem}
 .filter-card{background:var(--surface);border:0.5px solid var(--border);border-radius:12px;padding:12px 14px}
 .filter-card .fh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
@@ -95,8 +119,7 @@ main{display:flex;flex-direction:column;gap:1.75rem}
 .chip:hover{border-color:var(--text-3)}
 .chip:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .chip.mine:hover{border-color:#a3820f}
-.chip.compact{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;padding:2px 4px;background:var(--surface)}
-.chip.compact.mine{background:var(--mine-bg)}
+.chip.compact{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;padding:2px 4px}
 .chip.compact .ct{margin-right:3px}
 .chip.compact .cr{color:var(--text-2)}
 .filter-card .abbr{font-size:11px;color:var(--text-3);margin-left:2px}
@@ -140,7 +163,7 @@ td.we .acell{min-height:30px}
 td.we .adn{align-self:center;color:var(--text-2);font-size:11px}
 td.we.k-open .adn{color:#fff}
 td.today{box-shadow:inset 0 0 0 2.5px var(--accent)}
-.chip.mine{background:var(--mine-bg);border-color:var(--mine-border)}
+.chip.mine{border-color:var(--mine-border)}
 .chip .ct{color:var(--text-2);font-variant-numeric:tabular-nums}
 .chip .cn{color:var(--text);font-weight:500}
 .chip .cm{color:var(--text-2)}
@@ -210,7 +233,7 @@ td.today{box-shadow:inset 0 0 0 2.5px var(--accent)}
 <h2 class="sr-only">Personal teaching schedule across three modules, with filters to show or hide other courses</h2>
 <header class="page">
   <h1>My teaching schedule</h1>
-  <p id="subtitle"><span id="ayLabel">Academic year 2026/2027</span> &middot; Vincent Groenhuis, University of Twente &middot; updated 19 Nov 2026</p>
+  <p id="subtitle"><span id="ayLabel">Academic year 2026/2027</span> &middot; Vincent Groenhuis, University of Twente &middot; updated 30 Nov 2026</p>
 </header>
 
 <div class="toolbar">
@@ -223,7 +246,19 @@ td.today{box-shadow:inset 0 0 0 2.5px var(--accent)}
   <button class="today" id="jumpToday">Jump to today</button>
   <div class="legend">
     <span><span class="swatch mine"></span><span id="legendMine">You're teaching</span></span>
-    <span><span class="swatch other"></span>Other course in module</span>
+    <span><span class="swatch other"></span>Other course in module (paler)</span>
+  </div>
+  <div class="legend-types" aria-label="Colours by activity type">
+    <span><span class="swatch tc t-hc"></span>Hoorcollege</span>
+    <span><span class="swatch tc t-wc"></span>Werkcollege</span>
+    <span><span class="swatch tc t-col"></span>Colstructie</span>
+    <span><span class="swatch tc t-pr"></span>Practicum</span>
+    <span><span class="swatch tc t-ex"></span>Toets</span>
+    <span><span class="swatch tc t-ins"></span>Toets inzage</span>
+    <span><span class="swatch tc t-pres"></span>Presentatie, vragenuur</span>
+    <span><span class="swatch tc t-proj"></span>Project</span>
+    <span><span class="swatch tc t-self"></span>Zelfstudie</span>
+    <span><span class="swatch tc t-oth"></span>Other</span>
   </div>
 </div>
 
@@ -477,10 +512,23 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
     else t = r.replace(/\s*\(\d+p\)$/, '');
     return a.rooms.length > 1 ? t + ' +' + (a.rooms.length - 1) : t;
   }
+  function tclass(t){
+    if (t === 'Hoorcollege') return 't-hc';
+    if (t === 'Werkcollege' || t === 'Responsiecollege') return 't-wc';
+    if (t === 'Colstructie') return 't-col';
+    if (t === 'Practicum') return 't-pr';
+    if (t === 'Toets Inzage') return 't-ins';
+    if (/^Toets/.test(t)) return 't-ex';
+    if (/^Presentatie|^Vragenuur|^Overig onderwijs/.test(t)) return 't-pres';
+    if (/^Project/.test(t)) return 't-proj';
+    if (/^Zelfstudie/.test(t)) return 't-self';
+    if (/niet-onderwijs/.test(t)) return 't-info';
+    return 't-oth';
+  }
   function makeChip(a, compact){
     const b = document.createElement('button');
     b.type = 'button';
-    b.className = 'chip' + (compact ? ' compact' : '') + (a.mine ? ' mine' : '');
+    b.className = 'chip tc ' + tclass(a.type) + (compact ? ' compact' : '') + (a.mine ? ' mine' : '');
     if (compact){
       b.innerHTML = '<span class="ct">' + a.start + '</span><span class="cn">' + esc(abbr(a)) + '</span>' +
         (shortRoom(a) ? '<br><span class="cr">' + esc(shortRoom(a)) + '</span>' : '');
@@ -777,7 +825,7 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
       top.className = 'top-row';
       top.innerHTML = '<span class="course">' + a.course + '</span>' +
         (a.component ? '<span class="comp">' + a.component + '</span>' : '') +
-        '<span class="badge">' + a.type + '</span>' +
+        '<span class="badge tc ' + tclass(a.type) + '">' + a.type + '</span>' +
         (a.mine ? '<span class="mine-tag">teaching</span>' : '');
       body.appendChild(top);
       const meta = document.createElement('div');
@@ -814,7 +862,7 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
   if (ays.length) document.getElementById('ayLabel').textContent =
     (ays.length > 1 ? 'Academic years ' : 'Academic year ') + ays.map(y => y + '/' + (y + 1)).join(' and ');
   const ICS = DATA.ics || {};
-  const UPDATED = '19 Nov 2026';
+  const UPDATED = '30 Nov 2026';
   const headerEl = document.querySelector('header.page');
   const subRow = document.createElement('div');
   subRow.className = 'sub-row';
