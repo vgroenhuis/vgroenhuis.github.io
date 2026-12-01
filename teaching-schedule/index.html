@@ -52,7 +52,14 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body
 h1,h2,h3{font-family:var(--font-display);font-weight:500;text-wrap:balance;margin:0}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 header.page{display:flex;flex-direction:column;gap:.25rem;margin-bottom:1.25rem}
-header.page h1{font-size:22px}
+header.page{position:relative}
+header.page h1{font-size:22px;padding-right:220px}
+.theme-switch{position:absolute;top:0;right:0;height:30px}
+.theme-switch button{font-size:12px;padding:0 .6rem}
+@media (max-width:560px){
+  header.page h1{padding-right:0}
+  .theme-switch{position:static;align-self:flex-start;margin-top:6px}
+}
 header.page p{margin:0;color:var(--text-2);font-size:14px}
 .toolbar{position:sticky;top:0;z-index:5;background:var(--bg);padding-block:.75rem;margin-bottom:.5rem;
   border-bottom:0.5px solid var(--border);display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
@@ -243,6 +250,10 @@ td.today{box-shadow:inset 0 0 0 2.5px var(--accent)}
 </style>
 </head>
 <body>
+<script>
+window.__hostTheme = document.documentElement.getAttribute('data-theme');
+try { var t = localStorage.getItem('te_theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch(e){}
+</script>
 <div class="wrap" id="wrap" lang="en">
 <h2 class="sr-only">Personal teaching schedule across three modules, with filters to show or hide other courses</h2>
 <header class="page">
@@ -1019,6 +1030,33 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
       try { navigator.clipboard.writeText(url).then(done, fallback); } catch(e){ fallback(); }
     });
   }
+
+  const themeSwitch = document.createElement('div');
+  themeSwitch.className = 'view-switch theme-switch';
+  themeSwitch.setAttribute('role', 'group');
+  themeSwitch.setAttribute('aria-label', 'Theme');
+  const THEMES = [['light', 'Light'], ['dark', 'Dark'], ['system', 'System']];
+  let themePref = 'system';
+  try { const t = localStorage.getItem('te_theme'); if (t === 'light' || t === 'dark') themePref = t; } catch(e){}
+  function applyTheme(v){
+    themePref = v;
+    const root = document.documentElement;
+    if (v === 'system'){
+      if (window.__hostTheme) root.setAttribute('data-theme', window.__hostTheme); else root.removeAttribute('data-theme');
+    } else root.setAttribute('data-theme', v);
+    try { if (v === 'system') localStorage.removeItem('te_theme'); else localStorage.setItem('te_theme', v); } catch(e){}
+    themeSwitch.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.theme === v)));
+  }
+  THEMES.forEach(([v, label]) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.dataset.theme = v;
+    b.textContent = label;
+    b.addEventListener('click', () => applyTheme(v));
+    themeSwitch.appendChild(b);
+  });
+  headerEl.insertBefore(themeSwitch, headerEl.firstChild);
+  applyTheme(themePref);
 
   if (MODMODE){
     document.getElementById('wrap').classList.add('modmode');
