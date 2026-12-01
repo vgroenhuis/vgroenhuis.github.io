@@ -82,6 +82,17 @@ header.page p{margin:0;color:var(--text-2);font-size:14px}
 .modmode .chip.tc:not(.mine){background-image:none}
 .modmode .chip.tc.t-col:not(.mine){background-image:linear-gradient(90deg,var(--t-hc) 50%,var(--t-wc) 50%)}
 .modmode .chip.tc.t-ins:not(.mine),.modmode .chip.tc.t-proj:not(.mine){background-image:repeating-linear-gradient(135deg,transparent 0 4px,rgba(255,255,255,.45) 4px 8px)}
+.qrow{display:flex;gap:6px 16px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.qswitch{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--text);cursor:pointer}
+.qswitch input{appearance:none;-webkit-appearance:none;flex:none;width:34px;height:20px;margin:0;border-radius:999px;background:var(--border-strong);position:relative;cursor:pointer;transition:background .15s}
+.qswitch input::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:var(--surface);transition:left .15s}
+.qswitch input:checked{background:var(--accent)}
+.qswitch input:checked::after{left:16px}
+.qswitch input:disabled{cursor:default;opacity:.5}
+.qswitch input:disabled + span{color:var(--text-3)}
+.qswitch input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.qinfo{font-size:12px;color:var(--text-3)}
+@media (prefers-reduced-motion: reduce){.qswitch input,.qswitch input::after{transition:none}}
 .legend-types{display:flex;gap:4px 12px;flex-wrap:wrap;font-size:12px;color:var(--text-2);width:100%}
 .legend-types .swatch{display:inline-block;width:12px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
 .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:1.5rem}
@@ -308,6 +319,9 @@ const DATA = {"activities": [{"date": "2027-02-03", "start": "08:45", "end": "12
     modules.forEach(m => m.courses.forEach(c => { c.mine = acts.some(a => a.mine && a.code === c.code); }));
   }
   const MODMODE = !!DATA.moduleMode;
+  let qSwitch = null, qLabel = null, qInfo = null;
+  state.otherQ = false;
+  try { state.otherQ = localStorage.getItem('te_otherq') === '1'; } catch(e){}
   const modList = MODMODE ? DATA.moduleMode.modules : [];
   let curModule = null;
   if (MODMODE){
@@ -613,8 +627,11 @@ const DATA = {"activities": [{"date": "2027-02-03", "start": "08:45", "end": "12
     hideTip();
     Object.keys(viewBtns).forEach(k => viewBtns[k].setAttribute('aria-pressed', state.view === k));
     document.getElementById('wrap').classList.toggle('wide', state.view === 'acad');
+    state.blockFilter = null;
+    if (MODMODE) updateQuartiles();
+    const inShown = d => state.shownRanges.some(([s0, e0]) => d >= s0 && d < e0);
     const visible = MODMODE
-      ? acts.filter(a => a.modules.includes(curModule) && state.checked.has(a.code) && matchesQuery(a, state.query))
+      ? acts.filter(a => a.modules.includes(curModule) && inShown(a.date) && state.checked.has(a.code) && matchesQuery(a, state.query))
       : acts.filter(a => (a.mine || (state.checked.has(a.code) && a.modules.some(m => visibleModules.has(m)))) && matchesQuery(a, state.query));
     if (GROUP && !person.n){
       const note = document.createElement('p');
@@ -730,20 +747,7 @@ const DATA = {"activities": [{"date": "2027-02-03", "start": "08:45", "end": "12
   };
   const WEEKDAYS = ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
 
-  function renderAcademic(main, visible){
-    const byDate = {};
-    visible.forEach(a => { (byDate[a.date] = byDate[a.date] || []).push(a); });
-
-    const legend = document.createElement('div');
-    legend.className = 'acad-legend';
-    const sw = (bg, label) => '<span><span class="sw" style="background:' + bg + '"></span>' + label + '</span>';
-    legend.innerHTML = sw('var(--ac-edu)','Module education / lectures') + sw('var(--ac-exam)','Exams (MSc)') +
-      sw('var(--ac-hol)','Holidays') + sw('var(--ac-special)','Special event, education free') +
-      sw('var(--ac-open)','Open day / no lectures') + sw('var(--ac-resit)','Resits (BSc)') +
-      sw('var(--ac-msc)','Resits MSc Q4') + sw('var(--ac-self)','Self-study for resits') +
-      '<span>Source: <a href="https://www.utwente.nl/en/service-portal/educational-support/planning-schedules/academic-calendar-year-cycle-and-holidays" target="_blank" rel="noopener">UT academic calendar 2026–2027</a></span>';
-    main.appendChild(legend);
-
+  function getBlocks(){
     const lastBlk = ACAD[ACAD.length - 1];
     const blocks = ACAD.slice();
     const maxDate = acts.reduce((m, a) => a.date > m ? a.date : m, '');
@@ -761,7 +765,57 @@ const DATA = {"activities": [{"date": "2027-02-03", "start": "08:45", "end": "12
       s = addDays(s, n * 7);
     }
 
+    return blocks;
+  }
+  function blockOf(date, blocks){
+    for (let i = 0; i < blocks.length; i++){
+      const b = blocks[i];
+      if (date >= b.start && date < addDays(b.start, b.qw.length * 7)) return i;
+    }
+    return -1;
+  }
+  function updateQuartiles(){
+    const blocks = getBlocks();
+    const counts = new Map();
+    acts.forEach(a => {
+      if (!a.modules.includes(curModule)) return;
+      const i = blockOf(a.date, blocks);
+      if (i >= 0) counts.set(i, (counts.get(i) || 0) + 1);
+    });
+    let home = -1, best = -1;
+    [...counts.keys()].sort((x, y) => x - y).forEach(i => { if (counts.get(i) > best){ best = counts.get(i); home = i; } });
+    const others = [...counts.keys()].filter(i => i !== home).sort((x, y) => x - y);
+    const shown = home >= 0 ? [home] : [];
+    if (state.otherQ) shown.push(...others);
+    state.blockFilter = new Set(shown);
+    state.shownRanges = shown.map(i => [blocks[i].start, addDays(blocks[i].start, blocks[i].qw.length * 7)]);
+    const name = i => blocks[i].title.replace(/ \(academic calendar not yet available\)$/, '');
+    const modLabel = (modList.find(m => m.code === curModule) || {}).code || curModule;
+    qSwitch.disabled = !others.length;
+    qLabel.textContent = others.length
+      ? 'Also show other quartiles with ' + modLabel + ' activities: ' + others.map(i => name(i) + ' (' + counts.get(i) + ')').join(', ')
+      : 'No ' + modLabel + ' activities in other quartiles';
+    qInfo.textContent = home >= 0 ? 'Showing ' + shown.map(name).join(', ') : '';
+  }
+
+  function renderAcademic(main, visible){
+    const byDate = {};
+    visible.forEach(a => { (byDate[a.date] = byDate[a.date] || []).push(a); });
+
+    const legend = document.createElement('div');
+    legend.className = 'acad-legend';
+    const sw = (bg, label) => '<span><span class="sw" style="background:' + bg + '"></span>' + label + '</span>';
+    legend.innerHTML = sw('var(--ac-edu)','Module education / lectures') + sw('var(--ac-exam)','Exams (MSc)') +
+      sw('var(--ac-hol)','Holidays') + sw('var(--ac-special)','Special event, education free') +
+      sw('var(--ac-open)','Open day / no lectures') + sw('var(--ac-resit)','Resits (BSc)') +
+      sw('var(--ac-msc)','Resits MSc Q4') + sw('var(--ac-self)','Self-study for resits') +
+      '<span>Source: <a href="https://www.utwente.nl/en/service-portal/educational-support/planning-schedules/academic-calendar-year-cycle-and-holidays" target="_blank" rel="noopener">UT academic calendar 2026–2027</a></span>';
+    main.appendChild(legend);
+
+    const blocks = getBlocks();
+
     blocks.forEach((blk, bi) => {
+      if (state.blockFilter && !state.blockFilter.has(bi)) return;
       const n = blk.qw.length;
       const block = document.createElement('section');
       block.className = 'acad-block';
@@ -978,6 +1032,19 @@ const DATA = {"activities": [{"date": "2027-02-03", "start": "08:45", "end": "12
     msel.value = curModule;
     pick.appendChild(msel);
     headerEl.appendChild(pick);
+    const qrow = document.createElement('div');
+    qrow.className = 'qrow';
+    qrow.innerHTML = '<label class="qswitch"><input type="checkbox" role="switch" id="qSwitch"><span id="qLabel"></span></label><span class="qinfo" id="qInfo"></span>';
+    headerEl.appendChild(qrow);
+    qSwitch = document.getElementById('qSwitch');
+    qLabel = document.getElementById('qLabel');
+    qInfo = document.getElementById('qInfo');
+    qSwitch.checked = state.otherQ;
+    qSwitch.addEventListener('change', () => {
+      state.otherQ = qSwitch.checked;
+      try { localStorage.setItem('te_otherq', state.otherQ ? '1' : '0'); } catch(e){}
+      render();
+    });
     msel.addEventListener('change', () => {
       curModule = msel.value;
       try { localStorage.setItem('te_module', curModule); } catch(e){}
