@@ -28,14 +28,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5713249aee19582d5e94@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260831T134500
 DTEND;TZID=Europe/Amsterdam:20260831T153000
 SUMMARY:UOE – Colstructie
 LOCATION:TL 2275
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nColstructie\nTea
  chers: F.J. Siepel\nMap TL 2275: https://use.mazemap.com/#v=1&campusid=171
- &sharepoitype=identifier&sharepoi=TL2275\nFrom TimeEdit\, updated 30 Nov 2
+ &sharepoitype=identifier&sharepoi=TL2275\nFrom TimeEdit\, updated 02 Dec 2
  026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL2275
@@ -43,14 +43,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cc99f6cd6fc080aa34da@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260901T134500
 DTEND;TZID=Europe/Amsterdam:20260901T153000
 SUMMARY:UOE – Colstructie
 LOCATION:TL 2275
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nColstructie\nTea
  chers: F.J. Siepel\nMap TL 2275: https://use.mazemap.com/#v=1&campusid=171
- &sharepoitype=identifier&sharepoi=TL2275\nFrom TimeEdit\, updated 30 Nov 2
+ &sharepoitype=identifier&sharepoi=TL2275\nFrom TimeEdit\, updated 02 Dec 2
  026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL2275
@@ -58,14 +58,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a4e85d184f1983ca80c0@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260903T104500
 DTEND;TZID=Europe/Amsterdam:20260903T123000
 SUMMARY:UOE – Colstructie
 LOCATION:TL 2275
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nColstructie\nTea
  chers: F.J. Siepel\nMap TL 2275: https://use.mazemap.com/#v=1&campusid=171
- &sharepoitype=identifier&sharepoi=TL2275\nFrom TimeEdit\, updated 30 Nov 2
+ &sharepoitype=identifier&sharepoi=TL2275\nFrom TimeEdit\, updated 02 Dec 2
  026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL2275
@@ -73,7 +73,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fbad0cede11f779e557d@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260904T084500
 DTEND;TZID=Europe/Amsterdam:20260904T123000
 SUMMARY:UOE – Practicum
@@ -81,14 +81,14 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nSysteemnetwerken
  \nPracticum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#
  v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\,
-  updated 30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  updated 02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d69c593f14e6020ab4a5@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260904T131500
 DTEND;TZID=Europe/Amsterdam:20260904T170000
 SUMMARY:UOE – Practicum
@@ -96,21 +96,21 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nSysteemnetwerken
  \nPracticum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#
  v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\,
-  updated 30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  updated 02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2c0ef6412d46504ac5bc@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260907T134500
 DTEND;TZID=Europe/Amsterdam:20260907T153000
 SUMMARY:UOE – Colstructie
 LOCATION:TL 3330
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nColstructie\nTea
  chers: F.J. Siepel\nMap TL 3330: https://use.mazemap.com/#v=1&campusid=171
- &sharepoitype=identifier&sharepoi=TL3330\nFrom TimeEdit\, updated 30 Nov 2
+ &sharepoitype=identifier&sharepoi=TL3330\nFrom TimeEdit\, updated 02 Dec 2
  026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3330
@@ -118,7 +118,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:333d013b199f96f5c288@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260908T084500
 DTEND;TZID=Europe/Amsterdam:20260908T123000
 SUMMARY:UOE – Practicum
@@ -126,14 +126,14 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nSysteemnetwerken
  \nPracticum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#
  v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\,
-  updated 30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  updated 02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f008dfc0b2db0337afd0@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260908T131500
 DTEND;TZID=Europe/Amsterdam:20260908T170000
 SUMMARY:UOE – Practicum
@@ -141,14 +141,14 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nSysteemnetwerken
  \nPracticum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#
  v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\,
-  updated 30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  updated 02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cb7648d571c4d4b09e34@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260909T084500
 DTEND;TZID=Europe/Amsterdam:20260909T123000
 SUMMARY:UOE – Practicum
@@ -156,14 +156,14 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nSysteemnetwerken
  \nPracticum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#
  v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\,
-  updated 30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  updated 02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d6ac60c3c2e7d461660e@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260909T084500
 DTEND;TZID=Europe/Amsterdam:20260909T123000
 SUMMARY:UOE – Practicum
@@ -171,14 +171,14 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nWaterbak\nPracti
  cum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#v=1&camp
  usid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\, updated
-  30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:309a87c6173d970bfb05@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260909T131500
 DTEND;TZID=Europe/Amsterdam:20260909T170000
 SUMMARY:UOE – Practicum
@@ -186,14 +186,14 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nWaterbak\nPracti
  cum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#v=1&camp
  usid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\, updated
-  30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2568df4b9a5cd83dda7b@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260911T084500
 DTEND;TZID=Europe/Amsterdam:20260911T123000
 SUMMARY:UOE – Practicum
@@ -201,14 +201,14 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nWaterbak\nPracti
  cum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#v=1&camp
  usid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\, updated
-  30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fddd251b6b8d83c86e90@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260911T131500
 DTEND;TZID=Europe/Amsterdam:20260911T170000
 SUMMARY:UOE – Practicum
@@ -216,14 +216,14 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nWaterbak\nPracti
  cum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#v=1&camp
  usid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\, updated
-  30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6960425e3a3cdf4432d2@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260915T131500
 DTEND;TZID=Europe/Amsterdam:20260915T170000
 SUMMARY:UOE – Practicum
@@ -231,14 +231,14 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nSysteemnetwerken
  \nPracticum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#
  v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\,
-  updated 30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  updated 02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:52323f8ecd8d0254b8dd@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260915T131500
 DTEND;TZID=Europe/Amsterdam:20260915T170000
 SUMMARY:UOE – Practicum
@@ -246,14 +246,14 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nWaterbak\nPracti
  cum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#v=1&camp
  usid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\, updated
-  30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:33efec68ad73477dd30c@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260916T084500
 DTEND;TZID=Europe/Amsterdam:20260916T123000
 SUMMARY:UOE – Practicum
@@ -261,14 +261,14 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nWaterbak\nPracti
  cum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#v=1&camp
  usid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\, updated
-  30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:91e27896cd15be74a5f2@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260916T131500
 DTEND;TZID=Europe/Amsterdam:20260916T170000
 SUMMARY:UOE – Practicum
@@ -276,14 +276,14 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nWaterbak\nPracti
  cum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#v=1&camp
  usid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\, updated
-  30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6d8d7dddf0539a546db1@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260918T131500
 DTEND;TZID=Europe/Amsterdam:20260918T170000
 SUMMARY:UOE – Practicum
@@ -291,21 +291,21 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nWaterbak\nPracti
  cum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#v=1&camp
  usid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\, updated
-  30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4dc9c340dcd8b78b93c1@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260921T134500
 DTEND;TZID=Europe/Amsterdam:20260921T153000
 SUMMARY:UOE – Colstructie
 LOCATION:NH 209
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nColstructie\nTea
  chers: F.J. Siepel\nMap NH 209: https://use.mazemap.com/#v=1&campusid=171&
- sharepoitype=identifier&sharepoi=HCNH209\nFrom TimeEdit\, updated 30 Nov 2
+ sharepoitype=identifier&sharepoi=HCNH209\nFrom TimeEdit\, updated 02 Dec 2
  026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCNH209
@@ -313,7 +313,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:168f9ea477e1b02176a1@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260922T084500
 DTEND;TZID=Europe/Amsterdam:20260922T123000
 SUMMARY:UOE – Practicum
@@ -321,21 +321,21 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nWaterbak\nPracti
  cum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#v=1&camp
  usid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\, updated
-  30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2f30e51fdec9fc6dc110@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260928T134500
 DTEND;TZID=Europe/Amsterdam:20260928T153000
 SUMMARY:UOE – Colstructie
 LOCATION:TL 3130
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nColstructie\nTea
  chers: F.J. Siepel\nMap TL 3130: https://use.mazemap.com/#v=1&campusid=171
- &sharepoitype=identifier&sharepoi=TL3130\nFrom TimeEdit\, updated 30 Nov 2
+ &sharepoitype=identifier&sharepoi=TL3130\nFrom TimeEdit\, updated 02 Dec 2
  026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3130
@@ -343,7 +343,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:031c59f32b6f98db029a@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20260929T131500
 DTEND;TZID=Europe/Amsterdam:20260929T170000
 SUMMARY:UOE – Practicum
@@ -351,21 +351,21 @@ LOCATION:CR 4624
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nWaterbak\nPracti
  cum\nTeachers: F.J. Siepel\nMap CR 4624: https://use.mazemap.com/#v=1&camp
  usid=171&sharepoitype=identifier&sharepoi=CRC4624\nFrom TimeEdit\, updated
-  30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC4624
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2a973cce1351be9d69ad@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20261001T084500
 DTEND;TZID=Europe/Amsterdam:20261001T103000
 SUMMARY:UOE – Colstructie
 LOCATION:TL 2275
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nColstructie\nTea
  chers: F.J. Siepel\nMap TL 2275: https://use.mazemap.com/#v=1&campusid=171
- &sharepoitype=identifier&sharepoi=TL2275\nFrom TimeEdit\, updated 30 Nov 2
+ &sharepoitype=identifier&sharepoi=TL2275\nFrom TimeEdit\, updated 02 Dec 2
  026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL2275
@@ -373,14 +373,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eb9e724033ee5a3fcde9@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20261002T134500
 DTEND;TZID=Europe/Amsterdam:20261002T153000
 SUMMARY:UOE – Colstructie
 LOCATION:TL 2275
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nColstructie\nTea
  chers: F.J. Siepel\nMap TL 2275: https://use.mazemap.com/#v=1&campusid=171
- &sharepoitype=identifier&sharepoi=TL2275\nFrom TimeEdit\, updated 30 Nov 2
+ &sharepoitype=identifier&sharepoi=TL2275\nFrom TimeEdit\, updated 02 Dec 2
  026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL2275
@@ -388,14 +388,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1fdaed3550d578eb8e43@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20261012T134500
 DTEND;TZID=Europe/Amsterdam:20261012T153000
 SUMMARY:UOE – Colstructie
 LOCATION:NH 209
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nColstructie\nTea
  chers: F.J. Siepel\nMap NH 209: https://use.mazemap.com/#v=1&campusid=171&
- sharepoitype=identifier&sharepoi=HCNH209\nFrom TimeEdit\, updated 30 Nov 2
+ sharepoitype=identifier&sharepoi=HCNH209\nFrom TimeEdit\, updated 02 Dec 2
  026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCNH209
@@ -403,7 +403,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:47e4858cad361e69d647@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20261105T084500
 DTEND;TZID=Europe/Amsterdam:20261105T114500
 SUMMARY:UOE – Toets Schriftelijk
@@ -411,7 +411,7 @@ LOCATION:SC 2
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nToets Schrifteli
  jk\nTeachers: F.J. Siepel\, H.L. Offerhaus\nMap SC 2: https://use.mazemap.
  com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SC072\nFrom TimeEdi
- t\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram-teaching-schedul
+ t\, updated 02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedul
  es/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SC072
@@ -419,7 +419,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5fefd9bdaacb7e098b10@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270105T134500
 DTEND;TZID=Europe/Amsterdam:20270105T164500
 SUMMARY:UOE – Toets Schriftelijk
@@ -427,298 +427,370 @@ LOCATION:OH 218
 DESCRIPTION:Ultrasound\, Optica en Endoscopie (202400486)\nToets Schrifteli
  jk\nTeachers: F.J. Siepel\, H.L. Offerhaus\nMap OH 218: https://use.mazema
  p.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCOH218\nNote: Re
- sit\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
+ sit\nFrom TimeEdit\, updated 02 Dec 2026. https://vgroenhuis.github.io/ram
  -teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH218
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:774c43be7b35e63d274d@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:a2850ac88b7a4a843aff@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270203T134500
 DTEND;TZID=Europe/Amsterdam:20270203T153000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:CR 3E
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap CR 3E: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=CRC3182\nFrom TimeEdit\, updated 02 De
+ c 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3182
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:671b29f2dae8e46be11c@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:f12066884125c9ce6e1a@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270204T084500
 DTEND;TZID=Europe/Amsterdam:20270204T103000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:CR 3F
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap CR 3F: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=CRC3186\nFrom TimeEdit\, updated 02 De
+ c 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3186
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:38bb4efc2928018ead7e@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:3f79c12f24ae51a15235@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270204T134500
 DTEND;TZID=Europe/Amsterdam:20270204T153000
 SUMMARY:OEDS – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:OH 114
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nColstructie\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap OH 114: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=HCOH114\nFrom TimeEdit\, updated 02 D
+ ec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH114
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ee45014b12cebae85112@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:881c23d765f605722a76@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270210T084500
 DTEND;TZID=Europe/Amsterdam:20270210T103000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:CR 3E
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap CR 3E: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=CRC3182\nFrom TimeEdit\, updated 02 De
+ c 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3182
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:aa131577327d05166395@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:d05acb15bbaef66def76@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270210T154500
 DTEND;TZID=Europe/Amsterdam:20270210T173000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:RA 3237
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap RA 3237: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=RA3237\nFrom TimeEdit\, updated 02 D
+ ec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA3237
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:3066e4b7cfdc63a5144f@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:818d7f3312a820cc808b@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270211T154500
 DTEND;TZID=Europe/Amsterdam:20270211T173000
 SUMMARY:OEDS – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:OH 116
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nColstructie\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap OH 116: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=HCOH116\nFrom TimeEdit\, updated 02 D
+ ec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:af55eb8e2876c560317b@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:f399ac1ed303fb6ba52c@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270216T134500
 DTEND;TZID=Europe/Amsterdam:20270216T153000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:OH 116
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap OH 116: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=HCOH116\nFrom TimeEdit\, updated 02 D
+ ec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:def5c08cf807aa5bde6a@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:c24d43c96a6d500cffec@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270217T154500
 DTEND;TZID=Europe/Amsterdam:20270217T173000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:RA 2237
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap RA 2237: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=RA2237\nFrom TimeEdit\, updated 02 D
+ ec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2237
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:df7d19f9a397d81c54cf@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:ef5b671fa6901f7d3b63@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270218T084500
 DTEND;TZID=Europe/Amsterdam:20270218T103000
 SUMMARY:OEDS – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:CR 3F
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nColstructie\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap CR 3F: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=CRC3186\nFrom TimeEdit\, updated 02 De
+ c 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3186
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:f40244ef20f21cb51754@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:12f7c380b26e7a279b03@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270302T134500
 DTEND;TZID=Europe/Amsterdam:20270302T153000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:CR 3E
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap CR 3E: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=CRC3182\nFrom TimeEdit\, updated 02 De
+ c 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3182
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:1ae2cac304ae3e04f09a@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:2da3ee616695908559d8@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270302T154500
 DTEND;TZID=Europe/Amsterdam:20270302T173000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:CR 3E
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap CR 3E: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=CRC3182\nFrom TimeEdit\, updated 02 De
+ c 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3182
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:dc59d61165714d50c205@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:c9500bd7b0745751b6a1@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270303T154500
 DTEND;TZID=Europe/Amsterdam:20270303T173000
 SUMMARY:OEDS – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:CR 2G
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nColstructie\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap CR 2G: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=CRC2173\nFrom TimeEdit\, updated 02 De
+ c 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2173
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:909d9ec0182b4adb2f1c@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:6dab7587418f19985385@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270309T084500
 DTEND;TZID=Europe/Amsterdam:20270309T103000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:CR 3E
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap CR 3E: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=CRC3182\nFrom TimeEdit\, updated 02 De
+ c 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3182
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:4917ce7097e7a9a793b9@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:24ee5a1d599694eda70e@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270310T134500
 DTEND;TZID=Europe/Amsterdam:20270310T153000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:CR 3F
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap CR 3F: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=CRC3186\nFrom TimeEdit\, updated 02 De
+ c 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3186
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:2f460855e4189e0071e8@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:8010e52fb365e7dfa736@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270311T154500
 DTEND;TZID=Europe/Amsterdam:20270311T173000
 SUMMARY:OEDS – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:OH 116
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nColstructie\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap OH 116: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=HCOH116\nFrom TimeEdit\, updated 02 D
+ ec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:73bd1ef64c291bd989ed@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:7b353bcccf429f876848@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270316T134500
 DTEND;TZID=Europe/Amsterdam:20270316T153000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:OH 114
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap OH 114: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=HCOH114\nFrom TimeEdit\, updated 02 D
+ ec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH114
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:87d9a53d7a263ccdfcf6@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:2e52c32aa1a994e76137@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270317T134500
 DTEND;TZID=Europe/Amsterdam:20270317T153000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:RA 3231
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap RA 3231: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=RA3231\nFrom TimeEdit\, updated 02 D
+ ec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA3231
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:41bdfba88fc028c2324c@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:b673e891547e349a475a@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270317T154500
 DTEND;TZID=Europe/Amsterdam:20270317T173000
 SUMMARY:OEDS – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:RA 4231
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nColstructie\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap RA 4231: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=RA4231\nFrom TimeEdit\, updated 02 D
+ ec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA4231
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ac4719ad0d83747b7a0e@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:a30aa5ae7d30fbfa161b@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270318T154500
 DTEND;TZID=Europe/Amsterdam:20270318T173000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:OH 114
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap OH 114: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=HCOH114\nFrom TimeEdit\, updated 02 D
+ ec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH114
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:1f706350d8b839aa25af@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:f10b8579a86978c7895f@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270330T134500
 DTEND;TZID=Europe/Amsterdam:20270330T153000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:OH 114
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap OH 114: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=HCOH114\nFrom TimeEdit\, updated 02 D
+ ec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH114
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:5dc4e0d807f1cf1f7c97@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:4509d7779241632c9451@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270331T134500
 DTEND;TZID=Europe/Amsterdam:20270331T153000
 SUMMARY:OEDS – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:OH 116
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nColstructie\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap OH 116: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=HCOH116\nFrom TimeEdit\, updated 02 D
+ ec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:aa1c3998d3f263e971d7@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:b93c3fd88a13384873d1@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270331T154500
 DTEND;TZID=Europe/Amsterdam:20270331T173000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:RA 2231
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap RA 2231: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=RA2231\nFrom TimeEdit\, updated 02 D
+ ec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2231
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:254125a46bdde2f73bc4@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:00ae5fb17bd9e741c897@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270401T084500
 DTEND;TZID=Europe/Amsterdam:20270401T103000
 SUMMARY:OEDS – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:CR 3F
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nHoorcollege\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap CR 3F: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=CRC3186\nFrom TimeEdit\, updated 02 De
+ c 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3186
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:a4b8597051cb7669ddd4@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:61d2c3382b583f5dac0f@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270401T154500
 DTEND;TZID=Europe/Amsterdam:20270401T173000
 SUMMARY:OEDS – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:CR 3F
 DESCRIPTION:Optimal Estimation in Dynamic Systems (202200106)\nColstructie\
- nTeachers: F.J. Siepel\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroe
- nhuis.github.io/ram-teaching-schedules/
+ nTeachers: F.J. Siepel\nMap CR 3F: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=CRC3186\nFrom TimeEdit\, updated 02 De
+ c 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3186
 TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR

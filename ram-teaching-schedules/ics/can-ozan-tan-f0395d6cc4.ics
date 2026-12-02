@@ -27,383 +27,453 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:68819938b3fdfc1bda9e@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:45503be812b0d678c7f3@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270203T084500
 DTEND;TZID=Europe/Amsterdam:20270203T103000
 SUMMARY:AIGR – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:RA 2503
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nHoorcollege\nTeacher
- s: C.O. Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.githu
- b.io/ram-teaching-schedules/
+ s: C.O. Tan\nMap RA 2503: https://use.mazemap.com/#v=1&campusid=171&sharep
+ oitype=identifier&sharepoi=RA2503\nFrom TimeEdit\, updated 02 Dec 2026. ht
+ tps://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2503
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e42c362ddb540cedff41@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:87b2ce227f100c3fe14d@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270204T104500
 DTEND;TZID=Europe/Amsterdam:20270204T123000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:DR 124
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap DR 124: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=DR124\nFrom TimeEdit\, updated 02 Dec 2026. https://vgro
+ enhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR124
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:d28ee41e2507b7786dcd@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:8d383eee9f34b185beee@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270209T084500
 DTEND;TZID=Europe/Amsterdam:20270209T173000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:DR 124
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap DR 124: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=DR124\nFrom TimeEdit\, updated 02 Dec 2026. https://vgro
+ enhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR124
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:f886deafe703012e8e93@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:521664d9cd3981bf23ed@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270211T084500
 DTEND;TZID=Europe/Amsterdam:20270211T173000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:VR Audiozaal
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=VR101\nFrom TimeEdit\, updated 02 Dec 2026. https:
+ //vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:7d8317b5b9252cfbf172@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:f22f72492721ac7811bb@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270218T084500
 DTEND;TZID=Europe/Amsterdam:20270218T173000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:DR 124
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap DR 124: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=DR124\nFrom TimeEdit\, updated 02 Dec 2026. https://vgro
+ enhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR124
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:8ffbedfdf9c5fc58b793@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:5b59c551aa678cde90ad@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270218T134500
 DTEND;TZID=Europe/Amsterdam:20270218T153000
 SUMMARY:AIGR – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:SP 7
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nHoorcollege\nTeacher
- s: C.O. Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.githu
- b.io/ram-teaching-schedules/
+ s: C.O. Tan\nMap SP 7: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=SPC123\nFrom TimeEdit\, updated 02 Dec 2026. https
+ ://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC123
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:35db3c82959d385d03a1@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:a647816f3792ee44171f@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270301T134500
 DTEND;TZID=Europe/Amsterdam:20270301T153000
 SUMMARY:AIGR – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:RA 2503
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nHoorcollege\nTeacher
- s: C.O. Tan\, V.R. Puranam\nFrom TimeEdit\, updated 30 Nov 2026. https://v
- groenhuis.github.io/ram-teaching-schedules/
+ s: C.O. Tan\, V.R. Puranam\nMap RA 2503: https://use.mazemap.com/#v=1&camp
+ usid=171&sharepoitype=identifier&sharepoi=RA2503\nFrom TimeEdit\, updated 
+ 02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2503
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:0aaac5faf3c746cc67dd@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:32826bec99567ffce449@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270302T084500
 DTEND;TZID=Europe/Amsterdam:20270302T173000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:DR 124
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap DR 124: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=DR124\nFrom TimeEdit\, updated 02 Dec 2026. https://vgro
+ enhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR124
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:529c7c0b8e971d9f4dd3@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:dc4dff94376f5b03dc06@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270311T084500
 DTEND;TZID=Europe/Amsterdam:20270311T173000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:VR Audiozaal
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=VR101\nFrom TimeEdit\, updated 02 Dec 2026. https:
+ //vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:4fd9f8f115f41e29fc44@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:c35ef7cd5b1c0207f61c@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270312T104500
 DTEND;TZID=Europe/Amsterdam:20270312T123000
 SUMMARY:AIGR – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:SP 7
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nHoorcollege\nTeacher
- s: C.O. Tan\, M. Hayati\nFrom TimeEdit\, updated 30 Nov 2026. https://vgro
- enhuis.github.io/ram-teaching-schedules/
+ s: C.O. Tan\, M. Hayati\nMap SP 7: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=SPC123\nFrom TimeEdit\, updated 02 Dec
+  2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC123
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:fd656c0f4629558a06cb@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:f3b37ac662b31453ac77@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270315T134500
 DTEND;TZID=Europe/Amsterdam:20270315T153000
 SUMMARY:AIGR – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:SP 7
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nHoorcollege\nTeacher
- s: C.O. Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.githu
- b.io/ram-teaching-schedules/
+ s: C.O. Tan\nMap SP 7: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=SPC123\nFrom TimeEdit\, updated 02 Dec 2026. https
+ ://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC123
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:c692a8020e654b1dee73@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:21d716cf357447b33454@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270316T084500
 DTEND;TZID=Europe/Amsterdam:20270316T173000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:DR 124
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap DR 124: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=DR124\nFrom TimeEdit\, updated 02 Dec 2026. https://vgro
+ enhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR124
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:cb0220197a0fcd9c26f5@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:60453d3abffcd026e706@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270318T084500
 DTEND;TZID=Europe/Amsterdam:20270318T173000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:VR Audiozaal
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=VR101\nFrom TimeEdit\, updated 02 Dec 2026. https:
+ //vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:38876215580716839631@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:1ce00224229efcd41592@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270319T134500
 DTEND;TZID=Europe/Amsterdam:20270319T153000
 SUMMARY:AIGR – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:SP 7
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nHoorcollege\nTeacher
- s: C.O. Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.githu
- b.io/ram-teaching-schedules/
+ s: C.O. Tan\nMap SP 7: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=SPC123\nFrom TimeEdit\, updated 02 Dec 2026. https
+ ://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC123
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:bc43e081eb6b2c4b09e9@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270322T090000
 DTEND;TZID=Europe/Amsterdam:20270322T130000
 SUMMARY:AIGR – Practicum
 LOCATION:
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nPracticum\nTeachers:
   C.O. Tan\, M. Hayati\, M.A.M.K.M Selim\, V.R. Puranam\nNote: Group 1+2 Lo
- cation: CR3522\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.gi
+ cation: CR3522\nFrom TimeEdit\, updated 02 Dec 2026. https://vgroenhuis.gi
  thub.io/ram-teaching-schedules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e876cb1d321566db7f16@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270322T130000
 DTEND;TZID=Europe/Amsterdam:20270322T170000
 SUMMARY:AIGR – Practicum
 LOCATION:
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nPracticum\nTeachers:
   C.O. Tan\, M. Hayati\, M.A.M.K.M Selim\, V.R. Puranam\nNote: Group 7+8 Lo
- cation: CR3522\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.gi
+ cation: CR3522\nFrom TimeEdit\, updated 02 Dec 2026. https://vgroenhuis.gi
  thub.io/ram-teaching-schedules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e17c623e2687a5ba140e@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:05b65e4ff696511581b9@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270322T134500
 DTEND;TZID=Europe/Amsterdam:20270322T153000
 SUMMARY:AIGR – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:SP 7
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nHoorcollege\nTeacher
- s: C.O. Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.githu
- b.io/ram-teaching-schedules/
+ s: C.O. Tan\nMap SP 7: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=SPC123\nFrom TimeEdit\, updated 02 Dec 2026. https
+ ://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC123
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ee29cfe03a5c9f92e466@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:3db6aadbd7a131942b17@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270323T084500
 DTEND;TZID=Europe/Amsterdam:20270323T173000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:DR 124
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap DR 124: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=DR124\nFrom TimeEdit\, updated 02 Dec 2026. https://vgro
+ enhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR124
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:298f07d4d43a4bf98180@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270323T090000
 DTEND;TZID=Europe/Amsterdam:20270323T130000
 SUMMARY:AIGR – Practicum
 LOCATION:
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nPracticum\nTeachers:
   C.O. Tan\, M. Hayati\, M.A.M.K.M Selim\, V.R. Puranam\nNote: Group 3+4 Lo
- cation: CR3522\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.gi
+ cation: CR3522\nFrom TimeEdit\, updated 02 Dec 2026. https://vgroenhuis.gi
  thub.io/ram-teaching-schedules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4ce8f82d15180a5a8768@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270323T130000
 DTEND;TZID=Europe/Amsterdam:20270323T170000
 SUMMARY:AIGR – Practicum
 LOCATION:
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nPracticum\nTeachers:
   C.O. Tan\, M. Hayati\, M.A.M.K.M Selim\, V.R. Puranam\nNote: Group 5+6 Lo
- cation: CR3522\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.gi
+ cation: CR3522\nFrom TimeEdit\, updated 02 Dec 2026. https://vgroenhuis.gi
  thub.io/ram-teaching-schedules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:24ba2aa354c62bd23a88@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270324T090000
 DTEND;TZID=Europe/Amsterdam:20270324T130000
 SUMMARY:AIGR – Practicum
 LOCATION:
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nPracticum\nTeachers:
   C.O. Tan\, M. Hayati\, M.A.M.K.M Selim\, V.R. Puranam\nNote: Group 7+8 Lo
- cation: CR3522\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.gi
+ cation: CR3522\nFrom TimeEdit\, updated 02 Dec 2026. https://vgroenhuis.gi
  thub.io/ram-teaching-schedules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b41c4de5863af4c35844@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270324T130000
 DTEND;TZID=Europe/Amsterdam:20270324T170000
 SUMMARY:AIGR – Practicum
 LOCATION:
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nPracticum\nTeachers:
   C.O. Tan\, M. Hayati\, M.A.M.K.M Selim\, V.R. Puranam\nNote: Group 1+2 Lo
- cation: CR3522\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.gi
+ cation: CR3522\nFrom TimeEdit\, updated 02 Dec 2026. https://vgroenhuis.gi
  thub.io/ram-teaching-schedules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:9f5f695ca119f39da878@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:088063af0bc7d8b5d95a@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270325T084500
 DTEND;TZID=Europe/Amsterdam:20270325T173000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:VR Audiozaal
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=VR101\nFrom TimeEdit\, updated 02 Dec 2026. https:
+ //vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:03936b4029a9eaa83033@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270325T090000
 DTEND;TZID=Europe/Amsterdam:20270325T130000
 SUMMARY:AIGR – Practicum
 LOCATION:
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nPracticum\nTeachers:
   C.O. Tan\, M. Hayati\, M.A.M.K.M Selim\, V.R. Puranam\nNote: Group 3+4 Lo
- cation: CR3522\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.gi
+ cation: CR3522\nFrom TimeEdit\, updated 02 Dec 2026. https://vgroenhuis.gi
  thub.io/ram-teaching-schedules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:73dd25995363e9c7833a@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270325T130000
 DTEND;TZID=Europe/Amsterdam:20270325T170000
 SUMMARY:AIGR – Practicum
 LOCATION:
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nPracticum\nTeachers:
   C.O. Tan\, M. Hayati\, M.A.M.K.M Selim\, V.R. Puranam\nNote: Group 5+6 Lo
- cation: CR3522\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.gi
+ cation: CR3522\nFrom TimeEdit\, updated 02 Dec 2026. https://vgroenhuis.gi
  thub.io/ram-teaching-schedules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:5c42e28cd005b482fc4f@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:38349eaa3a51dadc4219@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270330T094500
 DTEND;TZID=Europe/Amsterdam:20270330T103000
 SUMMARY:AIGR – Hoorcollege
-LOCATION:**Request Room Allocation
+LOCATION:RA 2503
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nHoorcollege\nTeacher
- s: C.O. Tan\, M. Hayati\, V.R. Puranam\nFrom TimeEdit\, updated 30 Nov 202
- 6. https://vgroenhuis.github.io/ram-teaching-schedules/
+ s: C.O. Tan\, M. Hayati\, V.R. Puranam\nMap RA 2503: https://use.mazemap.c
+ om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA2503\nFrom TimeEdi
+ t\, updated 02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedul
+ es/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2503
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e3838da6d40736413721@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:bbe739533d9e3799c38e@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270401T084500
 DTEND;TZID=Europe/Amsterdam:20270401T173000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:DR 124
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap DR 124: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=DR124\nFrom TimeEdit\, updated 02 Dec 2026. https://vgro
+ enhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR124
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:b8a329be9ffd1a9d1259@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:380298efcc69773f2f72@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270406T084500
 DTEND;TZID=Europe/Amsterdam:20270406T173000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:DR 124
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap DR 124: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=DR124\nFrom TimeEdit\, updated 02 Dec 2026. https://vgro
+ enhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR124
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:0fd3f9a02938e2da6fa0@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:5568169ec55c3c45c63c@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270408T084500
 DTEND;TZID=Europe/Amsterdam:20270408T173000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:VR Audiozaal
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=VR101\nFrom TimeEdit\, updated 02 Dec 2026. https:
+ //vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:6dbe3a2d853dbbc12dab@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:13d1d0dc547928c7eddf@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270415T084500
 DTEND;TZID=Europe/Amsterdam:20270415T173000
 SUMMARY:AI & IP – Colstructie
-LOCATION:**Request Room Allocation
+LOCATION:VR Audiozaal
 DESCRIPTION:AI & Image Processing (202400338)\nColstructie\nTeachers: C.O. 
- Tan\nFrom TimeEdit\, updated 30 Nov 2026. https://vgroenhuis.github.io/ram
- -teaching-schedules/
+ Tan\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=VR101\nFrom TimeEdit\, updated 02 Dec 2026. https:
+ //vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:499f2a9de9a5c1f828f9@vgroenhuis.github.io
-DTSTAMP:20261201T112252Z
+UID:c7020f288acae0a0bc10@vgroenhuis.github.io
+DTSTAMP:20261202T135317Z
 DTSTART;TZID=Europe/Amsterdam:20270416T084500
 DTEND;TZID=Europe/Amsterdam:20270416T123000
 SUMMARY:AIGR – Presentatie(s)
-LOCATION:**Request Room Allocation
+LOCATION:DR 102A
 DESCRIPTION:AI- and Image-guided Robotics (202400681)\nPresentatie(s)\nTeac
- hers: C.O. Tan\, I.S.M. Khalil\nFrom TimeEdit\, updated 30 Nov 2026. https
- ://vgroenhuis.github.io/ram-teaching-schedules/
+ hers: C.O. Tan\, I.S.M. Khalil\nMap DR 102A: https://use.mazemap.com/#v=1&
+ campusid=171&sharepoitype=identifier&sharepoi=DR102A\nFrom TimeEdit\, upda
+ ted 02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR102A
 TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
