@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:200be123267ad62ee0c6@vgroenhuis.github.io
-DTSTAMP:20261202T135317Z
+DTSTAMP:20261207T092320Z
 DTSTART;TZID=Europe/Amsterdam:20270114T134500
 DTEND;TZID=Europe/Amsterdam:20270114T153000
 SUMMARY:US & Hemodialyse – Hoorcollege
@@ -36,7 +36,7 @@ LOCATION:HR N109
 DESCRIPTION:US en Hemodialyse (202400526)\nUltrasound\nHoorcollege\nTeacher
  s: J.J. Futterer\nMap HR N109: https://use.mazemap.com/#v=1&campusid=171&s
  harepoitype=identifier&sharepoi=HCN109\nNote: Ablatie technieken bij prost
- aatkanker\nFrom TimeEdit\, updated 02 Dec 2026. https://vgroenhuis.github.
+ aatkanker\nFrom TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.
  io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
@@ -44,7 +44,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b33030a6e728e809e94a@vgroenhuis.github.io
-DTSTAMP:20261202T135317Z
+DTSTAMP:20261207T092320Z
 DTSTART;TZID=Europe/Amsterdam:20270125T134500
 DTEND;TZID=Europe/Amsterdam:20270125T144500
 SUMMARY:US & Hemodialyse – Toets Chromebook
@@ -52,7 +52,7 @@ LOCATION:Therm 2
 DESCRIPTION:US en Hemodialyse (202400526)\nToets Chromebook\nTeachers: D. S
  tamatialis\, J.J. Futterer\, M. Versluis\nMap Therm 2: https://use.mazemap
  .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TM101\nFrom TimeEd
- it\, updated 02 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedu
+ it\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedu
  les/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TM101
@@ -60,7 +60,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d8eeddb8c4f88e21c35d@vgroenhuis.github.io
-DTSTAMP:20261202T135317Z
+DTSTAMP:20261207T092320Z
 DTSTART;TZID=Europe/Amsterdam:20270309T124500
 DTEND;TZID=Europe/Amsterdam:20270309T133000
 SUMMARY:US & Hemodialyse – Toets Inzage
@@ -68,7 +68,7 @@ LOCATION:CR 2G
 DESCRIPTION:US en Hemodialyse (202400526)\nToets Inzage\nTeachers: D. Stama
  tialis\, J.J. Futterer\, M. Versluis\nMap CR 2G: https://use.mazemap.com/#
  v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2173\nNote: Resit\nFr
- om TimeEdit\, updated 02 Dec 2026. https://vgroenhuis.github.io/ram-teachi
+ om TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teachi
  ng-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2173
@@ -76,7 +76,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d4896652aa3ea6b6b72e@vgroenhuis.github.io
-DTSTAMP:20261202T135317Z
+DTSTAMP:20261207T092320Z
 DTSTART;TZID=Europe/Amsterdam:20270322T084500
 DTEND;TZID=Europe/Amsterdam:20270322T094500
 SUMMARY:US & Hemodialyse – Toets Chromebook
@@ -84,7 +84,7 @@ LOCATION:NH 205
 DESCRIPTION:US en Hemodialyse (202400526)\nToets Chromebook\nTeachers: D. S
  tamatialis\, J.J. Futterer\, M. Versluis\nMap NH 205: https://use.mazemap.
  com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCNH205\nNote: Resi
- t\nFrom TimeEdit\, updated 02 Dec 2026. https://vgroenhuis.github.io/ram-t
+ t\nFrom TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-t
  eaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCNH205

@@ -258,7 +258,7 @@ try { var t = localStorage.getItem('te_theme'); if (t === 'light' || t === 'dark
 <h2 class="sr-only">All educational activities of a Creative Technology module, with a checkbox per course</h2>
 <header class="page">
   <h1>Creative Technology modules</h1>
-  <p id="subtitle"><span id="ayLabel">Academic year 2026/2027</span> &middot; Creative Technology, University of Twente &middot; updated 02 Dec 2026</p>
+  <p id="subtitle"><span id="ayLabel">Academic year 2026/2027</span> &middot; Creative Technology, University of Twente &middot; updated 07 Dec 2026</p>
 </header>
 
 <div class="toolbar">
@@ -984,7 +984,7 @@ const DATA = {"activities": [{"date": "2027-02-03", "start": "08:45", "end": "12
   if (ays.length) document.getElementById('ayLabel').textContent =
     (ays.length > 1 ? 'Academic years ' : 'Academic year ') + ays.map(y => y + '/' + (y + 1)).join(' and ');
   const ICS = DATA.ics || {};
-  const UPDATED = '02 Dec 2026';
+  const UPDATED = '07 Dec 2026';
   const headerEl = document.querySelector('header.page');
   const subRow = document.createElement('div');
   subRow.className = 'sub-row';
