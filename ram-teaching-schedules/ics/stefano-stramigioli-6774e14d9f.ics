@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:485d42e34a4e6c76682f@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20260902T084500
 DTEND;TZID=Europe/Amsterdam:20260902T103000
 SUMMARY:MDK – Hoorcollege
@@ -36,14 +36,14 @@ LOCATION:OH 218
 DESCRIPTION:Modelling\, Dynamics\, and Kinematics (202200101)\nHoorcollege\
  nTeachers: S. Stramigioli\nMap OH 218: https://use.mazemap.com/#v=1&campus
  id=171&sharepoitype=identifier&sharepoi=HCOH218\nFrom TimeEdit\, updated 0
- 7 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+ 9 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH218
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:730a9845f0e6c2ac5832@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20260909T134500
 DTEND;TZID=Europe/Amsterdam:20260909T153000
 SUMMARY:MDK – Hoorcollege
@@ -51,14 +51,14 @@ LOCATION:HR N109
 DESCRIPTION:Modelling\, Dynamics\, and Kinematics (202200101)\nHoorcollege\
  nTeachers: S. Stramigioli\nMap HR N109: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=HCN109\nFrom TimeEdit\, updated 0
- 7 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+ 9 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c3ef19f720e5a52217e2@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20260916T084500
 DTEND;TZID=Europe/Amsterdam:20260916T103000
 SUMMARY:MDK – Hoorcollege
@@ -66,14 +66,14 @@ LOCATION:OH 218
 DESCRIPTION:Modelling\, Dynamics\, and Kinematics (202200101)\nHoorcollege\
  nTeachers: S. Stramigioli\nMap OH 218: https://use.mazemap.com/#v=1&campus
  id=171&sharepoitype=identifier&sharepoi=HCOH218\nFrom TimeEdit\, updated 0
- 7 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+ 9 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH218
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a9593558f32e3b62ef01@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20260923T104500
 DTEND;TZID=Europe/Amsterdam:20260923T123000
 SUMMARY:MDK – Hoorcollege
@@ -81,14 +81,14 @@ LOCATION:HR N109
 DESCRIPTION:Modelling\, Dynamics\, and Kinematics (202200101)\nHoorcollege\
  nTeachers: S. Stramigioli\nMap HR N109: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=HCN109\nFrom TimeEdit\, updated 0
- 7 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+ 9 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:47fdc33a179aaf7a35bc@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20260930T084500
 DTEND;TZID=Europe/Amsterdam:20260930T103000
 SUMMARY:MDK – Hoorcollege
@@ -96,14 +96,14 @@ LOCATION:HR N109
 DESCRIPTION:Modelling\, Dynamics\, and Kinematics (202200101)\nHoorcollege\
  nTeachers: S. Stramigioli\nMap HR N109: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=HCN109\nFrom TimeEdit\, updated 0
- 7 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+ 9 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:01a720abc65bb2879c09@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261007T104500
 DTEND;TZID=Europe/Amsterdam:20261007T123000
 SUMMARY:MDK – Hoorcollege
@@ -111,14 +111,14 @@ LOCATION:HR N109
 DESCRIPTION:Modelling\, Dynamics\, and Kinematics (202200101)\nHoorcollege\
  nTeachers: S. Stramigioli\nMap HR N109: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=HCN109\nFrom TimeEdit\, updated 0
- 7 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+ 9 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a1b458d1776584cd8cd9@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261014T104500
 DTEND;TZID=Europe/Amsterdam:20261014T123000
 SUMMARY:MDK – Hoorcollege
@@ -126,14 +126,14 @@ LOCATION:HR N109
 DESCRIPTION:Modelling\, Dynamics\, and Kinematics (202200101)\nHoorcollege\
  nTeachers: S. Stramigioli\nMap HR N109: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=HCN109\nFrom TimeEdit\, updated 0
- 7 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+ 9 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fc9c6f03a6e79548c57e@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261021T134500
 DTEND;TZID=Europe/Amsterdam:20261021T173000
 SUMMARY:MDK – Hoorcollege
@@ -141,14 +141,14 @@ LOCATION:HR N109
 DESCRIPTION:Modelling\, Dynamics\, and Kinematics (202200101)\nHoorcollege\
  nTeachers: S. Stramigioli\nMap HR N109: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=HCN109\nFrom TimeEdit\, updated 0
- 7 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+ 9 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f1c74204b3e607d41446@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261104T134500
 DTEND;TZID=Europe/Amsterdam:20261104T161500
 SUMMARY:MDK – Toets Schriftelijk
@@ -156,7 +156,7 @@ LOCATION:SC 1
 DESCRIPTION:Modelling\, Dynamics\, and Kinematics (202200101)\nToets Schrif
  telijk\nTeachers: F. Califano\, S. Stramigioli\nMap SC 1: https://use.maze
  map.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SC012\nFrom Tim
- eEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-sch
+ eEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-sch
  edules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SC012
@@ -164,14 +164,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b3d8784215f225ae34d8@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270118T084500
 DTEND;TZID=Europe/Amsterdam:20270118T111500
 SUMMARY:MDK – Toets Schriftelijk
 LOCATION:*Request Exam Room Allocation
 DESCRIPTION:Modelling\, Dynamics\, and Kinematics (202200101)\nToets Schrif
  telijk\nTeachers: F. Califano\, S. Stramigioli\nNote: Resit\nFrom TimeEdit
- \, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedule
+ \, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedule
  s/
 TRANSP:OPAQUE
 END:VEVENT

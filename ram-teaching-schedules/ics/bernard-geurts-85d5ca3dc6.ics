@@ -28,14 +28,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:54196041789c206fde60@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261110T104500
 DTEND;TZID=Europe/Amsterdam:20261110T123000
 SUMMARY:Num PDE – Hoorcollege
 LOCATION:OH 111
 DESCRIPTION:Numerical Techniques for PDE (191551150)\nHoorcollege\nTeachers
  : B.J. Geurts\nMap OH 111: https://use.mazemap.com/#v=1&campusid=171&share
- poitype=identifier&sharepoi=HCOH111\nFrom TimeEdit\, updated 07 Dec 2026. 
+ poitype=identifier&sharepoi=HCOH111\nFrom TimeEdit\, updated 09 Dec 2026. 
  https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -43,14 +43,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ad7b72f7f81713866d58@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261113T104500
 DTEND;TZID=Europe/Amsterdam:20261113T123000
 SUMMARY:Num PDE – Hoorcollege
 LOCATION:HT 500A
 DESCRIPTION:Numerical Techniques for PDE (191551150)\nHoorcollege\nTeachers
  : B.J. Geurts\nMap HT 500A: https://use.mazemap.com/#v=1&campusid=171&shar
- epoitype=identifier&sharepoi=HCT500A\nFrom TimeEdit\, updated 07 Dec 2026.
+ epoitype=identifier&sharepoi=HCT500A\nFrom TimeEdit\, updated 09 Dec 2026.
   https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCT500A
@@ -58,14 +58,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c5584d2226f0cc7ce7e0@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261117T104500
 DTEND;TZID=Europe/Amsterdam:20261117T123000
 SUMMARY:Num PDE – Hoorcollege
 LOCATION:CR 2G
 DESCRIPTION:Numerical Techniques for PDE (191551150)\nHoorcollege\nTeachers
  : B.J. Geurts\nMap CR 2G: https://use.mazemap.com/#v=1&campusid=171&sharep
- oitype=identifier&sharepoi=CRC2173\nFrom TimeEdit\, updated 07 Dec 2026. h
+ oitype=identifier&sharepoi=CRC2173\nFrom TimeEdit\, updated 09 Dec 2026. h
  ttps://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2173
@@ -73,14 +73,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ee8fca49f5229299c0b9@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261120T084500
 DTEND;TZID=Europe/Amsterdam:20261120T103000
 SUMMARY:Num PDE – Hoorcollege
 LOCATION:HT 500B
 DESCRIPTION:Numerical Techniques for PDE (191551150)\nHoorcollege\nTeachers
  : B.J. Geurts\nMap HT 500B: https://use.mazemap.com/#v=1&campusid=171&shar
- epoitype=identifier&sharepoi=HCT500B\nFrom TimeEdit\, updated 07 Dec 2026.
+ epoitype=identifier&sharepoi=HCT500B\nFrom TimeEdit\, updated 09 Dec 2026.
   https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCT500B
@@ -88,7 +88,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a457c8f5048a81e1c873@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261120T104500
 DTEND;TZID=Europe/Amsterdam:20261120T123000
 SUMMARY:Num PDE – Zelfstudie met begeleiding
@@ -96,7 +96,7 @@ LOCATION:CR 3E
 DESCRIPTION:Numerical Techniques for PDE (191551150)\nZelfstudie met begele
  iding\nTeachers: B.J. Geurts\, T.M. Tyranowski\nMap CR 3E: https://use.maz
  emap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3182\nFrom 
- TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-
+ TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-
  schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3182
@@ -104,14 +104,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5e099609ad749712138f@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261124T104500
 DTEND;TZID=Europe/Amsterdam:20261124T123000
 SUMMARY:Num PDE – Hoorcollege
 LOCATION:HT 500B
 DESCRIPTION:Numerical Techniques for PDE (191551150)\nHoorcollege\nTeachers
  : B.J. Geurts\nMap HT 500B: https://use.mazemap.com/#v=1&campusid=171&shar
- epoitype=identifier&sharepoi=HCT500B\nFrom TimeEdit\, updated 07 Dec 2026.
+ epoitype=identifier&sharepoi=HCT500B\nFrom TimeEdit\, updated 09 Dec 2026.
   https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCT500B
@@ -119,14 +119,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6978cd6ae38825848fb1@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261127T084500
 DTEND;TZID=Europe/Amsterdam:20261127T103000
 SUMMARY:Num PDE – Hoorcollege
 LOCATION:RA 3237
 DESCRIPTION:Numerical Techniques for PDE (191551150)\nHoorcollege\nTeachers
  : B.J. Geurts\nMap RA 3237: https://use.mazemap.com/#v=1&campusid=171&shar
- epoitype=identifier&sharepoi=RA3237\nFrom TimeEdit\, updated 07 Dec 2026. 
+ epoitype=identifier&sharepoi=RA3237\nFrom TimeEdit\, updated 09 Dec 2026. 
  https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA3237
@@ -134,7 +134,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:edb163293a2696f34850@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261127T104500
 DTEND;TZID=Europe/Amsterdam:20261127T123000
 SUMMARY:Num PDE – Zelfstudie met begeleiding
@@ -142,7 +142,7 @@ LOCATION:OH 116
 DESCRIPTION:Numerical Techniques for PDE (191551150)\nZelfstudie met begele
  iding\nTeachers: B.J. Geurts\, T.M. Tyranowski\nMap OH 116: https://use.ma
  zemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCOH116\nFrom
-  TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching
+  TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching
  -schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH116
@@ -150,7 +150,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:71df03daa2f6568b39ee@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261204T104500
 DTEND;TZID=Europe/Amsterdam:20261204T123000
 SUMMARY:Num PDE – Zelfstudie met begeleiding
@@ -158,7 +158,7 @@ LOCATION:CR 3A
 DESCRIPTION:Numerical Techniques for PDE (191551150)\nZelfstudie met begele
  iding\nTeachers: B.J. Geurts\, T.M. Tyranowski\nMap CR 3A: https://use.maz
  emap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3173\nFrom 
- TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-
+ TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-
  schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3173
@@ -166,7 +166,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:57230f496003a51cf106@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261211T104500
 DTEND;TZID=Europe/Amsterdam:20261211T123000
 SUMMARY:Num PDE – Zelfstudie met begeleiding
@@ -174,7 +174,7 @@ LOCATION:HB 2F
 DESCRIPTION:Numerical Techniques for PDE (191551150)\nZelfstudie met begele
  iding\nTeachers: B.J. Geurts\, T.M. Tyranowski\nMap HB 2F: https://use.maz
  emap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2011\nFrom 
- TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-
+ TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-
  schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2011
@@ -182,7 +182,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ab55e5b3aa756dbed4a4@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261218T104500
 DTEND;TZID=Europe/Amsterdam:20261218T123000
 SUMMARY:Num PDE – Zelfstudie met begeleiding
@@ -190,7 +190,7 @@ LOCATION:RA 2231
 DESCRIPTION:Numerical Techniques for PDE (191551150)\nZelfstudie met begele
  iding\nTeachers: B.J. Geurts\, T.M. Tyranowski\nMap RA 2231: https://use.m
  azemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA2231\nFrom
-  TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching
+  TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching
  -schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2231
@@ -198,7 +198,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:90f0fdf4ccdea61e8434@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270115T104500
 DTEND;TZID=Europe/Amsterdam:20270115T123000
 SUMMARY:Num PDE – Zelfstudie met begeleiding
@@ -206,7 +206,7 @@ LOCATION:CR 3F
 DESCRIPTION:Numerical Techniques for PDE (191551150)\nZelfstudie met begele
  iding\nTeachers: B.J. Geurts\, T.M. Tyranowski\nMap CR 3F: https://use.maz
  emap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3186\nFrom 
- TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-
+ TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-
  schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3186
@@ -214,7 +214,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:989d2a10f81e41ae6c08@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270122T104500
 DTEND;TZID=Europe/Amsterdam:20270122T123000
 SUMMARY:Num PDE – Responsiecollege
@@ -222,14 +222,14 @@ LOCATION:DR 102B
 DESCRIPTION:Numerical Techniques for PDE (191551150)\nResponsiecollege\nTea
  chers: B.J. Geurts\, T.M. Tyranowski\nMap DR 102B: https://use.mazemap.com
  /#v=1&campusid=171&sharepoitype=identifier&sharepoi=DR102B\nFrom TimeEdit\
- , updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+ , updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=DR102B
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7ed429163b04a8110dae@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270202T134500
 DTEND;TZID=Europe/Amsterdam:20270202T173000
 SUMMARY:PDV – Colstructie
@@ -237,21 +237,21 @@ LOCATION:SP 5
 DESCRIPTION:Partiële Differentiaalvergelijkingen (202000703)\nColstructie\
  nTeachers: B.J. Geurts\, L.A. van Goor\nMap SP 5: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC110\nFrom TimeEdit\,
-  updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC110
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:115e53d4aaf1d416fda0@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270203T084500
 DTEND;TZID=Europe/Amsterdam:20270203T103000
 SUMMARY:Model Reduction – Werkcollege
 LOCATION:LA 2211
 DESCRIPTION:Model Reduction (202400636)\nWerkcollege\nTeachers: B.J. Geurts
  \, S.M. Glas\nMap LA 2211: https://use.mazemap.com/#v=1&campusid=171&share
- poitype=identifier&sharepoi=LA2211\nFrom TimeEdit\, updated 07 Dec 2026. h
+ poitype=identifier&sharepoi=LA2211\nFrom TimeEdit\, updated 09 Dec 2026. h
  ttps://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2211
@@ -259,14 +259,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b338518930e3ac73d44b@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270203T134500
 DTEND;TZID=Europe/Amsterdam:20270203T153000
 SUMMARY:Model Reduction – Hoorcollege
 LOCATION:LA 2209
 DESCRIPTION:Model Reduction (202400636)\nHoorcollege\nTeachers: B.J. Geurts
  \, S.M. Glas\nMap LA 2209: https://use.mazemap.com/#v=1&campusid=171&share
- poitype=identifier&sharepoi=LA2209\nFrom TimeEdit\, updated 07 Dec 2026. h
+ poitype=identifier&sharepoi=LA2209\nFrom TimeEdit\, updated 09 Dec 2026. h
  ttps://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2209
@@ -274,14 +274,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3d66ca74b8ddc0e1d960@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270208T104500
 DTEND;TZID=Europe/Amsterdam:20270208T123000
 SUMMARY:Model Reduction – Hoorcollege
 LOCATION:HB 2B
 DESCRIPTION:Model Reduction (202400636)\nHoorcollege\nTeachers: B.J. Geurts
  \, S.M. Glas\nMap HB 2B: https://use.mazemap.com/#v=1&campusid=171&sharepo
- itype=identifier&sharepoi=CRB2003\nFrom TimeEdit\, updated 07 Dec 2026. ht
+ itype=identifier&sharepoi=CRB2003\nFrom TimeEdit\, updated 09 Dec 2026. ht
  tps://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2003
@@ -289,14 +289,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:69b26728bcfd0f0680d7@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270210T104500
 DTEND;TZID=Europe/Amsterdam:20270210T123000
 SUMMARY:Model Reduction – Werkcollege
 LOCATION:HB 2D
 DESCRIPTION:Model Reduction (202400636)\nWerkcollege\nTeachers: B.J. Geurts
  \, S.M. Glas\nMap HB 2D: https://use.mazemap.com/#v=1&campusid=171&sharepo
- itype=identifier&sharepoi=CRB2007\nFrom TimeEdit\, updated 07 Dec 2026. ht
+ itype=identifier&sharepoi=CRB2007\nFrom TimeEdit\, updated 09 Dec 2026. ht
  tps://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2007
@@ -304,7 +304,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6cccead551e5d766db3e@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270211T134500
 DTEND;TZID=Europe/Amsterdam:20270211T173000
 SUMMARY:PDV – Colstructie
@@ -312,21 +312,21 @@ LOCATION:SP 2
 DESCRIPTION:Partiële Differentiaalvergelijkingen (202000703)\nColstructie\
  nTeachers: B.J. Geurts\, L.A. van Goor\nMap SP 2: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC105\nFrom TimeEdit\,
-  updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC105
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c11ac6bc2cf139dc7651@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270215T104500
 DTEND;TZID=Europe/Amsterdam:20270215T123000
 SUMMARY:Model Reduction – Hoorcollege
 LOCATION:LA 2207
 DESCRIPTION:Model Reduction (202400636)\nHoorcollege\nTeachers: B.J. Geurts
  \, S.M. Glas\nMap LA 2207: https://use.mazemap.com/#v=1&campusid=171&share
- poitype=identifier&sharepoi=LA2207\nFrom TimeEdit\, updated 07 Dec 2026. h
+ poitype=identifier&sharepoi=LA2207\nFrom TimeEdit\, updated 09 Dec 2026. h
  ttps://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2207
@@ -334,7 +334,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:96a2926ff3e7f81c48d7@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270216T134500
 DTEND;TZID=Europe/Amsterdam:20270216T173000
 SUMMARY:PDV – Colstructie
@@ -342,21 +342,21 @@ LOCATION:SP 5
 DESCRIPTION:Partiële Differentiaalvergelijkingen (202000703)\nColstructie\
  nTeachers: B.J. Geurts\, L.A. van Goor\nMap SP 5: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC110\nFrom TimeEdit\,
-  updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC110
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d98c78558ad6c5eb8354@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270217T084500
 DTEND;TZID=Europe/Amsterdam:20270217T103000
 SUMMARY:Model Reduction – Werkcollege
 LOCATION:HB 2D
 DESCRIPTION:Model Reduction (202400636)\nWerkcollege\nTeachers: B.J. Geurts
  \, S.M. Glas\nMap HB 2D: https://use.mazemap.com/#v=1&campusid=171&sharepo
- itype=identifier&sharepoi=CRB2007\nFrom TimeEdit\, updated 07 Dec 2026. ht
+ itype=identifier&sharepoi=CRB2007\nFrom TimeEdit\, updated 09 Dec 2026. ht
  tps://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2007
@@ -364,14 +364,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:589d15afa8c32008a114@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270301T104500
 DTEND;TZID=Europe/Amsterdam:20270301T123000
 SUMMARY:Model Reduction – Hoorcollege
 LOCATION:OH 110
 DESCRIPTION:Model Reduction (202400636)\nHoorcollege\nTeachers: B.J. Geurts
  \, S.M. Glas\nMap OH 110: https://use.mazemap.com/#v=1&campusid=171&sharep
- oitype=identifier&sharepoi=HCOH110\nFrom TimeEdit\, updated 07 Dec 2026. h
+ oitype=identifier&sharepoi=HCOH110\nFrom TimeEdit\, updated 09 Dec 2026. h
  ttps://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH110
@@ -379,7 +379,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:bf2562061b130f188c5d@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270302T134500
 DTEND;TZID=Europe/Amsterdam:20270302T173000
 SUMMARY:PDV – Colstructie
@@ -387,21 +387,21 @@ LOCATION:SP 5
 DESCRIPTION:Partiële Differentiaalvergelijkingen (202000703)\nColstructie\
  nTeachers: B.J. Geurts\, L.A. van Goor\nMap SP 5: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC110\nFrom TimeEdit\,
-  updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC110
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4326d78e91373bf025bc@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270303T084500
 DTEND;TZID=Europe/Amsterdam:20270303T103000
 SUMMARY:Model Reduction – Werkcollege
 LOCATION:HB 2B
 DESCRIPTION:Model Reduction (202400636)\nWerkcollege\nTeachers: B.J. Geurts
  \, S.M. Glas\nMap HB 2B: https://use.mazemap.com/#v=1&campusid=171&sharepo
- itype=identifier&sharepoi=CRB2003\nFrom TimeEdit\, updated 07 Dec 2026. ht
+ itype=identifier&sharepoi=CRB2003\nFrom TimeEdit\, updated 09 Dec 2026. ht
  tps://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2003
@@ -409,14 +409,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e93d37afb82766d5a81f@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270308T104500
 DTEND;TZID=Europe/Amsterdam:20270308T123000
 SUMMARY:Model Reduction – Hoorcollege
 LOCATION:HB 2B
 DESCRIPTION:Model Reduction (202400636)\nHoorcollege\nTeachers: B.J. Geurts
  \, S.M. Glas\nMap HB 2B: https://use.mazemap.com/#v=1&campusid=171&sharepo
- itype=identifier&sharepoi=CRB2003\nFrom TimeEdit\, updated 07 Dec 2026. ht
+ itype=identifier&sharepoi=CRB2003\nFrom TimeEdit\, updated 09 Dec 2026. ht
  tps://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2003
@@ -424,7 +424,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b7dcc406da42135f2cbd@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270309T134500
 DTEND;TZID=Europe/Amsterdam:20270309T173000
 SUMMARY:PDV – Colstructie
@@ -432,21 +432,21 @@ LOCATION:SP 5
 DESCRIPTION:Partiële Differentiaalvergelijkingen (202000703)\nColstructie\
  nTeachers: B.J. Geurts\, L.A. van Goor\nMap SP 5: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC110\nFrom TimeEdit\,
-  updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC110
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:690d60978f3024e866cf@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270310T134500
 DTEND;TZID=Europe/Amsterdam:20270310T153000
 SUMMARY:Model Reduction – Project begeleid
 LOCATION:HB 2B
 DESCRIPTION:Model Reduction (202400636)\nProject begeleid\nTeachers: B.J. G
  eurts\, S.M. Glas\nMap HB 2B: https://use.mazemap.com/#v=1&campusid=171&sh
- arepoitype=identifier&sharepoi=CRB2003\nFrom TimeEdit\, updated 07 Dec 202
+ arepoitype=identifier&sharepoi=CRB2003\nFrom TimeEdit\, updated 09 Dec 202
  6. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2003
@@ -454,14 +454,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5734372b25a12d3901b2@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270315T104500
 DTEND;TZID=Europe/Amsterdam:20270315T123000
 SUMMARY:Model Reduction – Hoorcollege
 LOCATION:LA 2207
 DESCRIPTION:Model Reduction (202400636)\nHoorcollege\nTeachers: B.J. Geurts
  \nMap LA 2207: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
- tifier&sharepoi=LA2207\nFrom TimeEdit\, updated 07 Dec 2026. https://vgroe
+ tifier&sharepoi=LA2207\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroe
  nhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2207
@@ -469,7 +469,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2e15b6d5980444a83e8b@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270316T134500
 DTEND;TZID=Europe/Amsterdam:20270316T173000
 SUMMARY:PDV – Colstructie
@@ -477,21 +477,21 @@ LOCATION:SP 5
 DESCRIPTION:Partiële Differentiaalvergelijkingen (202000703)\nColstructie\
  nTeachers: B.J. Geurts\, L.A. van Goor\nMap SP 5: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC110\nFrom TimeEdit\,
-  updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC110
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:252306b4809a35fe746e@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270318T084500
 DTEND;TZID=Europe/Amsterdam:20270318T103000
 SUMMARY:Model Reduction – Project begeleid
 LOCATION:HB 2B
 DESCRIPTION:Model Reduction (202400636)\nProject begeleid\nTeachers: B.J. G
  eurts\nMap HB 2B: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
- dentifier&sharepoi=CRB2003\nFrom TimeEdit\, updated 07 Dec 2026. https://v
+ dentifier&sharepoi=CRB2003\nFrom TimeEdit\, updated 09 Dec 2026. https://v
  groenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2003
@@ -499,14 +499,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b14d17bf56a5afab155b@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270322T104500
 DTEND;TZID=Europe/Amsterdam:20270322T123000
 SUMMARY:Model Reduction – Hoorcollege
 LOCATION:HB 2D
 DESCRIPTION:Model Reduction (202400636)\nHoorcollege\nTeachers: B.J. Geurts
  \, S.M. Glas\nMap HB 2D: https://use.mazemap.com/#v=1&campusid=171&sharepo
- itype=identifier&sharepoi=CRB2007\nFrom TimeEdit\, updated 07 Dec 2026. ht
+ itype=identifier&sharepoi=CRB2007\nFrom TimeEdit\, updated 09 Dec 2026. ht
  tps://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2007
@@ -514,7 +514,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0e8c63a900255ba8c5de@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270323T134500
 DTEND;TZID=Europe/Amsterdam:20270323T173000
 SUMMARY:PDV – Colstructie
@@ -522,21 +522,21 @@ LOCATION:SP 5
 DESCRIPTION:Partiële Differentiaalvergelijkingen (202000703)\nColstructie\
  nTeachers: B.J. Geurts\, L.A. van Goor\nMap SP 5: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC110\nFrom TimeEdit\,
-  updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
+  updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC110
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3fbba1cfe354111cf36d@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270325T084500
 DTEND;TZID=Europe/Amsterdam:20270325T103000
 SUMMARY:Model Reduction – Project begeleid
 LOCATION:HB 2B
 DESCRIPTION:Model Reduction (202400636)\nProject begeleid\nTeachers: B.J. G
  eurts\, S.M. Glas\nMap HB 2B: https://use.mazemap.com/#v=1&campusid=171&sh
- arepoitype=identifier&sharepoi=CRB2003\nFrom TimeEdit\, updated 07 Dec 202
+ arepoitype=identifier&sharepoi=CRB2003\nFrom TimeEdit\, updated 09 Dec 202
  6. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2003
@@ -544,14 +544,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:513919b92a8de7a340d3@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270401T084500
 DTEND;TZID=Europe/Amsterdam:20270401T103000
 SUMMARY:Model Reduction – Project begeleid
 LOCATION:LA 2207
 DESCRIPTION:Model Reduction (202400636)\nProject begeleid\nTeachers: B.J. G
  eurts\, S.M. Glas\nMap LA 2207: https://use.mazemap.com/#v=1&campusid=171&
- sharepoitype=identifier&sharepoi=LA2207\nFrom TimeEdit\, updated 07 Dec 20
+ sharepoitype=identifier&sharepoi=LA2207\nFrom TimeEdit\, updated 09 Dec 20
  26. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2207
@@ -559,14 +559,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2e8efa8b1ff01fb04171@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270405T104500
 DTEND;TZID=Europe/Amsterdam:20270405T123000
 SUMMARY:Model Reduction – Hoorcollege
 LOCATION:HB 2B
 DESCRIPTION:Model Reduction (202400636)\nHoorcollege\nTeachers: B.J. Geurts
  \nMap HB 2B: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identi
- fier&sharepoi=CRB2003\nFrom TimeEdit\, updated 07 Dec 2026. https://vgroen
+ fier&sharepoi=CRB2003\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroen
  huis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2003
@@ -574,14 +574,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ac9c98012519cde90fff@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270405T134500
 DTEND;TZID=Europe/Amsterdam:20270405T163000
 SUMMARY:PDV – Vragenuur
 LOCATION:CR 2L
 DESCRIPTION:Partiële Differentiaalvergelijkingen (202000703)\nVragenuur\nT
  eachers: B.J. Geurts\nMap CR 2L: https://use.mazemap.com/#v=1&campusid=171
- &sharepoitype=identifier&sharepoi=CRC2178\nFrom TimeEdit\, updated 07 Dec 
+ &sharepoitype=identifier&sharepoi=CRC2178\nFrom TimeEdit\, updated 09 Dec 
  2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2178
@@ -589,49 +589,49 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:830ef21778b2be9a9194@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270406T134500
 DTEND;TZID=Europe/Amsterdam:20270406T154500
 SUMMARY:PDV – Toets Schriftelijk
 LOCATION:*Request Exam Room Allocation
 DESCRIPTION:Partiële Differentiaalvergelijkingen (202000703)\nToets Schrif
- telijk\nTeachers: B.J. Geurts\nFrom TimeEdit\, updated 07 Dec 2026. https:
+ telijk\nTeachers: B.J. Geurts\nFrom TimeEdit\, updated 09 Dec 2026. https:
  //vgroenhuis.github.io/ram-teaching-schedules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:89fdfe661fc679ca46e2@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270412T134500
 DTEND;TZID=Europe/Amsterdam:20270412T154500
 SUMMARY:Model Reduction – Toets Schriftelijk
 LOCATION:*Request Exam Room Allocation
 DESCRIPTION:Model Reduction (202400636)\nToets Schriftelijk\nTeachers: B.J.
-  Geurts\nFrom TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io
+  Geurts\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io
  /ram-teaching-schedules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7d42099bb60c5f032e3a@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270416T084500
 DTEND;TZID=Europe/Amsterdam:20270416T104500
 SUMMARY:PDV – Toets Schriftelijk
 LOCATION:*Request Exam Room Allocation
 DESCRIPTION:Partiële Differentiaalvergelijkingen (202000703)\nToets Schrif
- telijk\nTeachers: B.J. Geurts\nNote: Resit\nFrom TimeEdit\, updated 07 Dec
+ telijk\nTeachers: B.J. Geurts\nNote: Resit\nFrom TimeEdit\, updated 09 Dec
   2026. https://vgroenhuis.github.io/ram-teaching-schedules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a221401e3cd716da39d2@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20270628T084500
 DTEND;TZID=Europe/Amsterdam:20270628T104500
 SUMMARY:Model Reduction – Toets Schriftelijk
 LOCATION:*Request Exam Room Allocation
 DESCRIPTION:Model Reduction (202400636)\nToets Schriftelijk\nTeachers: B.J.
-  Geurts\nNote: Resit\nFrom TimeEdit\, updated 07 Dec 2026. https://vgroenh
+  Geurts\nNote: Resit\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenh
  uis.github.io/ram-teaching-schedules/
 TRANSP:OPAQUE
 END:VEVENT

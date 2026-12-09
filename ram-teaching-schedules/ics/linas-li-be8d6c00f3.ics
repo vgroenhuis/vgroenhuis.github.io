@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d4568556911cf63036a6@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20260831T104500
 DTEND;TZID=Europe/Amsterdam:20260831T173000
 SUMMARY:Hackathon – Project begeleid
@@ -36,7 +36,7 @@ LOCATION:ZI A138
 DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
  \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Tech\nFro
- m TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teachin
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teachin
  g-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -44,7 +44,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9d67a8ab03abf4518011@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20260901T084500
 DTEND;TZID=Europe/Amsterdam:20260901T173000
 SUMMARY:Hackathon – Project begeleid
@@ -52,7 +52,7 @@ LOCATION:ZI A138
 DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
  \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Tech\nFro
- m TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teachin
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teachin
  g-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -60,7 +60,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cd781e4ba4f1051e1693@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20260902T084500
 DTEND;TZID=Europe/Amsterdam:20260902T173000
 SUMMARY:Hackathon – Project begeleid
@@ -68,7 +68,7 @@ LOCATION:ZI A138
 DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
  \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Tech\nFro
- m TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teachin
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teachin
  g-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -76,7 +76,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1bc8c0e2f7a67a7e5965@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261026T154500
 DTEND;TZID=Europe/Amsterdam:20261026T173000
 SUMMARY:Hackathon – Project begeleid
@@ -84,7 +84,7 @@ LOCATION:ZI A138
 DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
  \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Tech\nFro
- m TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teachin
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teachin
  g-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -92,7 +92,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:43c1abe3650ce9b1f822@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261027T084500
 DTEND;TZID=Europe/Amsterdam:20261027T173000
 SUMMARY:Hackathon – Project begeleid
@@ -100,7 +100,7 @@ LOCATION:ZI A138
 DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
  \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Tech\nFro
- m TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teachin
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teachin
  g-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -108,7 +108,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3a6b32aa17d5927fa8cb@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261028T084500
 DTEND;TZID=Europe/Amsterdam:20261028T220000
 SUMMARY:Hackathon – Project begeleid
@@ -116,7 +116,7 @@ LOCATION:ZI A138
 DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
  \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Tech\nFro
- m TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teachin
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teachin
  g-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -124,7 +124,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:327df582fe234f331986@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261029T084500
 DTEND;TZID=Europe/Amsterdam:20261029T220000
 SUMMARY:Hackathon – Project begeleid
@@ -132,7 +132,7 @@ LOCATION:ZI A138
 DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
  \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Tech\nFro
- m TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teachin
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teachin
  g-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -140,7 +140,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:65ef4da278a759a4bacc@vgroenhuis.github.io
-DTSTAMP:20261207T092320Z
+DTSTAMP:20261209T132728Z
 DTSTART;TZID=Europe/Amsterdam:20261030T084500
 DTEND;TZID=Europe/Amsterdam:20261030T173000
 SUMMARY:Hackathon – Project begeleid
@@ -148,7 +148,7 @@ LOCATION:ZI A138
 DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
  \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Tech\nFro
- m TimeEdit\, updated 07 Dec 2026. https://vgroenhuis.github.io/ram-teachin
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/ram-teachin
  g-schedules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
