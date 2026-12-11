@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M5A Professional Development M5B
+X-WR-CALDESC:Educational activities of Professional Development M5B in Crea
+ tive Technology module M5A Smart Technology\, University of Twente\, from 
+ TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5b7c07d79c8998fee1c3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260908T154500
+DTEND;TZID=Europe/Amsterdam:20260908T173000
+SUMMARY:ProfDev – Hoorcollege
+LOCATION:HB 2F
+DESCRIPTION:Professional Development M5B (202600262)\nHoorcollege\nTeachers
+ : R.B.M. Oumenad\nMap HB 2F: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=CRB2011\nNote: Only for minor students\nModu
+ le: M5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2011
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2f15e1e98b6e4257aaf5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261105T084500
+DTEND;TZID=Europe/Amsterdam:20261105T123000
+SUMMARY:ProfDev – Presentatie(s)
+LOCATION:RA 2334
+DESCRIPTION:Professional Development M5B (202600262)\nPresentatie(s)\nTeach
+ ers: R.B.M. Oumenad\nMap RA 2334: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=RA2334\nModule: M5A Smart Technology\, 
+ M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroen
+ huis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2334
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1a604934e0ad404f33b7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261105T134500
+DTEND;TZID=Europe/Amsterdam:20261105T173000
+SUMMARY:ProfDev – Presentatie(s)
+LOCATION:RA 3237\, RA 3334
+DESCRIPTION:Professional Development M5B (202600262)\nPresentatie(s)\nTeach
+ ers: R.B.M. Oumenad\nMap RA 3237: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=RA3237\nMap RA 3334: https://use.mazema
+ p.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA3334\nModule: M
+ 5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA3237
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

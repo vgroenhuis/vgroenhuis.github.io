@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M7 M7 Hands-on AI
+X-WR-CALDESC:Educational activities of M7 Hands-on AI in Creative Technolog
+ y module M7 Hands-on AI\, University of Twente\, from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:07ee11822da9cb5e9eae@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270203T084500
+DTEND;TZID=Europe/Amsterdam:20270203T103000
+SUMMARY:M7 Hands-on AI – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:M7 Hands-on AI (202300275)\nHoorcollege\nTeachers: A.H. Mader\,
+  A.K. Poole\, E.M.A. Konig\nMap RA 2501: https://use.mazemap.com/#v=1&camp
+ usid=171&sharepoitype=identifier&sharepoi=RA2501\nNote: Kick-off\nModule: 
+ M7 Hands-on AI\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.gi
+ thub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:07232606afe3d1be774b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270318T153000
+DTEND;TZID=Europe/Amsterdam:20270318T200000
+SUMMARY:M7 Hands-on AI – Overig niet-onderwijsgerelateerd
+LOCATION:
+DESCRIPTION:M7 Hands-on AI (202300275)\nOverig niet-onderwijsgerelateerd\nN
+ ote: Master Open Day\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M6 UX Theory
+X-WR-CALDESC:Educational activities of UX Theory in Creative Technology mod
+ ule M6 Interaction Design\, University of Twente\, from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:725606e87aa299ed2cd8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270129T084500
+DTEND;TZID=Europe/Amsterdam:20270129T173000
+SUMMARY:UX Theory – Presentatie(s)
+LOCATION:SP 1\, SP 2\, SP 3\, SP 4\, SP 5
+DESCRIPTION:UX Theory (202600108)\nDesResUX Project 202400411\, DesResUX Pr
+ oject 202402061\nPresentatie(s)\nTeachers: C. Tjahja\, D. Reidsma\, D.P. D
+ avison\, L. Gatti\, L. Sánchez Chamorro\, R. Klaassen\, R.R. Noortman\, R
+ .W. van Delden\nMap SP 1: https://use.mazemap.com/#v=1&campusid=171&sharep
+ oitype=identifier&sharepoi=SPC101\nMap SP 2: https://use.mazemap.com/#v=1&
+ campusid=171&sharepoitype=identifier&sharepoi=SPC105\nMap SP 3: https://us
+ e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC102\nM
+ ap SP 4: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier
+ &sharepoi=SPC106\nMap SP 5: https://use.mazemap.com/#v=1&campusid=171&shar
+ epoitype=identifier&sharepoi=SPC110\nModule: M6 Interaction Design\nFrom T
+ imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC101
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

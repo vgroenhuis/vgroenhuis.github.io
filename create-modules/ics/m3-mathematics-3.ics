@@ -1,0 +1,523 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M3 Mathematics 3
+X-WR-CALDESC:Educational activities of Mathematics 3 in Creative Technology
+  module M3 Living and Working Tomorrow\, University of Twente\, from TimeE
+ dit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:30cc40d29e3e0baebe4b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270203T134500
+DTEND;TZID=Europe/Amsterdam:20270203T153000
+SUMMARY:Math 3 – Hoorcollege
+LOCATION:HR N109
+DESCRIPTION:Mathematics 3 (202500544)\nHoorcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap HR N109: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=HCN109\nModule: M3 Living and Workin
+ g Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCN109
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:aa07c7bcdd0f5db2fba3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270204T084500
+DTEND;TZID=Europe/Amsterdam:20270204T103000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:CR 2K
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, S. Piceghello\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=CRC2183\nModule: M3 Living and Working Tomor
+ row\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ ate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:57974ac014075a805572@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270204T104500
+DTEND;TZID=Europe/Amsterdam:20270204T123000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:CR 2K
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=CRC2183\nModule: M3 Living and Working
+  Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:017f793ae3cd11e9eab1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270208T134500
+DTEND;TZID=Europe/Amsterdam:20270208T153000
+SUMMARY:Math 3 – Hoorcollege
+LOCATION:HR N109
+DESCRIPTION:Mathematics 3 (202500544)\nHoorcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap HR N109: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=HCN109\nModule: M3 Living and Workin
+ g Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCN109
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6786a92dc013c4d3e11c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270210T084500
+DTEND;TZID=Europe/Amsterdam:20270210T103000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:TL 2275
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap TL 2275: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=TL2275\nModule: M3 Living and Workin
+ g Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL2275
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2451dee00e6a34c30e5a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270215T134500
+DTEND;TZID=Europe/Amsterdam:20270215T153000
+SUMMARY:Math 3 – Hoorcollege
+LOCATION:HT 900
+DESCRIPTION:Mathematics 3 (202500544)\nHoorcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap HT 900: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=HCT900\nModule: M3 Living and Working
+  Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9d3f2d57ea37eea7f060@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270217T084500
+DTEND;TZID=Europe/Amsterdam:20270217T103000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:SP 2
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, S. Piceghello\nMap SP 2: https://use.mazemap.com/#v=1&campusid=171&shar
+ epoitype=identifier&sharepoi=SPC105\nModule: M3 Living and Working Tomorro
+ w\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ e-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC105
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d9bc57dcad96d011baff@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270217T104500
+DTEND;TZID=Europe/Amsterdam:20270217T123000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:SP 2
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap SP 2: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=SPC105\nModule: M3 Living and Working T
+ omorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io
+ /create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC105
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5c1bbca797c4aa2fb56d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270218T134500
+DTEND;TZID=Europe/Amsterdam:20270218T153000
+SUMMARY:Math 3 – Hoorcollege
+LOCATION:HR N109
+DESCRIPTION:Mathematics 3 (202500544)\nHoorcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap HR N109: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=HCN109\nModule: M3 Living and Workin
+ g Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCN109
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:68d0e91055c8883b6ac0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270301T134500
+DTEND;TZID=Europe/Amsterdam:20270301T153000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:HT 900
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap HT 900: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=HCT900\nModule: M3 Living and Working
+  Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f61de5073aac03867d83@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270302T123000
+DTEND;TZID=Europe/Amsterdam:20270302T154500
+SUMMARY:Math 3 – Overig onderwijs
+LOCATION:OH 115
+DESCRIPTION:Mathematics 3 (202500544)\nOverig onderwijs\nTeachers: E.L. de 
+ Weerd\, M. C. van der Weele\, S. Piceghello\nMap OH 115: https://use.mazem
+ ap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCOH115\nNote: G
+ roup test\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH115
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f313f39c4558230b202c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270303T084500
+DTEND;TZID=Europe/Amsterdam:20270303T123000
+SUMMARY:Math 3 – Overig onderwijs
+LOCATION:SP 4
+DESCRIPTION:Mathematics 3 (202500544)\nOverig onderwijs\nTeachers: E.L. de 
+ Weerd\, M. C. van der Weele\, S. Piceghello\nMap SP 4: https://use.mazemap
+ .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC106\nNote: Grou
+ p test\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09
+  Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC106
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5d0630c94dd2fc99f40f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270304T084500
+DTEND;TZID=Europe/Amsterdam:20270304T103000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:DR 124
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, S. Piceghello\nMap DR 124: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=DR124\nModule: M3 Living and Working Tomorr
+ ow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/crea
+ te-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR124
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0f4e1acaf78d7ece15ed@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270304T104500
+DTEND;TZID=Europe/Amsterdam:20270304T123000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:DR 124
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap DR 124: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=DR124\nModule: M3 Living and Working 
+ Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.i
+ o/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR124
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2363ee8ef5271c27dbe8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270305T084500
+DTEND;TZID=Europe/Amsterdam:20270305T101500
+SUMMARY:Math 3 – Toets Schriftelijk
+LOCATION:NH 207\, NH 209
+DESCRIPTION:Mathematics 3 (202500544)\nToets Schriftelijk\nTeachers: E.L. d
+ e Weerd\, M. C. van der Weele\nMap NH 207: https://use.mazemap.com/#v=1&ca
+ mpusid=171&sharepoitype=identifier&sharepoi=HCNH207\nMap NH 209: https://u
+ se.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCNH209\
+ nNote: Exam 1\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH207
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a3ab56d6302d9baf851f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270308T134500
+DTEND;TZID=Europe/Amsterdam:20270308T153000
+SUMMARY:Math 3 – Hoorcollege
+LOCATION:HR N109
+DESCRIPTION:Mathematics 3 (202500544)\nHoorcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap HR N109: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=HCN109\nModule: M3 Living and Workin
+ g Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCN109
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e3e6364d9c680d273b36@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270309T134500
+DTEND;TZID=Europe/Amsterdam:20270309T153000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:NH 115
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, S. Piceghello\nMap NH 115: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=HCNH115\nModule: M3 Living and Working Tomo
+ rrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ eate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH115
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1ddc8f988947c088ef27@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270309T154500
+DTEND;TZID=Europe/Amsterdam:20270309T173000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:NH 115
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap NH 115: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=HCNH115\nModule: M3 Living and Workin
+ g Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH115
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:27c18946763df1df8d7f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270310T084500
+DTEND;TZID=Europe/Amsterdam:20270310T103000
+SUMMARY:Math 3 – Hoorcollege
+LOCATION:HR N109
+DESCRIPTION:Mathematics 3 (202500544)\nHoorcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap HR N109: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=HCN109\nModule: M3 Living and Workin
+ g Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCN109
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c076a6e191e40b2f6e32@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270311T084500
+DTEND;TZID=Europe/Amsterdam:20270311T103000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:TL 1336
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap TL 1336: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=TL1336\nModule: M3 Living and Workin
+ g Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL1336
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:53e81f1453feb7664541@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270311T104500
+DTEND;TZID=Europe/Amsterdam:20270311T123000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:TL 1336
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap TL 1336: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=TL1336\nModule: M3 Living and Workin
+ g Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL1336
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0ad764c04e4569360dfe@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270315T134500
+DTEND;TZID=Europe/Amsterdam:20270315T153000
+SUMMARY:Math 3 – Hoorcollege
+LOCATION:WA 3
+DESCRIPTION:Mathematics 3 (202500544)\nHoorcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap WA 3: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=WA143\nModule: M3 Living and Working To
+ morrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+ create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=WA143
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1e2c71e3ac3dd87c4a57@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270318T084500
+DTEND;TZID=Europe/Amsterdam:20270318T103000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:TL 3338
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap TL 3338: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=TL3338\nModule: M3 Living and Workin
+ g Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3338
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fbc9b813f6095988973f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270318T104500
+DTEND;TZID=Europe/Amsterdam:20270318T123000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:TL 3338
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap TL 3338: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=TL3338\nModule: M3 Living and Workin
+ g Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3338
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:66c70c6e4e53903ca0bb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270322T134500
+DTEND;TZID=Europe/Amsterdam:20270322T153000
+SUMMARY:Math 3 – Hoorcollege
+LOCATION:HR N109
+DESCRIPTION:Mathematics 3 (202500544)\nHoorcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap HR N109: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=HCN109\nModule: M3 Living and Workin
+ g Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCN109
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ea4b08985fb5d2cea68f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270323T134500
+DTEND;TZID=Europe/Amsterdam:20270323T153000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:TL 1336
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, S. Piceghello\nMap TL 1336: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=TL1336\nModule: M3 Living and Working Tomo
+ rrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ eate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL1336
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:44cf9f9d5522141c8d06@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270323T154500
+DTEND;TZID=Europe/Amsterdam:20270323T173000
+SUMMARY:Math 3 – Werkcollege
+LOCATION:TL 1336
+DESCRIPTION:Mathematics 3 (202500544)\nWerkcollege\nTeachers: E.L. de Weerd
+ \, M. C. van der Weele\nMap TL 1336: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=TL1336\nModule: M3 Living and Workin
+ g Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL1336
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2dbaf2ce87007cdc1e64@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270330T084500
+DTEND;TZID=Europe/Amsterdam:20270330T101500
+SUMMARY:Math 3 – Toets Schriftelijk
+LOCATION:TL 2275\, TL 3130
+DESCRIPTION:Mathematics 3 (202500544)\nToets Schriftelijk\nTeachers: E.L. d
+ e Weerd\, M. C. van der Weele\, S. Piceghello\nMap TL 2275: https://use.ma
+ zemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TL2275\nMap T
+ L 3130: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&
+ sharepoi=TL3130\nNote: Exam 2\nModule: M3 Living and Working Tomorrow\nFro
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modu
+ les/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL2275
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:82ee4a2ce56049e9098c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270406T134500
+DTEND;TZID=Europe/Amsterdam:20270406T153000
+SUMMARY:Math 3 – Toets Inzage
+LOCATION:OH 218
+DESCRIPTION:Mathematics 3 (202500544)\nToets Inzage\nTeachers: E.L. de Weer
+ d\, M. C. van der Weele\, S. Piceghello\nMap OH 218: https://use.mazemap.c
+ om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCOH218\nModule: M3 
+ Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://
+ vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH218
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:963628ce9d57726517db@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270409T084500
+DTEND;TZID=Europe/Amsterdam:20270409T101500
+SUMMARY:Math 3 – Toets Schriftelijk
+LOCATION:*Request Exam Room Allocation
+DESCRIPTION:Mathematics 3 (202500544)\nToets Schriftelijk\nTeachers: E.L. d
+ e Weerd\, M. C. van der Weele\, S. Piceghello\nNote: Resit\; Exam 1\nModul
+ e: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. ht
+ tps://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3f6fb37f0a9dd9353dd5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270412T084500
+DTEND;TZID=Europe/Amsterdam:20270412T101500
+SUMMARY:Math 3 – Toets Schriftelijk
+LOCATION:*Request Exam Room Allocation
+DESCRIPTION:Mathematics 3 (202500544)\nToets Schriftelijk\nTeachers: E.L. d
+ e Weerd\, M. C. van der Weele\nNote: Resit\; Exam 2\nModule: M3 Living and
+  Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis
+ .github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

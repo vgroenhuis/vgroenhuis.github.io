@@ -1,0 +1,1277 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M7 Hands-on AI
+X-WR-CALDESC:All educational activities of Creative Technology module M7 Ha
+ nds-on AI\, University of Twente\, from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:07ee11822da9cb5e9eae@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270203T084500
+DTEND;TZID=Europe/Amsterdam:20270203T103000
+SUMMARY:M7 Hands-on AI – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:M7 Hands-on AI (202300275)\nHoorcollege\nTeachers: A.H. Mader\,
+  A.K. Poole\, E.M.A. Konig\nMap RA 2501: https://use.mazemap.com/#v=1&camp
+ usid=171&sharepoitype=identifier&sharepoi=RA2501\nNote: Kick-off\nModule: 
+ M7 Hands-on AI\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.gi
+ thub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:219176d87a17020cf6ca@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270203T104500
+DTEND;TZID=Europe/Amsterdam:20270203T123000
+SUMMARY:Programming for AI – Hoorcollege
+LOCATION:OH 115
+DESCRIPTION:Programming for AI (202300277)\nHoorcollege\nTeachers: M. Gerho
+ ld\nMap OH 115: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ide
+ ntifier&sharepoi=HCOH115\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH115
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b20e40ffa10286ba8cfe@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270203T134500
+DTEND;TZID=Europe/Amsterdam:20270203T153000
+SUMMARY:Programming for AI – Werkcollege
+LOCATION:SP 4
+DESCRIPTION:Programming for AI (202300277)\nWerkcollege\nTeachers: M. Gerho
+ ld\nMap SP 4: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ident
+ ifier&sharepoi=SPC106\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 09 
+ Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC106
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e07f3cecc2ca7963a748@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270204T104500
+DTEND;TZID=Europe/Amsterdam:20270204T123000
+SUMMARY:Programming for AI – Hoorcollege
+LOCATION:WA 3
+DESCRIPTION:Programming for AI (202300277)\nHoorcollege\nTeachers: M. Gerho
+ ld\nMap WA 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ident
+ ifier&sharepoi=WA143\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=WA143
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:10a2d60a270346397638@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270204T134500
+DTEND;TZID=Europe/Amsterdam:20270204T153000
+SUMMARY:Programming for AI – Werkcollege
+LOCATION:CR 3C
+DESCRIPTION:Programming for AI (202300277)\nWerkcollege\nTeachers: M. Gerho
+ ld\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=CRC3183\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 0
+ 9 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e701d55f36b4bf1d59cd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270205T084500
+DTEND;TZID=Europe/Amsterdam:20270205T103000
+SUMMARY:Programming for AI – Hoorcollege
+LOCATION:RA 1501
+DESCRIPTION:Programming for AI (202300277)\nHoorcollege\nTeachers: M. Gerho
+ ld\nMap RA 1501: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=RA1501\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA1501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3741ab66a6b897b76489@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270205T104500
+DTEND;TZID=Europe/Amsterdam:20270205T123000
+SUMMARY:Programming for AI – Werkcollege
+LOCATION:TL 3138
+DESCRIPTION:Programming for AI (202300277)\nWerkcollege\nTeachers: M. Gerho
+ ld\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=TL3138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:10935bb61f23f9a66153@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270205T134500
+DTEND;TZID=Europe/Amsterdam:20270205T173000
+SUMMARY:Hands-on AI Project – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nProject begeleid\nTeachers: A.
+ H. Mader\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4279406139f04b8d6b11@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270208T104500
+DTEND;TZID=Europe/Amsterdam:20270208T123000
+SUMMARY:Artificial Intelligence – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Artificial Intelligence (202300276)\nHoorcollege\nTeachers: A. 
+ Briasouli\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4e23c711cea63556a2a4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270208T134500
+DTEND;TZID=Europe/Amsterdam:20270208T173000
+SUMMARY:Professional Development M7 – Hoorcollege
+LOCATION:SP 3\, SP 4
+DESCRIPTION:Professional Development M7 (202300280)\nHoorcollege\nTeachers:
+  R.B.M. Oumenad\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&share
+ poitype=identifier&sharepoi=SPC102\nMap SP 4: https://use.mazemap.com/#v=1
+ &campusid=171&sharepoitype=identifier&sharepoi=SPC106\nModule: M7 Hands-on
+  AI\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ ate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:464afdf2042e65124e3f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270209T084500
+DTEND;TZID=Europe/Amsterdam:20270209T123000
+SUMMARY:Programming for AI – Colstructie
+LOCATION:CR 3C
+DESCRIPTION:Programming for AI (202300277)\nColstructie\nTeachers: M. Gerho
+ ld\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=CRC3183\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 0
+ 9 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:74d27baa1a79f17ef482@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270209T134500
+DTEND;TZID=Europe/Amsterdam:20270209T153000
+SUMMARY:Ethics of AI – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Ethics of AI (202300279)\nHoorcollege\nTeachers: A.K. Poole\, E
+ .M.A. Konig\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharep
+ oitype=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\,
+  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3edfc34adf65a1736ad6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270210T104500
+DTEND;TZID=Europe/Amsterdam:20270210T123000
+SUMMARY:Artificial Intelligence – Hoorcollege
+LOCATION:RA 1501
+DESCRIPTION:Artificial Intelligence (202300276)\nHoorcollege\nTeachers: A. 
+ Briasouli\nMap RA 1501: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=RA1501\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA1501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fb348140b8ac4e50dff0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270210T134500
+DTEND;TZID=Europe/Amsterdam:20270210T153000
+SUMMARY:Artificial Intelligence – Werkcollege
+LOCATION:CR 3C
+DESCRIPTION:Artificial Intelligence (202300276)\nWerkcollege\nTeachers: A. 
+ Briasouli\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sharepoity
+ pe=identifier&sharepoi=CRC3183\nModule: M7 Hands-on AI\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6030d0f2d21bad1351e4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270211T104500
+DTEND;TZID=Europe/Amsterdam:20270211T123000
+SUMMARY:Programming for AI – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Programming for AI (202300277)\nHoorcollege\nTeachers: M. Gerho
+ ld\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9c04cf57532482919b36@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270211T134500
+DTEND;TZID=Europe/Amsterdam:20270211T153000
+SUMMARY:Programming for AI – Werkcollege
+LOCATION:TL 3138
+DESCRIPTION:Programming for AI (202300277)\nWerkcollege\nTeachers: M. Gerho
+ ld\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=TL3138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dacfce318cb985f6f538@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270212T084500
+DTEND;TZID=Europe/Amsterdam:20270212T123000
+SUMMARY:Professional Development M7 – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M7 (202300280)\nZelfstudie geen begele
+ iding\nTeachers: R.B.M. Oumenad\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cc69a014760ef335a226@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270212T134500
+DTEND;TZID=Europe/Amsterdam:20270212T173000
+SUMMARY:Hands-on AI Project – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nWerkcollege\nTeachers: A.H. Ma
+ der\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:124f96b85e08cf973592@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270215T104500
+DTEND;TZID=Europe/Amsterdam:20270215T123000
+SUMMARY:Artificial Intelligence – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Artificial Intelligence (202300276)\nHoorcollege\nTeachers: A. 
+ Briasouli\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9f7a171857abe1197d65@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270215T134500
+DTEND;TZID=Europe/Amsterdam:20270215T173000
+SUMMARY:Professional Development M7 – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M7 (202300280)\nZelfstudie geen begele
+ iding\nTeachers: R.B.M. Oumenad\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:834d5401fa393e12b1a6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270216T084500
+DTEND;TZID=Europe/Amsterdam:20270216T123000
+SUMMARY:Programming for AI – Colstructie
+LOCATION:TL 3138
+DESCRIPTION:Programming for AI (202300277)\nColstructie\nTeachers: M. Gerho
+ ld\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=TL3138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:480b72d8fccd896940e1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270216T134500
+DTEND;TZID=Europe/Amsterdam:20270216T153000
+SUMMARY:Ethics of AI – Hoorcollege
+LOCATION:RA 1501
+DESCRIPTION:Ethics of AI (202300279)\nHoorcollege\nTeachers: A.K. Poole\, E
+ .M.A. Konig\nMap RA 1501: https://use.mazemap.com/#v=1&campusid=171&sharep
+ oitype=identifier&sharepoi=RA1501\nModule: M7 Hands-on AI\nFrom TimeEdit\,
+  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA1501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6deee6592a94a96c5066@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270217T104500
+DTEND;TZID=Europe/Amsterdam:20270217T123000
+SUMMARY:Artificial Intelligence – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Artificial Intelligence (202300276)\nHoorcollege\nTeachers: A. 
+ Briasouli\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:47e866cf6d46389abec2@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270217T134500
+DTEND;TZID=Europe/Amsterdam:20270217T153000
+SUMMARY:Artificial Intelligence – Werkcollege
+LOCATION:CR 3C
+DESCRIPTION:Artificial Intelligence (202300276)\nWerkcollege\nTeachers: A. 
+ Briasouli\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sharepoity
+ pe=identifier&sharepoi=CRC3183\nModule: M7 Hands-on AI\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e63e50095491ab1f37f9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270218T104500
+DTEND;TZID=Europe/Amsterdam:20270218T123000
+SUMMARY:Programming for AI – Hoorcollege
+LOCATION:SP 4
+DESCRIPTION:Programming for AI (202300277)\nHoorcollege\nTeachers: M. Gerho
+ ld\nMap SP 4: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ident
+ ifier&sharepoi=SPC106\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 09 
+ Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC106
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c34f787c493d9cc8b6bd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270218T134500
+DTEND;TZID=Europe/Amsterdam:20270218T153000
+SUMMARY:Programming for AI – Werkcollege
+LOCATION:TL 3138
+DESCRIPTION:Programming for AI (202300277)\nWerkcollege\nTeachers: M. Gerho
+ ld\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=TL3138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:535d186e4d32e8b84815@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270219T104500
+DTEND;TZID=Europe/Amsterdam:20270219T123000
+SUMMARY:Hands-on AI Project – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nWerkcollege\nTeachers: A.H. Ma
+ der\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:236a17e42246e6ac5dda@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270219T134500
+DTEND;TZID=Europe/Amsterdam:20270219T153000
+SUMMARY:Hands-on AI Project – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nWerkcollege\nTeachers: A.H. Ma
+ der\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:873d3c02de246710ff8f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270301T104500
+DTEND;TZID=Europe/Amsterdam:20270301T123000
+SUMMARY:Artificial Intelligence – Hoorcollege
+LOCATION:RA 1501
+DESCRIPTION:Artificial Intelligence (202300276)\nHoorcollege\nTeachers: A. 
+ Briasouli\nMap RA 1501: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=RA1501\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA1501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:aa18e2b1a4b6ec97377d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270301T134500
+DTEND;TZID=Europe/Amsterdam:20270301T173000
+SUMMARY:Professional Development M7 – Workshop
+LOCATION:RA 2231
+DESCRIPTION:Professional Development M7 (202300280)\nWorkshop\nTeachers: R.
+ B.M. Oumenad\nMap RA 2231: https://use.mazemap.com/#v=1&campusid=171&share
+ poitype=identifier&sharepoi=RA2231\nModule: M7 Hands-on AI\nFrom TimeEdit\
+ , updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2231
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d0cf5320d5e7f0446c6c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270302T084500
+DTEND;TZID=Europe/Amsterdam:20270302T123000
+SUMMARY:Programming for AI – Colstructie
+LOCATION:CR 3C
+DESCRIPTION:Programming for AI (202300277)\nColstructie\nTeachers: M. Gerho
+ ld\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=CRC3183\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 0
+ 9 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cb80207475759f1239e5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270302T134500
+DTEND;TZID=Europe/Amsterdam:20270302T153000
+SUMMARY:Ethics of AI – Hoorcollege
+LOCATION:HR N109
+DESCRIPTION:Ethics of AI (202300279)\nHoorcollege\nTeachers: A.K. Poole\, E
+ .M.A. Konig\nMap HR N109: https://use.mazemap.com/#v=1&campusid=171&sharep
+ oitype=identifier&sharepoi=HCN109\nModule: M7 Hands-on AI\nFrom TimeEdit\,
+  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCN109
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:eb152c1d3319614f80bd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270303T104500
+DTEND;TZID=Europe/Amsterdam:20270303T123000
+SUMMARY:Artificial Intelligence – Hoorcollege
+LOCATION:RA 1501
+DESCRIPTION:Artificial Intelligence (202300276)\nHoorcollege\nTeachers: A. 
+ Briasouli\nMap RA 1501: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=RA1501\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA1501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8a958af156ab94ef7cb4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270303T134500
+DTEND;TZID=Europe/Amsterdam:20270303T153000
+SUMMARY:Artificial Intelligence – Werkcollege
+LOCATION:CR 3C
+DESCRIPTION:Artificial Intelligence (202300276)\nWerkcollege\nTeachers: A. 
+ Briasouli\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sharepoity
+ pe=identifier&sharepoi=CRC3183\nModule: M7 Hands-on AI\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:649e61a2f058bb8d4c7c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270304T104500
+DTEND;TZID=Europe/Amsterdam:20270304T123000
+SUMMARY:Programming for AI – Hoorcollege
+LOCATION:HR N109
+DESCRIPTION:Programming for AI (202300277)\nHoorcollege\nTeachers: M. Gerho
+ ld\nMap HR N109: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=HCN109\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCN109
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d5d8eec181a113d68e31@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270304T134500
+DTEND;TZID=Europe/Amsterdam:20270304T153000
+SUMMARY:Programming for AI – Werkcollege
+LOCATION:TL 3138
+DESCRIPTION:Programming for AI (202300277)\nWerkcollege\nTeachers: M. Gerho
+ ld\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=TL3138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:19ed1fd31eb92372d16b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270305T104500
+DTEND;TZID=Europe/Amsterdam:20270305T123000
+SUMMARY:Hands-on AI Project – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nWerkcollege\nTeachers: A.H. Ma
+ der\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:03bda21700f82b8e4ab8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270305T134500
+DTEND;TZID=Europe/Amsterdam:20270305T153000
+SUMMARY:Hands-on AI Project – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nWerkcollege\nTeachers: A.H. Ma
+ der\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2a5f8632448a73247676@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270308T104500
+DTEND;TZID=Europe/Amsterdam:20270308T123000
+SUMMARY:Artificial Intelligence – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Artificial Intelligence (202300276)\nHoorcollege\nTeachers: A. 
+ Briasouli\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4a1be93f1f0d899fac42@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270308T134500
+DTEND;TZID=Europe/Amsterdam:20270308T173000
+SUMMARY:Professional Development M7 – Workshop
+LOCATION:RA 2237
+DESCRIPTION:Professional Development M7 (202300280)\nWorkshop\nTeachers: R.
+ B.M. Oumenad\nMap RA 2237: https://use.mazemap.com/#v=1&campusid=171&share
+ poitype=identifier&sharepoi=RA2237\nModule: M7 Hands-on AI\nFrom TimeEdit\
+ , updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2237
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5e5269dd51c9356b2672@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270309T084500
+DTEND;TZID=Europe/Amsterdam:20270309T123000
+SUMMARY:Programming for AI – Colstructie
+LOCATION:TL 3138
+DESCRIPTION:Programming for AI (202300277)\nColstructie\nTeachers: M. Gerho
+ ld\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=TL3138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5f8699a381de4f7b55ce@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270309T134500
+DTEND;TZID=Europe/Amsterdam:20270309T153000
+SUMMARY:Ethics of AI – Hoorcollege
+LOCATION:RA 1501
+DESCRIPTION:Ethics of AI (202300279)\nHoorcollege\nTeachers: A.K. Poole\, E
+ .M.A. Konig\nMap RA 1501: https://use.mazemap.com/#v=1&campusid=171&sharep
+ oitype=identifier&sharepoi=RA1501\nModule: M7 Hands-on AI\nFrom TimeEdit\,
+  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA1501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e6a968aa2f26c25716aa@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270310T104500
+DTEND;TZID=Europe/Amsterdam:20270310T123000
+SUMMARY:Artificial Intelligence – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Artificial Intelligence (202300276)\nHoorcollege\nTeachers: A. 
+ Briasouli\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6f1bd1d8ebfbc963936a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270310T134500
+DTEND;TZID=Europe/Amsterdam:20270310T153000
+SUMMARY:Artificial Intelligence – Werkcollege
+LOCATION:SP 5
+DESCRIPTION:Artificial Intelligence (202300276)\nWerkcollege\nTeachers: A. 
+ Briasouli\nMap SP 5: https://use.mazemap.com/#v=1&campusid=171&sharepoityp
+ e=identifier&sharepoi=SPC110\nModule: M7 Hands-on AI\nFrom TimeEdit\, upda
+ ted 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC110
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9d99c704ccf7119b9f99@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270311T104500
+DTEND;TZID=Europe/Amsterdam:20270311T123000
+SUMMARY:Programming for AI – Hoorcollege
+LOCATION:RA 1501
+DESCRIPTION:Programming for AI (202300277)\nHoorcollege\nTeachers: M. Gerho
+ ld\nMap RA 1501: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=RA1501\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA1501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e4b0fbd4eac1c81b423a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270311T134500
+DTEND;TZID=Europe/Amsterdam:20270311T153000
+SUMMARY:Programming for AI – Werkcollege
+LOCATION:CR 3C
+DESCRIPTION:Programming for AI (202300277)\nWerkcollege\nTeachers: M. Gerho
+ ld\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=CRC3183\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 0
+ 9 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a7d2412331b8959c6703@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270312T104500
+DTEND;TZID=Europe/Amsterdam:20270312T123000
+SUMMARY:Hands-on AI Project – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nWerkcollege\nTeachers: A.H. Ma
+ der\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9c2b8fdf6e80d6be20d1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270312T134500
+DTEND;TZID=Europe/Amsterdam:20270312T153000
+SUMMARY:Hands-on AI Project – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nWerkcollege\nTeachers: A.H. Ma
+ der\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:53a672e488ff1efbc383@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270315T104500
+DTEND;TZID=Europe/Amsterdam:20270315T123000
+SUMMARY:Artificial Intelligence – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Artificial Intelligence (202300276)\nHoorcollege\nTeachers: A. 
+ Briasouli\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fda3442be2ad06e71ece@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270315T134500
+DTEND;TZID=Europe/Amsterdam:20270315T173000
+SUMMARY:Professional Development M7 – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M7 (202300280)\nZelfstudie geen begele
+ iding\nTeachers: R.B.M. Oumenad\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:477ca4c1f4cc749b06a7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270316T084500
+DTEND;TZID=Europe/Amsterdam:20270316T123000
+SUMMARY:Programming for AI – Colstructie
+LOCATION:TL 3138
+DESCRIPTION:Programming for AI (202300277)\nColstructie\nTeachers: M. Gerho
+ ld\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=TL3138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:aee6a78179530007c14e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270316T134500
+DTEND;TZID=Europe/Amsterdam:20270316T153000
+SUMMARY:Ethics of AI – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Ethics of AI (202300279)\nHoorcollege\nTeachers: A.K. Poole\, E
+ .M.A. Konig\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharep
+ oitype=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\,
+  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c2960d117de6b3073821@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270317T104500
+DTEND;TZID=Europe/Amsterdam:20270317T123000
+SUMMARY:Artificial Intelligence – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Artificial Intelligence (202300276)\nHoorcollege\nTeachers: A. 
+ Briasouli\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:10c68b184b68083cb2e5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270317T134500
+DTEND;TZID=Europe/Amsterdam:20270317T153000
+SUMMARY:Artificial Intelligence – Werkcollege
+LOCATION:SP 5
+DESCRIPTION:Artificial Intelligence (202300276)\nWerkcollege\nTeachers: A. 
+ Briasouli\nMap SP 5: https://use.mazemap.com/#v=1&campusid=171&sharepoityp
+ e=identifier&sharepoi=SPC110\nModule: M7 Hands-on AI\nFrom TimeEdit\, upda
+ ted 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC110
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f9a88c22c1948fb7929b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270318T084500
+DTEND;TZID=Europe/Amsterdam:20270318T103000
+SUMMARY:Programming for AI – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Programming for AI (202300277)\nHoorcollege\nTeachers: M. Gerho
+ ld\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d3f8f26412d7034875ec@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270318T104500
+DTEND;TZID=Europe/Amsterdam:20270318T123000
+SUMMARY:Programming for AI – Werkcollege
+LOCATION:TL 3138
+DESCRIPTION:Programming for AI (202300277)\nWerkcollege\nTeachers: M. Gerho
+ ld\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=TL3138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:07232606afe3d1be774b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270318T153000
+DTEND;TZID=Europe/Amsterdam:20270318T200000
+SUMMARY:M7 Hands-on AI – Overig niet-onderwijsgerelateerd
+LOCATION:
+DESCRIPTION:M7 Hands-on AI (202300275)\nOverig niet-onderwijsgerelateerd\nN
+ ote: Master Open Day\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:614d31f9aaabc7d31fd3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270319T104500
+DTEND;TZID=Europe/Amsterdam:20270319T123000
+SUMMARY:Hands-on AI Project – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nWerkcollege\nTeachers: A.H. Ma
+ der\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2f7660def507327d4e91@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270319T134500
+DTEND;TZID=Europe/Amsterdam:20270319T153000
+SUMMARY:Hands-on AI Project – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nWerkcollege\nTeachers: A.H. Ma
+ der\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:284c144906e4ca0cb5d9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270322T104500
+DTEND;TZID=Europe/Amsterdam:20270322T123000
+SUMMARY:Artificial Intelligence – Hoorcollege
+LOCATION:RA 1501
+DESCRIPTION:Artificial Intelligence (202300276)\nHoorcollege\nTeachers: A. 
+ Briasouli\nMap RA 1501: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=RA1501\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA1501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d4a7adf232053c68a4f1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270322T134500
+DTEND;TZID=Europe/Amsterdam:20270322T173000
+SUMMARY:Professional Development M7 – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M7 (202300280)\nZelfstudie geen begele
+ iding\nTeachers: R.B.M. Oumenad\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:99479b6362055a2c2920@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270323T084500
+DTEND;TZID=Europe/Amsterdam:20270323T123000
+SUMMARY:Programming for AI – Colstructie
+LOCATION:TL 3138
+DESCRIPTION:Programming for AI (202300277)\nColstructie\nTeachers: M. Gerho
+ ld\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=TL3138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:610513a8eb2862fd6783@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270323T134500
+DTEND;TZID=Europe/Amsterdam:20270323T153000
+SUMMARY:Ethics of AI – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Ethics of AI (202300279)\nHoorcollege\nTeachers: A.K. Poole\, E
+ .M.A. Konig\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharep
+ oitype=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\,
+  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:98edc4d1bfd680e00560@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270324T104500
+DTEND;TZID=Europe/Amsterdam:20270324T123000
+SUMMARY:Artificial Intelligence – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Artificial Intelligence (202300276)\nHoorcollege\nTeachers: A. 
+ Briasouli\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:de580d0a58885f5d7d62@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270324T134500
+DTEND;TZID=Europe/Amsterdam:20270324T153000
+SUMMARY:Artificial Intelligence – Werkcollege
+LOCATION:LA 2101 + 2105
+DESCRIPTION:Artificial Intelligence (202300276)\nWerkcollege\nTeachers: A. 
+ Briasouli\nMap LA 2101 + 2105: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=LA2101\nModule: M7 Hands-on AI\nFrom TimeE
+ dit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1a7ce62b9d52499fbb7a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270325T084500
+DTEND;TZID=Europe/Amsterdam:20270325T103000
+SUMMARY:Programming for AI – Hoorcollege
+LOCATION:RA 2501
+DESCRIPTION:Programming for AI (202300277)\nHoorcollege\nTeachers: M. Gerho
+ ld\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ff7483b3f2c68d545092@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270325T104500
+DTEND;TZID=Europe/Amsterdam:20270325T123000
+SUMMARY:Programming for AI – Werkcollege
+LOCATION:TL 3138
+DESCRIPTION:Programming for AI (202300277)\nWerkcollege\nTeachers: M. Gerho
+ ld\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=TL3138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e34a32731b6752146ba8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270325T134500
+DTEND;TZID=Europe/Amsterdam:20270325T173000
+SUMMARY:Hands-on AI Project – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nWerkcollege\nTeachers: A.H. Ma
+ der\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7c2f6e34cb99efe1cfce@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270330T084500
+DTEND;TZID=Europe/Amsterdam:20270330T173000
+SUMMARY:Professional Development M7 – Presentatie(s)
+LOCATION:VR 212
+DESCRIPTION:Professional Development M7 (202300280)\nPresentatie(s)\nTeache
+ rs: R.B.M. Oumenad\nMap VR 212: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=VR212\nModule: M7 Hands-on AI\nFrom TimeE
+ dit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=VR212
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ec633012439e626205cc@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270331T134500
+DTEND;TZID=Europe/Amsterdam:20270331T161500
+SUMMARY:Programming for AI – Toets Chromebook
+LOCATION:NH 205\, NH 207
+DESCRIPTION:Programming for AI (202300277)\nToets Chromebook\nTeachers: M. 
+ Gerhold\nMap NH 205: https://use.mazemap.com/#v=1&campusid=171&sharepoityp
+ e=identifier&sharepoi=HCNH205\nMap NH 207: https://use.mazemap.com/#v=1&ca
+ mpusid=171&sharepoitype=identifier&sharepoi=HCNH207\nModule: M7 Hands-on A
+ I\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ e-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH205
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5e092b05b2402d8b6719@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270401T084500
+DTEND;TZID=Europe/Amsterdam:20270401T103000
+SUMMARY:Artificial Intelligence – Toets Chromebook
+LOCATION:Therm 2
+DESCRIPTION:Artificial Intelligence (202300276)\nToets Chromebook\nTeachers
+ : A. Briasouli\nMap Therm 2: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=TM101\nModule: M7 Hands-on AI\nFrom TimeEdit
+ \, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f2b329f7b9dd82e32835@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270401T154500
+DTEND;TZID=Europe/Amsterdam:20270401T173000
+SUMMARY:Hands-on AI Project – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nProject begeleid\nTeachers: A.
+ H. Mader\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4462680ffbef6f94f85a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270402T084500
+DTEND;TZID=Europe/Amsterdam:20270402T173000
+SUMMARY:Hands-on AI Project – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nProject begeleid\nTeachers: A.
+ H. Mader\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ba551f62f93b52e35543@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270405T084500
+DTEND;TZID=Europe/Amsterdam:20270405T173000
+SUMMARY:Hands-on AI Project – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nProject begeleid\nTeachers: A.
+ H. Mader\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:caee70261de093223e42@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270406T084500
+DTEND;TZID=Europe/Amsterdam:20270406T173000
+SUMMARY:Hands-on AI Project – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nProject begeleid\nTeachers: A.
+ H. Mader\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b18e2d45e807fe99c360@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270407T084500
+DTEND;TZID=Europe/Amsterdam:20270407T173000
+SUMMARY:Hands-on AI Project – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nProject begeleid\nTeachers: A.
+ H. Mader\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:beeca74bc5955da33fb3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270408T084500
+DTEND;TZID=Europe/Amsterdam:20270408T173000
+SUMMARY:Hands-on AI Project – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nProject begeleid\nTeachers: A.
+ H. Mader\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:edfc60495ce44b194486@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270408T134500
+DTEND;TZID=Europe/Amsterdam:20270408T153000
+SUMMARY:Artificial Intelligence – Toets Inzage
+LOCATION:*No Exam Room Required
+DESCRIPTION:Artificial Intelligence (202300276)\nToets Inzage\nTeachers: A.
+  Briasouli\nModule: M7 Hands-on AI\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4d152aa74524e357b3e3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270409T084500
+DTEND;TZID=Europe/Amsterdam:20270409T173000
+SUMMARY:Hands-on AI Project – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nProject begeleid\nTeachers: A.
+ H. Mader\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:db670efcb425861475ec@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270412T084500
+DTEND;TZID=Europe/Amsterdam:20270412T173000
+SUMMARY:Hands-on AI Project – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nProject begeleid\nTeachers: A.
+ H. Mader\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7f29d9d825397aab2407@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270413T084500
+DTEND;TZID=Europe/Amsterdam:20270413T173000
+SUMMARY:Hands-on AI Project – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nProject begeleid\nTeachers: A.
+ H. Mader\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=ZIA138\nModule: M7 Hands-on AI\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8cbf478fd084cf050731@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270414T084500
+DTEND;TZID=Europe/Amsterdam:20270414T173000
+SUMMARY:Hands-on AI Project – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hands-on AI Project (202300278)\nProject begeleid\nTeachers: A.
+ H. Mader\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=ZIA138\nNote: DEMO\nModule: M7 Hands-on AI\nFrom T
+ imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:680ebb1ff2a76ac134bc@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270415T134500
+DTEND;TZID=Europe/Amsterdam:20270415T161500
+SUMMARY:Programming for AI – Toets Chromebook
+LOCATION:NH 205
+DESCRIPTION:Programming for AI (202300277)\nToets Chromebook\nTeachers: M. 
+ Gerhold\nMap NH 205: https://use.mazemap.com/#v=1&campusid=171&sharepoityp
+ e=identifier&sharepoi=HCNH205\nNote: Resit\nModule: M7 Hands-on AI\nFrom T
+ imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH205
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:86f8c1e869c8fd3070f0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270416T084500
+DTEND;TZID=Europe/Amsterdam:20270416T103000
+SUMMARY:Artificial Intelligence – Toets Chromebook
+LOCATION:Therm 2
+DESCRIPTION:Artificial Intelligence (202300276)\nToets Chromebook\nTeachers
+ : A. Briasouli\nMap Therm 2: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=TM101\nNote: Resit\nModule: M7 Hands-on AI\n
+ From TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-m
+ odules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM101
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M5B M5B Interactive Media
+X-WR-CALDESC:Educational activities of M5B Interactive Media in Creative Te
+ chnology module M5B Interactive Media\, University of Twente\, from TimeEd
+ it
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:27246a48281a1558f4a5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260831T094500
+DTEND;TZID=Europe/Amsterdam:20260831T123000
+SUMMARY:M5B Interactive Media – Hoorcollege
+LOCATION:OH 115
+DESCRIPTION:M5B Interactive Media (202600255)\nHoorcollege\nTeachers: T.S.L
+ . Bergsma\nMap OH 115: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=HCOH115\nNote: Kick-off\nModule: M5B Interactive M
+ edia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ eate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH115
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:03535b5bc4db77e2cbda@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261007T124500
+DTEND;TZID=Europe/Amsterdam:20261007T133000
+SUMMARY:M5B Interactive Media – Overig onderwijs
+LOCATION:OH 111
+DESCRIPTION:M5B Interactive Media (202600255)\nOverig onderwijs\nMap OH 111
+ : https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharep
+ oi=HCOH111\nNote: CRITEEC Panel meeting\nModule: M5B Interactive Media\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH111
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

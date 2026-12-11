@@ -1,0 +1,350 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M5B Interactive Media Development
+X-WR-CALDESC:Educational activities of Interactive Media Development in Cre
+ ative Technology module M5B Interactive Media\, University of Twente\, fro
+ m TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:94e32580cb1cd2caa47e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260902T084500
+DTEND;TZID=Europe/Amsterdam:20260902T123000
+SUMMARY:Interactive Media Development – Colstructie
+LOCATION:OH 111
+DESCRIPTION:Interactive Media Development (202600256)\nColstructie\nTeacher
+ s: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap OH 111: h
+ ttps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=
+ HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 202
+ 6. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH111
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:42484abb07705acbd881@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260902T134500
+DTEND;TZID=Europe/Amsterdam:20260902T173000
+SUMMARY:Interactive Media Development – Project begeleid
+LOCATION:CR 2K
+DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
+ achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 2
+ K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec
+  2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e4457bf91f3b6d1e5de0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260903T084500
+DTEND;TZID=Europe/Amsterdam:20260903T123000
+SUMMARY:Interactive Media Development – Project begeleid
+LOCATION:LA 2310 + 2312
+DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
+ achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap LA 2
+ 310 + 2312: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identif
+ ier&sharepoi=LA2310\nModule: M5B Interactive Media\nFrom TimeEdit\, update
+ d 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2310
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:662631805a972a450908@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260903T134500
+DTEND;TZID=Europe/Amsterdam:20260903T173000
+SUMMARY:Interactive Media Development – Project begeleid
+LOCATION:CR 2K
+DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
+ achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 2
+ K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec
+  2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:360f2c269d8761917e98@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260904T084500
+DTEND;TZID=Europe/Amsterdam:20260904T123000
+SUMMARY:Interactive Media Development – Project begeleid
+LOCATION:CR 2K
+DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
+ achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 2
+ K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec
+  2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0aab0b0f40c550d23525@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260904T134500
+DTEND;TZID=Europe/Amsterdam:20260904T173000
+SUMMARY:Interactive Media Development – Presentatie(s)
+LOCATION:ZI A138
+DESCRIPTION:Interactive Media Development (202600256)\nPresentatie(s)\nTeac
+ hers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap ZI A13
+ 8: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 
+ 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b487650c45eae57ceb6b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260917T134500
+DTEND;TZID=Europe/Amsterdam:20260917T173000
+SUMMARY:Interactive Media Development – Colstructie
+LOCATION:SP 5
+DESCRIPTION:Interactive Media Development (202600256)\nColstructie\nTeacher
+ s: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap SP 5: htt
+ ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SP
+ C110\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. 
+ https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC110
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8d3ba9d8b4e051b04043@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261001T134500
+DTEND;TZID=Europe/Amsterdam:20261001T173000
+SUMMARY:Interactive Media Development – Colstructie
+LOCATION:CR 3C
+DESCRIPTION:Interactive Media Development (202600256)\nColstructie\nTeacher
+ s: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 3C: ht
+ tps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=C
+ RC3183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ce97b73700be80645d53@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261015T134500
+DTEND;TZID=Europe/Amsterdam:20261015T173000
+SUMMARY:Interactive Media Development – Colstructie
+LOCATION:TL 3138
+DESCRIPTION:Interactive Media Development (202600256)\nColstructie\nTeacher
+ s: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap TL 3138: 
+ https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi
+ =TL3138\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 202
+ 6. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:794a0053491bca59aefb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261026T104500
+DTEND;TZID=Europe/Amsterdam:20261026T123000
+SUMMARY:Interactive Media Development – Colstructie
+LOCATION:OH 111
+DESCRIPTION:Interactive Media Development (202600256)\nColstructie\nTeacher
+ s: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap OH 111: h
+ ttps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=
+ HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 202
+ 6. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH111
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:de6c166babf222979bb5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261026T134500
+DTEND;TZID=Europe/Amsterdam:20261026T173000
+SUMMARY:Interactive Media Development – Project begeleid
+LOCATION:CR 2K
+DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
+ achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 2
+ K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec
+  2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b05867f1800d841cd2dd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261027T084500
+DTEND;TZID=Europe/Amsterdam:20261027T173000
+SUMMARY:Interactive Media Development – Project begeleid
+LOCATION:CR 2K
+DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
+ achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 2
+ K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec
+  2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:38ad4754da885a3daa0c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261028T084500
+DTEND;TZID=Europe/Amsterdam:20261028T173000
+SUMMARY:Interactive Media Development – Project begeleid
+LOCATION:OH 111
+DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
+ achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap OH 1
+ 11: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&shar
+ epoi=HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH111
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ddf0fbb812098690139b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261029T084500
+DTEND;TZID=Europe/Amsterdam:20261029T173000
+SUMMARY:Interactive Media Development – Project begeleid
+LOCATION:LA 2310 + 2312
+DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
+ achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap LA 2
+ 310 + 2312: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identif
+ ier&sharepoi=LA2310\nModule: M5B Interactive Media\nFrom TimeEdit\, update
+ d 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2310
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:683485ed2c2cae97334e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261030T084500
+DTEND;TZID=Europe/Amsterdam:20261030T173000
+SUMMARY:Interactive Media Development – Project begeleid
+LOCATION:LA 2310 + 2312
+DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
+ achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap LA 2
+ 310 + 2312: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identif
+ ier&sharepoi=LA2310\nModule: M5B Interactive Media\nFrom TimeEdit\, update
+ d 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2310
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:195ef7d38e7c155ed2bd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261102T084500
+DTEND;TZID=Europe/Amsterdam:20261102T173000
+SUMMARY:Interactive Media Development – Project begeleid
+LOCATION:OH 111
+DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
+ achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap OH 1
+ 11: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&shar
+ epoi=HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH111
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8c8c4d58299b5a33c208@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261103T084500
+DTEND;TZID=Europe/Amsterdam:20261103T173000
+SUMMARY:Interactive Media Development – Project begeleid
+LOCATION:CR 3C
+DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
+ achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 3
+ C: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec
+  2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dafccb856d43ee659931@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261104T084500
+DTEND;TZID=Europe/Amsterdam:20261104T173000
+SUMMARY:Interactive Media Development – Project begeleid
+LOCATION:OH 111
+DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
+ achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap OH 1
+ 11: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&shar
+ epoi=HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH111
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3076c7c40106d7ddeb9b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261105T084500
+DTEND;TZID=Europe/Amsterdam:20261105T173000
+SUMMARY:Interactive Media Development – Presentatie(s)
+LOCATION:RA 2504
+DESCRIPTION:Interactive Media Development (202600256)\nPresentatie(s)\nTeac
+ hers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap RA 250
+ 4: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2504\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 
+ 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2504
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:64a20d3046ed59f40d0c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261106T084500
+DTEND;TZID=Europe/Amsterdam:20261106T173000
+SUMMARY:Interactive Media Development – Presentatie(s)
+LOCATION:ZI A138
+DESCRIPTION:Interactive Media Development (202600256)\nPresentatie(s)\nTeac
+ hers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap ZI A13
+ 8: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 
+ 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

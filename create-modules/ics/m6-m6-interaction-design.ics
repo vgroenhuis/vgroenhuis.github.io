@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M6 M6 Interaction Design
+X-WR-CALDESC:Educational activities of M6 Interaction Design in Creative Te
+ chnology module M6 Interaction Design\, University of Twente\, from TimeEd
+ it
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f738881b62d11f1a2129@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261110T084500
+DTEND;TZID=Europe/Amsterdam:20261110T103000
+SUMMARY:M6 Interaction Design – Hoorcollege
+LOCATION:OH 215
+DESCRIPTION:M6 Interaction Design (202400410)\nHoorcollege\nTeachers: D. Re
+ idsma\nMap OH 215: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=
+ identifier&sharepoi=HCOH215\nNote: Kick-off\nModule: M6 Interaction Design
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH215
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d63eee11bd28ea91630c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261119T153000
+DTEND;TZID=Europe/Amsterdam:20261119T200000
+SUMMARY:M6 Interaction Design – Overig niet-onderwijsgerelateerd
+LOCATION:
+DESCRIPTION:M6 Interaction Design (202400410)\nOverig niet-onderwijsgerelat
+ eerd\nNote: Master Open Day\nModule: M6 Interaction Design\nFrom TimeEdit\
+ , updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:59f2bd6775b70a50a88d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261207T124500
+DTEND;TZID=Europe/Amsterdam:20261207T133000
+SUMMARY:M6 Interaction Design – Hoorcollege
+LOCATION:RA 2504
+DESCRIPTION:M6 Interaction Design (202400410)\nHoorcollege\nTeachers: D. Re
+ idsma\nMap RA 2504: https://use.mazemap.com/#v=1&campusid=171&sharepoitype
+ =identifier&sharepoi=RA2504\nNote: CRITEEC Panel meeting\nModule: M6 Inter
+ action Design\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ hub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2504
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,479 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M1 Introduction to CreaTe 2
+X-WR-CALDESC:Educational activities of Introduction to CreaTe 2 in Creative
+  Technology module M1 Foundations of CreaTe\, University of Twente\, from 
+ TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9abfb67f180d6e75ebc8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261005T134500
+DTEND;TZID=Europe/Amsterdam:20261005T153000
+SUMMARY:Intro CreaTe 2 – Colstructie
+LOCATION:ZI A138
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nHackathon 2 - Sense-Proce
+ ss-Act 202600376\nColstructie\nTeachers: K. Zalewska\nMap ZI A138: https:/
+ /use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138
+ \nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0b4691e9e3892b4b5c54@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261006T084500
+DTEND;TZID=Europe/Amsterdam:20261006T123000
+SUMMARY:Intro CreaTe 2 – Hoorcollege
+LOCATION:HR N109
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTheory & Academic Skills 
+ - Test 2 202600376\nHoorcollege\nTeachers: Z. Mahfouz\nMap HR N109: https:
+ //use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCN10
+ 9\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. 
+ https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCN109
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2cb5b86a653034a4dc1a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261007T134500
+DTEND;TZID=Europe/Amsterdam:20261007T153000
+SUMMARY:Intro CreaTe 2 – Workshop
+LOCATION:ZI A138
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTools 2 - Design for Phys
+ ical Prototyping 202600376\nWorkshop\nTeachers: J.T. Berkhout\nMap ZI A138
+ : https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharep
+ oi=ZIA138\nNote: Group 1\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\
+ , updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:07cd801024781a51e645@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261007T154500
+DTEND;TZID=Europe/Amsterdam:20261007T173000
+SUMMARY:Intro CreaTe 2 – Workshop
+LOCATION:ZI A138
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTools 2 - Design for Phys
+ ical Prototyping 202600376\nWorkshop\nTeachers: J.T. Berkhout\nMap ZI A138
+ : https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharep
+ oi=ZIA138\nNote: Group 2\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\
+ , updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:43e9668505e7006b4289@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261008T084500
+DTEND;TZID=Europe/Amsterdam:20261008T103000
+SUMMARY:Intro CreaTe 2 – Werkcollege
+LOCATION:HT 900
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTheory & Academic Skills 
+ - Test 2 202600376\nWerkcollege\nTeachers: Z. Mahfouz\nMap HT 900: https:/
+ /use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCT900
+ \nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:99b0738c21aa3497f867@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261008T104500
+DTEND;TZID=Europe/Amsterdam:20261008T123000
+SUMMARY:Intro CreaTe 2 – Colstructie
+LOCATION:ZI A138
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTools 2 - Design for Phys
+ ical Prototyping 202600376\nColstructie\nTeachers: K. Zalewska\nMap ZI A13
+ 8: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:808ef15b71b3f6076814@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261009T104500
+DTEND;TZID=Europe/Amsterdam:20261009T123000
+SUMMARY:Intro CreaTe 2 – Werkcollege
+LOCATION:SP 1
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTheory & Academic Skills 
+ - Test 2 202600376\nWerkcollege\nTeachers: Z. Mahfouz\nMap SP 1: https://u
+ se.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC101\n
+ Module: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. htt
+ ps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7ef3cc06a1fa6defdf4f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261012T084500
+DTEND;TZID=Europe/Amsterdam:20261012T123000
+SUMMARY:Intro CreaTe 2 – Hoorcollege
+LOCATION:WA 1
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTheory & Academic Skills 
+ - Test 2 202600376\nHoorcollege\nTeachers: Z. Mahfouz\nMap WA 1: https://u
+ se.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=WA200VE\
+ nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. ht
+ tps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=WA200VE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:811a030d17e8e781783d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261012T134500
+DTEND;TZID=Europe/Amsterdam:20261012T153000
+SUMMARY:Intro CreaTe 2 – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTheory & Academic Skills 
+ - Test 2 202600376\nWerkcollege\nTeachers: Z. Mahfouz\nMap ZI A138: https:
+ //use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA13
+ 8\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. 
+ https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9fa8755c93830e54fa85@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261012T154500
+DTEND;TZID=Europe/Amsterdam:20261012T173000
+SUMMARY:Intro CreaTe 2 – Colstructie
+LOCATION:ZI A138
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTools 2 - Design for Phys
+ ical Prototyping 202600376\nColstructie\nTeachers: K. Zalewska\nMap ZI A13
+ 8: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:15490fd25dabfa023946@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261014T134500
+DTEND;TZID=Europe/Amsterdam:20261014T153000
+SUMMARY:Intro CreaTe 2 – Workshop
+LOCATION:ZI A138
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTools 2 - Design for Phys
+ ical Prototyping 202600376\nWorkshop\nTeachers: J.T. Berkhout\nMap ZI A138
+ : https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharep
+ oi=ZIA138\nNote: Group 3\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\
+ , updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:60981637ad8c094e58b5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261014T154500
+DTEND;TZID=Europe/Amsterdam:20261014T173000
+SUMMARY:Intro CreaTe 2 – Workshop
+LOCATION:ZI A138
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTools 2 - Design for Phys
+ ical Prototyping 202600376\nWorkshop\nTeachers: J.T. Berkhout\nMap ZI A138
+ : https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharep
+ oi=ZIA138\nNote: Group 4\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\
+ , updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0360844abbf9556c2c32@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261015T084500
+DTEND;TZID=Europe/Amsterdam:20261015T103000
+SUMMARY:Intro CreaTe 2 – Werkcollege
+LOCATION:HT 900
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTheory & Academic Skills 
+ - Test 2 202600376\nWerkcollege\nTeachers: Z. Mahfouz\nMap HT 900: https:/
+ /use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCT900
+ \nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0c46926def9706aa8aae@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261015T104500
+DTEND;TZID=Europe/Amsterdam:20261015T123000
+SUMMARY:Intro CreaTe 2 – Colstructie
+LOCATION:ZI A138
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTools 2 - Design for Phys
+ ical Prototyping 202600376\nColstructie\nTeachers: K. Zalewska\nMap ZI A13
+ 8: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0e8bb1740af00c519607@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261019T084500
+DTEND;TZID=Europe/Amsterdam:20261019T123000
+SUMMARY:Intro CreaTe 2 – Hoorcollege
+LOCATION:WA 1
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTheory & Academic Skills 
+ - Test 2 202600376\nHoorcollege\nTeachers: Z. Mahfouz\nMap WA 1: https://u
+ se.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=WA200VE\
+ nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. ht
+ tps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=WA200VE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:39a5bbe88bee6bd4fdee@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261019T134500
+DTEND;TZID=Europe/Amsterdam:20261019T153000
+SUMMARY:Intro CreaTe 2 – Werkcollege
+LOCATION:HT 900
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTheory & Academic Skills 
+ - Test 2 202600376\nWerkcollege\nTeachers: Z. Mahfouz\nMap HT 900: https:/
+ /use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCT900
+ \nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4407cc0e0c429e05f8a7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261021T104500
+DTEND;TZID=Europe/Amsterdam:20261021T123000
+SUMMARY:Intro CreaTe 2 – Colstructie
+LOCATION:ZI A138
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTools 2 - Design for Phys
+ ical Prototyping 202600376\nColstructie\nTeachers: K. Zalewska\nMap ZI A13
+ 8: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a3862b17fcccd5e45b1f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261022T084500
+DTEND;TZID=Europe/Amsterdam:20261022T094500
+SUMMARY:Intro CreaTe 2 – Toets Chromebook
+LOCATION:Therm 2
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTheory & Academic Skills 
+ - Test 2 202600376\nToets Chromebook\nTeachers: K. Zalewska\, Z. Mahfouz\n
+ Map Therm 2: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identi
+ fier&sharepoi=TM101\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b55fa511183bbd0f6441@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261026T104500
+DTEND;TZID=Europe/Amsterdam:20261026T123000
+SUMMARY:Intro CreaTe 2 – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTheory & Academic Skills 
+ - Test 2 202600376\nWerkcollege\nTeachers: Z. Mahfouz\nMap OH 116: https:/
+ /use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCOH11
+ 6\nNote: Resit\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:12887eeb30fb8cf15fa0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261029T084500
+DTEND;TZID=Europe/Amsterdam:20261029T103000
+SUMMARY:Intro CreaTe 2 – Toets Inzage
+LOCATION:CR 2G
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTheory & Academic Skills 
+ - Test 2 202600376\nToets Inzage\nTeachers: K. Zalewska\, Z. Mahfouz\nMap 
+ CR 2G: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&s
+ harepoi=CRC2173\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2173
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a02e996249dc86a461fb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261029T134500
+DTEND;TZID=Europe/Amsterdam:20261029T173000
+SUMMARY:Intro CreaTe 2 – Werkcollege
+LOCATION:TL 3330
+DESCRIPTION:Introduction to CreaTe 2 (202602016)\nHackathon 2 - Sense-Proce
+ ss-Act 202600376\, Hackathon 2 - Sense-Process-Act 202602016\nWerkcollege\
+ nTeachers: J. Canyelles Pericàs\, J.G.J.A. van Geel\, Z. Mahfouz\nMap TL 
+ 3330: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=TL3330\nNote: Kick-off\nModule: M1 Foundations of CreaTe\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3330
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e0810add937f130cb070@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261030T084500
+DTEND;TZID=Europe/Amsterdam:20261030T173000
+SUMMARY:Intro CreaTe 2 – Werkcollege
+LOCATION:OH 113\, OH 115
+DESCRIPTION:Introduction to CreaTe 2 (202602016)\nHackathon 2 - Sense-Proce
+ ss-Act 202600376\, Hackathon 2 - Sense-Process-Act 202602016\nWerkcollege\
+ nTeachers: J. Canyelles Pericàs\, J.G.J.A. van Geel\, Z. Mahfouz\nMap OH 
+ 113: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sha
+ repoi=HCOH113\nMap OH 115: https://use.mazemap.com/#v=1&campusid=171&share
+ poitype=identifier&sharepoi=HCOH115\nModule: M1 Foundations of CreaTe\nFro
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modu
+ les/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH113
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:77e9ccbf4a698a52c429@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261102T104500
+DTEND;TZID=Europe/Amsterdam:20261102T173000
+SUMMARY:Intro CreaTe 2 – Werkcollege
+LOCATION:ZI A138\, ZI Westzaal
+DESCRIPTION:Introduction to CreaTe 2 (202602016)\nHackathon 2 - Sense-Proce
+ ss-Act 202600376\, Hackathon 2 - Sense-Process-Act 202602016\nWerkcollege\
+ nTeachers: J. Canyelles Pericàs\, J.G.J.A. van Geel\, Z. Mahfouz\nMap ZI 
+ A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=ZIA138\nMap ZI Westzaal: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=ZIA220\nModule: M1 Foundations of CreaTe\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b0cced9ff06318a460fd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261103T084500
+DTEND;TZID=Europe/Amsterdam:20261103T173000
+SUMMARY:Intro CreaTe 2 – Werkcollege
+LOCATION:ZI A138\, ZI Westzaal
+DESCRIPTION:Introduction to CreaTe 2 (202602016)\nHackathon 2 - Sense-Proce
+ ss-Act 202600376\, Hackathon 2 - Sense-Process-Act 202602016\nWerkcollege\
+ nTeachers: J. Canyelles Pericàs\, J.G.J.A. van Geel\, Z. Mahfouz\nMap ZI 
+ A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=ZIA138\nMap ZI Westzaal: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=ZIA220\nModule: M1 Foundations of CreaTe\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:10344ed8ce4ce60cd201@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261104T084500
+DTEND;TZID=Europe/Amsterdam:20261104T123000
+SUMMARY:Intro CreaTe 2 – Werkcollege
+LOCATION:ZI A138\, ZI Westzaal
+DESCRIPTION:Introduction to CreaTe 2 (202602016)\nHackathon 2 - Sense-Proce
+ ss-Act 202600376\, Hackathon 2 - Sense-Process-Act 202602016\nWerkcollege\
+ nTeachers: J. Canyelles Pericàs\, J.G.J.A. van Geel\, Z. Mahfouz\nMap ZI 
+ A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=ZIA138\nMap ZI Westzaal: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=ZIA220\nModule: M1 Foundations of CreaTe\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8eaf313c540a5db54de6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261104T134500
+DTEND;TZID=Europe/Amsterdam:20261104T173000
+SUMMARY:Intro CreaTe 2 – Werkcollege
+LOCATION:ZI A138\, ZI Westzaal
+DESCRIPTION:Introduction to CreaTe 2 (202602016)\nHackathon 2 - Sense-Proce
+ ss-Act 202600376\, Hackathon 2 - Sense-Process-Act 202602016\nWerkcollege\
+ nTeachers: J. Canyelles Pericàs\, J.G.J.A. van Geel\, Z. Mahfouz\nMap ZI 
+ A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=ZIA138\nMap ZI Westzaal: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=ZIA220\nModule: M1 Foundations of CreaTe\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a3934e18b917956c6061@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261105T153000
+DTEND;TZID=Europe/Amsterdam:20261105T173000
+SUMMARY:Intro CreaTe 2 – Toets Chromebook
+LOCATION:NH 209
+DESCRIPTION:Introduction to CreaTe 2 (202600376)\nTheory & Academic Skills 
+ - Test 2 202600376\nToets Chromebook\nTeachers: K. Zalewska\, Z. Mahfouz\n
+ Map NH 209: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identif
+ ier&sharepoi=HCNH209\nNote: Resit\nModule: M1 Foundations of CreaTe\nFrom 
+ TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-module
+ s/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH209
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

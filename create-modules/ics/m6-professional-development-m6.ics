@@ -1,0 +1,188 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M6 Professional Development M6
+X-WR-CALDESC:Educational activities of Professional Development M6 in Creat
+ ive Technology module M6 Interaction Design\, University of Twente\, from 
+ TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ca00467c4ec8f120d4ee@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261118T134500
+DTEND;TZID=Europe/Amsterdam:20261118T173000
+SUMMARY:Professional Development M6 – Hoorcollege
+LOCATION:ZI A138
+DESCRIPTION:Professional Development M6 (202400413)\nHoorcollege\nTeachers:
+  R.B.M. Oumenad\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=ZIA138\nModule: M6 Interaction Design\nFrom
+  TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modul
+ es/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5a2baf7181a89e05fac9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261125T134500
+DTEND;TZID=Europe/Amsterdam:20261125T173000
+SUMMARY:Professional Development M6 – Workshop
+LOCATION:HT 700B
+DESCRIPTION:Professional Development M6 (202400413)\nWorkshop\nTeachers: R.
+ B.M. Oumenad\nMap HT 700B: https://use.mazemap.com/#v=1&campusid=171&share
+ poitype=identifier&sharepoi=HCT700B\nModule: M6 Interaction Design\nFrom T
+ imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT700B
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0526a8852601a1489ea5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261202T134500
+DTEND;TZID=Europe/Amsterdam:20261202T173000
+SUMMARY:Professional Development M6 – Workshop
+LOCATION:CR 3H
+DESCRIPTION:Professional Development M6 (202400413)\nWorkshop\nTeachers: R.
+ B.M. Oumenad\nMap CR 3H: https://use.mazemap.com/#v=1&campusid=171&sharepo
+ itype=identifier&sharepoi=CRC3194\nModule: M6 Interaction Design\nFrom Tim
+ eEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3194
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7865c8ebf2df8db9fbf8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261209T134500
+DTEND;TZID=Europe/Amsterdam:20261209T173000
+SUMMARY:Professional Development M6 – Zelfstudie met begeleiding
+LOCATION:OH 210
+DESCRIPTION:Professional Development M6 (202400413)\nZelfstudie met begelei
+ ding\nTeachers: R.B.M. Oumenad\nMap OH 210: https://use.mazemap.com/#v=1&c
+ ampusid=171&sharepoitype=identifier&sharepoi=HCOH210\nModule: M6 Interacti
+ on Design\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH210
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7852a3880a6b3189a764@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261216T134500
+DTEND;TZID=Europe/Amsterdam:20261216T173000
+SUMMARY:Professional Development M6 – Zelfstudie met begeleiding
+LOCATION:HT 700B
+DESCRIPTION:Professional Development M6 (202400413)\nZelfstudie met begelei
+ ding\nTeachers: R.B.M. Oumenad\nMap HT 700B: https://use.mazemap.com/#v=1&
+ campusid=171&sharepoitype=identifier&sharepoi=HCT700B\nModule: M6 Interact
+ ion Design\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT700B
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:70ac9f6e89fb196504e3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270111T084500
+DTEND;TZID=Europe/Amsterdam:20270111T123000
+SUMMARY:Professional Development M6 – Presentatie(s)
+LOCATION:HB 2C
+DESCRIPTION:Professional Development M6 (202400413)\nPresentatie(s)\nTeache
+ rs: R.B.M. Oumenad\nMap HB 2C: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=CRB2005\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2005
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:da5c0a5fcd281ee49ad1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270111T134500
+DTEND;TZID=Europe/Amsterdam:20270111T173000
+SUMMARY:Professional Development M6 – Presentatie(s)
+LOCATION:HB 2E
+DESCRIPTION:Professional Development M6 (202400413)\nPresentatie(s)\nTeache
+ rs: R.B.M. Oumenad\nMap HB 2E: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=CRB2009\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2009
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:80161a66b1ef3ab8f6b7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270112T084500
+DTEND;TZID=Europe/Amsterdam:20270112T123000
+SUMMARY:Professional Development M6 – Presentatie(s)
+LOCATION:HB 2C
+DESCRIPTION:Professional Development M6 (202400413)\nPresentatie(s)\nTeache
+ rs: R.B.M. Oumenad\nMap HB 2C: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=CRB2005\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2005
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f8b76b112bf140fd4674@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270112T134500
+DTEND;TZID=Europe/Amsterdam:20270112T173000
+SUMMARY:Professional Development M6 – Presentatie(s)
+LOCATION:HB 2F
+DESCRIPTION:Professional Development M6 (202400413)\nPresentatie(s)\nTeache
+ rs: R.B.M. Oumenad\nMap HB 2F: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=CRB2011\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2011
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1bf180c250298f1c77eb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270113T104500
+DTEND;TZID=Europe/Amsterdam:20270113T123000
+SUMMARY:Professional Development M6 – Presentatie(s)
+LOCATION:HB 2E
+DESCRIPTION:Professional Development M6 (202400413)\nPresentatie(s)\nTeache
+ rs: R.B.M. Oumenad\nMap HB 2E: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=CRB2009\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2009
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

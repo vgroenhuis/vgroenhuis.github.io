@@ -1,0 +1,2140 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M5A Smart Technology
+X-WR-CALDESC:All educational activities of Creative Technology module M5A S
+ mart Technology\, University of Twente\, from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2d57fa0e17ecd2c0d8a9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260831T084500
+DTEND;TZID=Europe/Amsterdam:20260831T103000
+SUMMARY:Smart Tech – Hoorcollege
+LOCATION:ZI A138
+DESCRIPTION:M5A Smart Technology (202400430)\nHoorcollege\nTeachers: E.J. F
+ aber\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=
+ identifier&sharepoi=ZIA138\nNote: Kick-off\nModule: M5A Smart Technology\n
+ From TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-m
+ odules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d4568556911cf63036a6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260831T104500
+DTEND;TZID=Europe/Amsterdam:20260831T173000
+SUMMARY:Hackathon – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
+ \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
+ d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Technolog
+ y\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ e-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9d67a8ab03abf4518011@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260901T084500
+DTEND;TZID=Europe/Amsterdam:20260901T173000
+SUMMARY:Hackathon – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
+ \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
+ d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Technolog
+ y\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ e-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cd781e4ba4f1051e1693@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260902T084500
+DTEND;TZID=Europe/Amsterdam:20260902T173000
+SUMMARY:Hackathon – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
+ \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
+ d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Technolog
+ y\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ e-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e27e6b5c012fe6360142@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260903T084500
+DTEND;TZID=Europe/Amsterdam:20260903T103000
+SUMMARY:ST Core – Overig onderwijs
+LOCATION:ZI A138
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nOverig onderwijs\nTeachers: E.J. Faber\nMap ZI A138: https://use.maze
+ map.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: D
+ iagnostic Exam\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:98bfdc4b252ae520f16e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260903T104500
+DTEND;TZID=Europe/Amsterdam:20260903T123000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:SP 4
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nHoorcollege\nTeachers: E.J. Faber\nMap SP 4: https://use.mazemap.com/
+ #v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC106\nModule: M5A Sma
+ rt Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ hub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC106
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f2c8c06ccc482a0bff75@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260903T134500
+DTEND;TZID=Europe/Amsterdam:20260903T153000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:CR 2M
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nHoorcollege\nTeachers: K. Kruse\nMap CR 2M: https://use.mazemap.com/#v=1&
+ campusid=171&sharepoitype=identifier&sharepoi=CRC2182\nModule: M5A Smart T
+ echnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2182
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:47f2e9b36fad9cbf41b3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260903T154500
+DTEND;TZID=Europe/Amsterdam:20260903T173000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2M
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: K. Kruse\, M.S. Nikken\nMap CR 2M: https://use.maz
+ emap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2182\nModul
+ e: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ enhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2182
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3d2d4dd43af3607e7299@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260904T084500
+DTEND;TZID=Europe/Amsterdam:20260904T103000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:SP 4
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nHoorcollege\nTeachers: E.J. Faber\nMap SP 4: https://use.mazemap.com/
+ #v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC106\nModule: M5A Sma
+ rt Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ hub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC106
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6e1f09f3042ed30826cf@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260904T104500
+DTEND;TZID=Europe/Amsterdam:20260904T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:SP 4
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nWerkcollege\nTeachers: E.J. Faber\nMap SP 4: https://use.mazemap.com/
+ #v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC106\nModule: M5A Sma
+ rt Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ hub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC106
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cacb4a91f9604f0d4952@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260904T134500
+DTEND;TZID=Europe/Amsterdam:20260904T173000
+SUMMARY:ST Core – Practicum
+LOCATION:ZI Westzaal
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nPracticum\nTeachers: E.J. Faber\nMap ZI Westzaal: https://use.mazemap
+ .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA220\nNote: Only
+  for minor students\nModule: M5A Smart Technology\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA220
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:95d02771b0427b75a8ea@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260904T134500
+DTEND;TZID=Europe/Amsterdam:20260904T153000
+SUMMARY:ST Core – Werkcollege
+LOCATION:ZI Westzaal
+DESCRIPTION:Smart Technology Core (202600288)\nSmart Technology General 202
+ 600288\nWerkcollege\nTeachers: E.J. Faber\, V. Groenhuis\nMap ZI Westzaal:
+  https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepo
+ i=ZIA220\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 202
+ 6. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA220
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ebaa2385f5c3cbb4851e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260907T084500
+DTEND;TZID=Europe/Amsterdam:20260907T103000
+SUMMARY:ProfDev – Hoorcollege
+LOCATION:RA 1501
+DESCRIPTION:Professional Development M5A (202400434)\nHoorcollege\nTeachers
+ : P. Tuinman\, R.B.M. Oumenad\nMap RA 1501: https://use.mazemap.com/#v=1&c
+ ampusid=171&sharepoitype=identifier&sharepoi=RA1501\nModule: M5A Smart Tec
+ hnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io
+ /create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA1501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:24a8607f1982e0f11332@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260907T104500
+DTEND;TZID=Europe/Amsterdam:20260907T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:SP 5
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: M.S. Nikken\nMap SP 5: https://use.mazemap.com/#v=
+ 1&campusid=171&sharepoitype=identifier&sharepoi=SPC110\nNote: Combi-assign
+ ment\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC110
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9ef05ec40f7d3ba15cd4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260907T134500
+DTEND;TZID=Europe/Amsterdam:20260907T153000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:CR 3C
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nHoorcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=CRC3183\nModule: M5A Smart Technology\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:28f579bb953bfeb89f5d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260907T154500
+DTEND;TZID=Europe/Amsterdam:20260907T173000
+SUMMARY:ST Core – Werkcollege
+LOCATION:RA 2502
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nWerkcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap RA 2502: https://use.mazemap.com/#v=1&campusid=171&sharepoitype
+ =identifier&sharepoi=RA2502\nModule: M5A Smart Technology\nFrom TimeEdit\,
+  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2502
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e578a8008050717cae38@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260908T084500
+DTEND;TZID=Europe/Amsterdam:20260908T103000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:TL 3338
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nHoorcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap TL 3338: https://use.mazemap.com/#v=1&campusid=171&sharepoitype
+ =identifier&sharepoi=TL3338\nModule: M5A Smart Technology\nFrom TimeEdit\,
+  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3338
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8076b871cc83596c76f3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260908T104500
+DTEND;TZID=Europe/Amsterdam:20260908T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nWerkcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap CR 2N: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=CRC2186\nModule: M5A Smart Technology\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:26b5f0739542af583d3e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260908T134500
+DTEND;TZID=Europe/Amsterdam:20260908T153000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:NH 209
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nHoorcollege\nTeachers: E.J. Faber\nMap NH 209: https://use.mazemap.co
+ m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCNH209\nModule: M5A 
+ Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH209
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dd6b43d86765ae65093c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260908T154500
+DTEND;TZID=Europe/Amsterdam:20260908T173000
+SUMMARY:ProfDev – Hoorcollege
+LOCATION:HB 2F
+DESCRIPTION:Professional Development M5A (202400434)\nHoorcollege\nTeachers
+ : R.B.M. Oumenad\nMap HB 2F: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=CRB2011\nNote: Only for minor students\nModu
+ le: M5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2011
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5b7c07d79c8998fee1c3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260908T154500
+DTEND;TZID=Europe/Amsterdam:20260908T173000
+SUMMARY:ProfDev – Hoorcollege
+LOCATION:HB 2F
+DESCRIPTION:Professional Development M5B (202600262)\nHoorcollege\nTeachers
+ : R.B.M. Oumenad\nMap HB 2F: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=CRB2011\nNote: Only for minor students\nModu
+ le: M5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2011
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7d5746c5b16b544578e0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260909T084500
+DTEND;TZID=Europe/Amsterdam:20260909T103000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:TL 3338
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nHoorcollege\nTeachers: E.J. Faber\nMap TL 3338: https://use.mazemap.c
+ om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TL3338\nModule: M5A 
+ Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3338
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:94e55e6bc7d8c1353633@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260909T104500
+DTEND;TZID=Europe/Amsterdam:20260909T123000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:CR 3C
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nHoorcollege\nTeachers: K. Kruse\nMap CR 3C: https://use.mazemap.com/#v=1&
+ campusid=171&sharepoitype=identifier&sharepoi=CRC3183\nModule: M5A Smart T
+ echnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:186b4e4c06ccecf22630@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260909T134500
+DTEND;TZID=Europe/Amsterdam:20260909T153000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: K. Kruse\, M.S. Nikken\nMap CR 2N: https://use.maz
+ emap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nModul
+ e: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ enhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cfbd6b8acd877dea1298@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260909T154500
+DTEND;TZID=Europe/Amsterdam:20260909T173000
+SUMMARY:ST Core – Werkcollege
+LOCATION:RA 2504
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nWerkcollege\nTeachers: E.J. Faber\nMap RA 2504: https://use.mazemap.c
+ om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA2504\nModule: M5A 
+ Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2504
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:381b72e60c3acbe17343@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260910T084500
+DTEND;TZID=Europe/Amsterdam:20260910T103000
+SUMMARY:Sensors – Hoorcollege
+LOCATION:CR 2M
+DESCRIPTION:Sensors (202600289)\nHoorcollege\nTeachers: E.C. Dertien\nMap C
+ R 2M: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=CRC2182\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2182
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:feba91e2fd292efe3c86@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260910T104500
+DTEND;TZID=Europe/Amsterdam:20260910T123000
+SUMMARY:Sensors – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Sensors (202600289)\nWerkcollege\nTeachers: E.C. Dertien\nMap Z
+ I A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&
+ sharepoi=ZIA138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 
+ Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8e281ddfed57c54061d6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260910T134500
+DTEND;TZID=Europe/Amsterdam:20260910T173000
+SUMMARY:Sensors – Practicum
+LOCATION:ZI A138
+DESCRIPTION:Sensors (202600289)\nPracticum\nTeachers: E.C. Dertien\nMap ZI 
+ A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=ZIA138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7599eae54cd5d8e5e6e7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260911T084500
+DTEND;TZID=Europe/Amsterdam:20260911T103000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:RA 1501
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nHoorcollege\nTeachers: E.J. Faber\nMap RA 1501: https://use.mazemap.c
+ om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA1501\nModule: M5A 
+ Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA1501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:17a18a2c3fe91a3115a3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260911T104500
+DTEND;TZID=Europe/Amsterdam:20260911T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nWerkcollege\nTeachers: E.J. Faber\nMap ZI A138: https://use.mazemap.c
+ om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A 
+ Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:99921434bc97e1fdfa57@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260911T134500
+DTEND;TZID=Europe/Amsterdam:20260911T153000
+SUMMARY:ST Core – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Smart Technology Core (202600288)\nSmart Technology General 202
+ 600288\nWerkcollege\nTeachers: E.J. Faber\, V. Groenhuis\nMap ZI A138: htt
+ ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZI
+ A138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b92d78b7c6a20bf5ccbd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260914T084500
+DTEND;TZID=Europe/Amsterdam:20260914T103000
+SUMMARY:ProfDev – Hoorcollege
+LOCATION:CR 2N
+DESCRIPTION:Professional Development M5A (202400434)\nHoorcollege\nTeachers
+ : P. Tuinman\, R.B.M. Oumenad\nMap CR 2N: https://use.mazemap.com/#v=1&cam
+ pusid=171&sharepoitype=identifier&sharepoi=CRC2186\nModule: M5A Smart Tech
+ nology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+ create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9c48fabdfc8fa94bd1e8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260914T104500
+DTEND;TZID=Europe/Amsterdam:20260914T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: M.S. Nikken\nMap CR 2N: https://use.mazemap.com/#v
+ =1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nNote: Combi-assi
+ gnment\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026.
+  https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9a9b0290bf88acdc4e04@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260914T134500
+DTEND;TZID=Europe/Amsterdam:20260914T153000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:CR 3H
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nHoorcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap CR 3H: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=CRC3194\nModule: M5A Smart Technology\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3194
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ba74f79979227ed4678b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260914T154500
+DTEND;TZID=Europe/Amsterdam:20260914T173000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nWerkcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap CR 2N: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=CRC2186\nModule: M5A Smart Technology\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:122d71f359d6a91b492d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260915T084500
+DTEND;TZID=Europe/Amsterdam:20260915T103000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:TL 1336
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nHoorcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap TL 1336: https://use.mazemap.com/#v=1&campusid=171&sharepoitype
+ =identifier&sharepoi=TL1336\nModule: M5A Smart Technology\nFrom TimeEdit\,
+  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL1336
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d9bde00390356c208413@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260915T104500
+DTEND;TZID=Europe/Amsterdam:20260915T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nWerkcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap CR 2N: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=CRC2186\nModule: M5A Smart Technology\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cd4e82e0e83e187af1a0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260915T134500
+DTEND;TZID=Europe/Amsterdam:20260915T173000
+SUMMARY:ST Core – Practicum
+LOCATION:ZI Westzaal
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nPracticum\nTeachers: E.J. Faber\nMap ZI Westzaal: https://use.mazemap
+ .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA220\nModule: M5
+ A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ s.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA220
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b044aed4356573f4641c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260916T104500
+DTEND;TZID=Europe/Amsterdam:20260916T123000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:SP 5
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nHoorcollege\nTeachers: K. Kruse\nMap SP 5: https://use.mazemap.com/#v=1&c
+ ampusid=171&sharepoitype=identifier&sharepoi=SPC110\nModule: M5A Smart Tec
+ hnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io
+ /create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC110
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a6f0e375ebf120e22e74@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260916T134500
+DTEND;TZID=Europe/Amsterdam:20260916T153000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: K. Kruse\, M.S. Nikken\nMap CR 2N: https://use.maz
+ emap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nModul
+ e: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ enhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:28545b82b6d9faa9ad7e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260917T084500
+DTEND;TZID=Europe/Amsterdam:20260917T103000
+SUMMARY:Sensors – Hoorcollege
+LOCATION:RA 2502
+DESCRIPTION:Sensors (202600289)\nHoorcollege\nTeachers: E.C. Dertien\nMap R
+ A 2502: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&
+ sharepoi=RA2502\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 
+ Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2502
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:26ebe2f2bbb2e4fd1ce4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260917T104500
+DTEND;TZID=Europe/Amsterdam:20260917T123000
+SUMMARY:Sensors – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Sensors (202600289)\nWerkcollege\nTeachers: E.C. Dertien\nMap Z
+ I A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&
+ sharepoi=ZIA138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 
+ Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c07cfdafb2e89170e56a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260917T134500
+DTEND;TZID=Europe/Amsterdam:20260917T153000
+SUMMARY:Sensors – Practicum
+LOCATION:ZI A138
+DESCRIPTION:Sensors (202600289)\nPracticum\nTeachers: E.C. Dertien\nMap ZI 
+ A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=ZIA138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:94d2446f40a6f60c51c3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260918T084500
+DTEND;TZID=Europe/Amsterdam:20260918T101500
+SUMMARY:ST Core – Toets Schriftelijk
+LOCATION:Therm 2
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nToets Schriftelijk\nTeachers: E.J. Faber\nMap Therm 2: https://use.ma
+ zemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TM101\nNote: 
+ Exam 1\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026.
+  https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:869b92337240227f143a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260918T104500
+DTEND;TZID=Europe/Amsterdam:20260918T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Smart Technology Core (202600288)\nSmart Technology General 202
+ 600288\nWerkcollege\nTeachers: E.J. Faber\, V. Groenhuis\nMap ZI A138: htt
+ ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZI
+ A138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:85d6a74e89b415e1a059@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260921T104500
+DTEND;TZID=Europe/Amsterdam:20260921T123000
+SUMMARY:ProfDev – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M5A (202400434)\nZelfstudie geen begel
+ eiding\nTeachers: *Unsupervised\nModule: M5A Smart Technology\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:15a54e90b610e2131232@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260921T134500
+DTEND;TZID=Europe/Amsterdam:20260921T153000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:LA 2405
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nHoorcollege\nTeachers: E.J. Faber\nMap LA 2405: https://use.mazemap.c
+ om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=LA2405\nModule: M5A 
+ Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2405
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6204c7f54a44c559124d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260921T154500
+DTEND;TZID=Europe/Amsterdam:20260921T173000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: M.S. Nikken\nMap CR 2N: https://use.mazemap.com/#v
+ =1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nNote: Combi-assi
+ gnment\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026.
+  https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ac65d5c7dc8725972710@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260922T084500
+DTEND;TZID=Europe/Amsterdam:20260922T103000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:TL 1336
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nHoorcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap TL 1336: https://use.mazemap.com/#v=1&campusid=171&sharepoitype
+ =identifier&sharepoi=TL1336\nModule: M5A Smart Technology\nFrom TimeEdit\,
+  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL1336
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3e325f95f5c02403be3a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260922T104500
+DTEND;TZID=Europe/Amsterdam:20260922T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N\, HB 2F
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nWerkcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap CR 2N: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=CRC2186\nMap HB 2F: https://use.mazemap.com/#v=1&campus
+ id=171&sharepoitype=identifier&sharepoi=CRB2011\nModule: M5A Smart Technol
+ ogy\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ ate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5305c81657e4a404d265@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260922T134500
+DTEND;TZID=Europe/Amsterdam:20260922T173000
+SUMMARY:ST Core – Practicum
+LOCATION:ZI Westzaal
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nPracticum\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groenh
+ uis\nMap ZI Westzaal: https://use.mazemap.com/#v=1&campusid=171&sharepoity
+ pe=identifier&sharepoi=ZIA220\nModule: M5A Smart Technology\nFrom TimeEdit
+ \, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA220
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c14bbba2827d7c01e04b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260923T104500
+DTEND;TZID=Europe/Amsterdam:20260923T123000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:LA 2405
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nHoorcollege\nTeachers: K. Kruse\nMap LA 2405: https://use.mazemap.com/#v=
+ 1&campusid=171&sharepoitype=identifier&sharepoi=LA2405\nModule: M5A Smart 
+ Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2405
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c4a7c57a8dafc6f297d5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260923T134500
+DTEND;TZID=Europe/Amsterdam:20260923T153000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: K. Kruse\, M.S. Nikken\nMap CR 2N: https://use.maz
+ emap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nModul
+ e: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ enhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b405fc52bf78b5abc55d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260924T084500
+DTEND;TZID=Europe/Amsterdam:20260924T103000
+SUMMARY:Sensors – Hoorcollege
+LOCATION:CR 2N
+DESCRIPTION:Sensors (202600289)\nHoorcollege\nTeachers: E.C. Dertien\nMap C
+ R 2N: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=CRC2186\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ee153bb1c3624c6935ac@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260924T104500
+DTEND;TZID=Europe/Amsterdam:20260924T123000
+SUMMARY:Sensors – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Sensors (202600289)\nWerkcollege\nTeachers: E.C. Dertien\nMap Z
+ I A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&
+ sharepoi=ZIA138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 
+ Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:39ce41d4b6bc4a8d3dbc@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260924T134500
+DTEND;TZID=Europe/Amsterdam:20260924T173000
+SUMMARY:Sensors – Practicum
+LOCATION:ZI A138
+DESCRIPTION:Sensors (202600289)\nPracticum\nTeachers: E.C. Dertien\nMap ZI 
+ A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=ZIA138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c47a6e43713e872cc062@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260925T084500
+DTEND;TZID=Europe/Amsterdam:20260925T101500
+SUMMARY:ST Core – Toets Schriftelijk
+LOCATION:Therm 1
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nToets Schriftelijk\nTeachers: K. Kruse\, M.S. Nikken\nMap Therm 1: https:
+ //use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TM103
+ \nNote: Exam 1\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM103
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:238eb46926695b4b308e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260925T104500
+DTEND;TZID=Europe/Amsterdam:20260925T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nWerkcollege\nTeachers: E.J. Faber\nMap CR 2N: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nNote: + Exam 
+ review\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026.
+  https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3ca0f83521d6155623b3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260925T134500
+DTEND;TZID=Europe/Amsterdam:20260925T153000
+SUMMARY:ST Core – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Smart Technology Core (202600288)\nSmart Technology General 202
+ 600288\nWerkcollege\nTeachers: E.J. Faber\, V. Groenhuis\nMap ZI A138: htt
+ ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZI
+ A138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1bb18a077c1bca4ce461@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260928T104500
+DTEND;TZID=Europe/Amsterdam:20260928T123000
+SUMMARY:ProfDev – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M5A (202400434)\nZelfstudie geen begel
+ eiding\nTeachers: *Unsupervised\nModule: M5A Smart Technology\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:47c7e1bfbaea460fbf2f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260928T134500
+DTEND;TZID=Europe/Amsterdam:20260928T151500
+SUMMARY:Sensors – Toets Schriftelijk
+LOCATION:NH 124
+DESCRIPTION:Sensors (202600289)\nToets Schriftelijk\nTeachers: E.C. Dertien
+ \nMap NH 124: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ident
+ ifier&sharepoi=HCNH124\nNote: Exam 1\nModule: M5A Smart Technology\nFrom T
+ imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH124
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:93943c83d5d32fdbd26e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260928T154500
+DTEND;TZID=Europe/Amsterdam:20260928T173000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: M.S. Nikken\nMap CR 2N: https://use.mazemap.com/#v
+ =1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nNote: Combi-assi
+ gnment\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026.
+  https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:450b6c50423e9450dcde@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260929T084500
+DTEND;TZID=Europe/Amsterdam:20260929T103000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:DR 124
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nHoorcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap DR 124: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=
+ identifier&sharepoi=DR124\nModule: M5A Smart Technology\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR124
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9df5ded15b7d77b420ff@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260929T104500
+DTEND;TZID=Europe/Amsterdam:20260929T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nWerkcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap CR 2N: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=CRC2186\nModule: M5A Smart Technology\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1226747f2b2e746d330d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260929T134500
+DTEND;TZID=Europe/Amsterdam:20260929T153000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nHoorcollege\nTeachers: E.J. Faber\nMap CR 2N: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nModule: M5A S
+ mart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.g
+ ithub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:95b8fb3a7a20f9941a1c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260929T154500
+DTEND;TZID=Europe/Amsterdam:20260929T173000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nWerkcollege\nTeachers: E.J. Faber\nMap CR 2N: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nModule: M5A S
+ mart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.g
+ ithub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0f4dd7677fc6944afbdc@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260930T084500
+DTEND;TZID=Europe/Amsterdam:20260930T103000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:LA 2405
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nHoorcollege\nTeachers: E.J. Faber\nMap LA 2405: https://use.mazemap.c
+ om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=LA2405\nModule: M5A 
+ Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2405
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d0eba420f064a9b068b5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260930T104500
+DTEND;TZID=Europe/Amsterdam:20260930T123000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:LA 2405
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nHoorcollege\nTeachers: K. Kruse\nMap LA 2405: https://use.mazemap.com/#v=
+ 1&campusid=171&sharepoitype=identifier&sharepoi=LA2405\nModule: M5A Smart 
+ Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2405
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8969c6750058b4600f7e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260930T134500
+DTEND;TZID=Europe/Amsterdam:20260930T153000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: K. Kruse\, M.S. Nikken\nMap CR 2N: https://use.maz
+ emap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nModul
+ e: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ enhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5b54f41fe88a69ec27bf@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261001T084500
+DTEND;TZID=Europe/Amsterdam:20261001T103000
+SUMMARY:Sensors – Hoorcollege
+LOCATION:VR Audiozaal
+DESCRIPTION:Sensors (202600289)\nHoorcollege\nTeachers: E.C. Dertien\nMap V
+ R Audiozaal: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identi
+ fier&sharepoi=VR101\nModule: M5A Smart Technology\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=VR101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6b56c3e65efaf4bb5da7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261001T104500
+DTEND;TZID=Europe/Amsterdam:20261001T123000
+SUMMARY:Sensors – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Sensors (202600289)\nWerkcollege\nTeachers: E.C. Dertien\nMap Z
+ I A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&
+ sharepoi=ZIA138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 
+ Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2ca1ec66ee6c5df95fde@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261001T134500
+DTEND;TZID=Europe/Amsterdam:20261001T153000
+SUMMARY:Sensors – Practicum
+LOCATION:ZI A138
+DESCRIPTION:Sensors (202600289)\nPracticum\nTeachers: E.C. Dertien\nMap ZI 
+ A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=ZIA138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c234497592623c33466d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261001T154500
+DTEND;TZID=Europe/Amsterdam:20261001T173000
+SUMMARY:Sensors – Toets Inzage
+LOCATION:CR 3B
+DESCRIPTION:Sensors (202600289)\nToets Inzage\nTeachers: E.C. Dertien\nMap 
+ CR 3B: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&s
+ harepoi=CRC3175\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 
+ Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3175
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:84035b6e6a7f79d78682@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261002T104500
+DTEND;TZID=Europe/Amsterdam:20261002T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nWerkcollege\nTeachers: E.J. Faber\nMap ZI A138: https://use.mazemap.c
+ om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A 
+ Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f1a4005af4d5bbffec09@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261002T134500
+DTEND;TZID=Europe/Amsterdam:20261002T153000
+SUMMARY:ST Core – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Smart Technology Core (202600288)\nSmart Technology General 202
+ 600288\nWerkcollege\nTeachers: E.J. Faber\, V. Groenhuis\nMap ZI A138: htt
+ ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZI
+ A138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8aee47c96519efd594c4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261005T104500
+DTEND;TZID=Europe/Amsterdam:20261005T123000
+SUMMARY:ProfDev – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M5A (202400434)\nZelfstudie geen begel
+ eiding\nTeachers: *Unsupervised\nModule: M5A Smart Technology\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1e5ab49e94175dc0e746@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261005T134500
+DTEND;TZID=Europe/Amsterdam:20261005T151500
+SUMMARY:ST Core – Toets Chromebook
+LOCATION:NH 115
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nToets Chromebook\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V.
+  Groenhuis\nMap NH 115: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=HCNH115\nModule: M5A Smart Technology\nFrom TimeE
+ dit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH115
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a30843c60d973a24aab4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261005T154500
+DTEND;TZID=Europe/Amsterdam:20261005T173000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: M.S. Nikken\nMap CR 2N: https://use.mazemap.com/#v
+ =1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nNote: Combi-assi
+ gnment\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026.
+  https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ac1cb6db25be5abdb1d6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261006T084500
+DTEND;TZID=Europe/Amsterdam:20261006T103000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:TL 1336
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nHoorcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap TL 1336: https://use.mazemap.com/#v=1&campusid=171&sharepoitype
+ =identifier&sharepoi=TL1336\nModule: M5A Smart Technology\nFrom TimeEdit\,
+  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL1336
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b3ab0f7d6d4e8e9af281@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261006T104500
+DTEND;TZID=Europe/Amsterdam:20261006T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nWerkcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap CR 2N: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=CRC2186\nModule: M5A Smart Technology\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1cfe9bd7ef8cecc43124@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261006T134500
+DTEND;TZID=Europe/Amsterdam:20261006T173000
+SUMMARY:ST Core – Practicum
+LOCATION:ZI Westzaal
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nPracticum\nTeachers: E.J. Faber\nMap ZI Westzaal: https://use.mazemap
+ .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA220\nModule: M5
+ A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ s.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA220
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:509ba73c178753e9be83@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261007T084500
+DTEND;TZID=Europe/Amsterdam:20261007T103000
+SUMMARY:ST Core – Toets Inzage
+LOCATION:RA 3237
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nToets Inzage\nTeachers: K. Kruse\, M.S. Nikken\nMap RA 3237: https://use.
+ mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA3237\nMod
+ ule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vg
+ roenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA3237
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a32f156080ef6fbd065e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261007T104500
+DTEND;TZID=Europe/Amsterdam:20261007T123000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:RA 1501
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nHoorcollege\nTeachers: K. Kruse\nMap RA 1501: https://use.mazemap.com/#v=
+ 1&campusid=171&sharepoitype=identifier&sharepoi=RA1501\nModule: M5A Smart 
+ Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA1501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:79c41eab917d987d2586@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261007T134500
+DTEND;TZID=Europe/Amsterdam:20261007T153000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: K. Kruse\, M.S. Nikken\nMap CR 2N: https://use.maz
+ emap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nModul
+ e: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ enhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ad8d0f796b7eda62a583@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261008T084500
+DTEND;TZID=Europe/Amsterdam:20261008T103000
+SUMMARY:Sensors – Hoorcollege
+LOCATION:RA 2502
+DESCRIPTION:Sensors (202600289)\nHoorcollege\nTeachers: E.C. Dertien\nMap R
+ A 2502: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&
+ sharepoi=RA2502\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 
+ Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2502
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8b296ec9ddad0b25d998@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261008T104500
+DTEND;TZID=Europe/Amsterdam:20261008T123000
+SUMMARY:Sensors – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Sensors (202600289)\nWerkcollege\nTeachers: E.C. Dertien\nMap C
+ R 2N: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=CRC2186\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5026b3b5eff7709045b9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261008T124500
+DTEND;TZID=Europe/Amsterdam:20261008T133000
+SUMMARY:Smart Tech – Overig niet-onderwijsgerelateerd
+LOCATION:CR 2N
+DESCRIPTION:M5A Smart Technology (202400430)\nOverig niet-onderwijsgerelate
+ erd\nMap CR 2N: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ide
+ ntifier&sharepoi=CRC2186\nNote: CRITEEC panel meeting\nModule: M5A Smart T
+ echnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:84b3f0b6f55bd1e65ee9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261008T134500
+DTEND;TZID=Europe/Amsterdam:20261008T173000
+SUMMARY:Sensors – Practicum
+LOCATION:ZI A138
+DESCRIPTION:Sensors (202600289)\nPracticum\nTeachers: E.C. Dertien\nMap ZI 
+ A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=ZIA138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6611f9d7ad7d7b48381e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261009T104500
+DTEND;TZID=Europe/Amsterdam:20261009T123000
+SUMMARY:ST Core – Vragenuur
+LOCATION:ZI A138
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nVragenuur\nTeachers: E.J. Faber\nMap ZI A138: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Sm
+ art Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.gi
+ thub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:113beb08097215d191c3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261009T134500
+DTEND;TZID=Europe/Amsterdam:20261009T153000
+SUMMARY:ST Core – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Smart Technology Core (202600288)\nSmart Technology General 202
+ 600288\nWerkcollege\nTeachers: E.J. Faber\, V. Groenhuis\nMap ZI A138: htt
+ ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZI
+ A138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:115ed9c566df7ea7cc55@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261012T104500
+DTEND;TZID=Europe/Amsterdam:20261012T123000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:SP 4
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nHoorcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap SP 4: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=SPC106\nModule: M5A Smart Technology\nFrom TimeEdit\, up
+ dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC106
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:45562e95c10479c1a052@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261012T134500
+DTEND;TZID=Europe/Amsterdam:20261012T153000
+SUMMARY:ST Core – Toets Inzage
+LOCATION:CR 2L
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nToets Inzage\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Gro
+ enhuis\nMap CR 2L: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=
+ identifier&sharepoi=CRC2178\nModule: M5A Smart Technology\nFrom TimeEdit\,
+  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2178
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fbfda52acaf39cde5453@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261012T154500
+DTEND;TZID=Europe/Amsterdam:20261012T173000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: M.S. Nikken\nMap CR 2N: https://use.mazemap.com/#v
+ =1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nNote: Combi-assi
+ gnment\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026.
+  https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fdc5cedb784b087e5d7a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261013T084500
+DTEND;TZID=Europe/Amsterdam:20261013T103000
+SUMMARY:ProfDev – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M5A (202400434)\nZelfstudie geen begel
+ eiding\nTeachers: *Unsupervised\nModule: M5A Smart Technology\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:01f6abbc8f3b2011a7bd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261013T104500
+DTEND;TZID=Europe/Amsterdam:20261013T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N\, HB 2F
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nWerkcollege\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groe
+ nhuis\nMap CR 2N: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=CRC2186\nMap HB 2F: https://use.mazemap.com/#v=1&campus
+ id=171&sharepoitype=identifier&sharepoi=CRB2011\nModule: M5A Smart Technol
+ ogy\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ ate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f3a576ebf2dc495fff7c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261013T134500
+DTEND;TZID=Europe/Amsterdam:20261013T173000
+SUMMARY:ST Core – Practicum
+LOCATION:ZI Westzaal
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nPracticum\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groenh
+ uis\nMap ZI Westzaal: https://use.mazemap.com/#v=1&campusid=171&sharepoity
+ pe=identifier&sharepoi=ZIA220\nModule: M5A Smart Technology\nFrom TimeEdit
+ \, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA220
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:98e6ac23ff2f551c7788@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261014T104500
+DTEND;TZID=Europe/Amsterdam:20261014T123000
+SUMMARY:ST Core – Hoorcollege
+LOCATION:CR 2M
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nHoorcollege\nTeachers: K. Kruse\nMap CR 2M: https://use.mazemap.com/#v=1&
+ campusid=171&sharepoitype=identifier&sharepoi=CRC2182\nModule: M5A Smart T
+ echnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2182
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:68313bfdb671b42a4f45@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261014T134500
+DTEND;TZID=Europe/Amsterdam:20261014T153000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: K. Kruse\, M.S. Nikken\nMap CR 2N: https://use.maz
+ emap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nModul
+ e: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ enhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0de21505296f0ebd0659@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261015T084500
+DTEND;TZID=Europe/Amsterdam:20261015T103000
+SUMMARY:Sensors – Hoorcollege
+LOCATION:CR 2N
+DESCRIPTION:Sensors (202600289)\nHoorcollege\nTeachers: E.C. Dertien\nMap C
+ R 2N: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=CRC2186\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e4a118e233ee1473ed13@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261015T104500
+DTEND;TZID=Europe/Amsterdam:20261015T123000
+SUMMARY:Sensors – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Sensors (202600289)\nWerkcollege\nTeachers: E.C. Dertien\nMap C
+ R 2N: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=CRC2186\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 D
+ ec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:21265a0eae07227e6efe@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261015T134500
+DTEND;TZID=Europe/Amsterdam:20261015T153000
+SUMMARY:Sensors – Practicum
+LOCATION:ZI A138
+DESCRIPTION:Sensors (202600289)\nPracticum\nTeachers: E.C. Dertien\nMap ZI 
+ A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=ZIA138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9b55caf82103896506c1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261016T084500
+DTEND;TZID=Europe/Amsterdam:20261016T101500
+SUMMARY:ST Core – Toets Schriftelijk
+LOCATION:Therm 1
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nToets Schriftelijk\nTeachers: E.J. Faber\nMap Therm 1: https://use.ma
+ zemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TM103\nNote: 
+ Exam 2\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026.
+  https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM103
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9689ccaa60922df25a1e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261016T104500
+DTEND;TZID=Europe/Amsterdam:20261016T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Smart Technology Core (202600288)\nSmart Technology General 202
+ 600288\nWerkcollege\nTeachers: E.J. Faber\, V. Groenhuis\nMap ZI A138: htt
+ ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZI
+ A138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4cec0546325147e63b3a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261019T084500
+DTEND;TZID=Europe/Amsterdam:20261019T123000
+SUMMARY:ProfDev – Presentatie(s)
+LOCATION:HB 2E
+DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
+ ers: P. Tuinman\, R.B.M. Oumenad\nMap HB 2E: https://use.mazemap.com/#v=1&
+ campusid=171&sharepoitype=identifier&sharepoi=CRB2009\nModule: M5A Smart T
+ echnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2009
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7f05c065d6692a6eb1c0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261019T134500
+DTEND;TZID=Europe/Amsterdam:20261019T151500
+SUMMARY:ST Core – Toets Schriftelijk
+LOCATION:NH 209
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nToets Schriftelijk\nTeachers: K. Kruse\, M.S. Nikken\nMap NH 209: https:/
+ /use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCNH20
+ 9\nNote: Exam 2\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 
+ Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH209
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:05ec00c442d143c05e91@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261019T154500
+DTEND;TZID=Europe/Amsterdam:20261019T173000
+SUMMARY:ST Core – Werkcollege
+LOCATION:CR 2N
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nWerkcollege\nTeachers: M.S. Nikken\nMap CR 2N: https://use.mazemap.com/#v
+ =1&campusid=171&sharepoitype=identifier&sharepoi=CRC2186\nNote: Combi-assi
+ gnment\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026.
+  https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7a5fcd54ca0d9bb5df7e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261020T084500
+DTEND;TZID=Europe/Amsterdam:20261020T173000
+SUMMARY:ProfDev – Presentatie(s)
+LOCATION:HB 2B
+DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
+ ers: P. Tuinman\, R.B.M. Oumenad\nMap HB 2B: https://use.mazemap.com/#v=1&
+ campusid=171&sharepoitype=identifier&sharepoi=CRB2003\nModule: M5A Smart T
+ echnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2003
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b4ce561204c1b0b4ae0a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261021T104500
+DTEND;TZID=Europe/Amsterdam:20261021T123000
+SUMMARY:ST Core – Toets Inzage
+LOCATION:CR 2H
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nToets Inzage\nTeachers: E.J. Faber\nMap CR 2H: https://use.mazemap.co
+ m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2175\nModule: M5A 
+ Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2175
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:92387a7ac1ddb2c73515@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261021T134500
+DTEND;TZID=Europe/Amsterdam:20261021T173000
+SUMMARY:ProfDev – Presentatie(s)
+LOCATION:HB 2E
+DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
+ ers: P. Tuinman\, R.B.M. Oumenad\nMap HB 2E: https://use.mazemap.com/#v=1&
+ campusid=171&sharepoitype=identifier&sharepoi=CRB2009\nModule: M5A Smart T
+ echnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2009
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:255516c7ff7a7cadf3e8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261022T084500
+DTEND;TZID=Europe/Amsterdam:20261022T103000
+SUMMARY:Sensors – Hoorcollege
+LOCATION:RA 1501
+DESCRIPTION:Sensors (202600289)\nHoorcollege\nTeachers: E.C. Dertien\nMap R
+ A 1501: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&
+ sharepoi=RA1501\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 
+ Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA1501
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:41478a8e3c08d4947d67@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261022T104500
+DTEND;TZID=Europe/Amsterdam:20261022T123000
+SUMMARY:Sensors – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Sensors (202600289)\nWerkcollege\nTeachers: E.C. Dertien\nMap Z
+ I A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&
+ sharepoi=ZIA138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 
+ Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:99cda95f6be98c0e7400@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261022T134500
+DTEND;TZID=Europe/Amsterdam:20261022T153000
+SUMMARY:Sensors – Practicum
+LOCATION:ZI A138
+DESCRIPTION:Sensors (202600289)\nPracticum\nTeachers: E.C. Dertien\nMap ZI 
+ A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
+ arepoi=ZIA138\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ce5dadb97148adefc4f8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261023T084500
+DTEND;TZID=Europe/Amsterdam:20261023T101500
+SUMMARY:ST Core – Toets Chromebook
+LOCATION:Therm 1
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nToets Chromebook\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V.
+  Groenhuis\nMap Therm 1: https://use.mazemap.com/#v=1&campusid=171&sharepo
+ itype=identifier&sharepoi=TM103\nModule: M5A Smart Technology\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM103
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:deac7df3ea78e35ebfc1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261023T104500
+DTEND;TZID=Europe/Amsterdam:20261023T123000
+SUMMARY:ST Core – Werkcollege
+LOCATION:HT 1100
+DESCRIPTION:Smart Technology Core (202600288)\nSmart Technology General 202
+ 600288\nWerkcollege\nTeachers: E.J. Faber\, V. Groenhuis\nMap HT 1100: htt
+ ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HC
+ T1100\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. 
+ https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT1100
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:eb19d338d0003323bc96@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261026T104500
+DTEND;TZID=Europe/Amsterdam:20261026T123000
+SUMMARY:ST Core – Toets Inzage
+LOCATION:HB 2A
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nToets Inzage\nTeachers: K. Kruse\, M.S. Nikken\nMap HB 2A: https://use.ma
+ zemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2001\nModu
+ le: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgr
+ oenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2001
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1739264192bbcda3b2cb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261026T134500
+DTEND;TZID=Europe/Amsterdam:20261026T151500
+SUMMARY:Sensors – Toets Schriftelijk
+LOCATION:NH 209
+DESCRIPTION:Sensors (202600289)\nToets Schriftelijk\nTeachers: E.C. Dertien
+ \nMap NH 209: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ident
+ ifier&sharepoi=HCNH209\nNote: Exam 2\nModule: M5A Smart Technology\nFrom T
+ imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH209
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1bc8c0e2f7a67a7e5965@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261026T154500
+DTEND;TZID=Europe/Amsterdam:20261026T173000
+SUMMARY:Hackathon – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
+ \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
+ d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Technolog
+ y\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ e-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:43c1abe3650ce9b1f822@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261027T084500
+DTEND;TZID=Europe/Amsterdam:20261027T173000
+SUMMARY:Hackathon – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
+ \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
+ d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Technolog
+ y\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ e-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3a6b32aa17d5927fa8cb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261028T084500
+DTEND;TZID=Europe/Amsterdam:20261028T220000
+SUMMARY:Hackathon – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
+ \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
+ d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Technolog
+ y\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ e-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:327df582fe234f331986@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261029T084500
+DTEND;TZID=Europe/Amsterdam:20261029T220000
+SUMMARY:Hackathon – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
+ \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
+ d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Technolog
+ y\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ e-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:65ef4da278a759a4bacc@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261030T084500
+DTEND;TZID=Europe/Amsterdam:20261030T173000
+SUMMARY:Hackathon – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Hackathon (202400432)\nProject begeleid\nTeachers: E.C. Dertien
+ \, L. Li\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/#v=1&campusi
+ d=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5A Smart Technolog
+ y\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ e-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8f75f9e0d1ffcc5f6e67@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261102T104500
+DTEND;TZID=Europe/Amsterdam:20261102T123000
+SUMMARY:Sensors – Toets Inzage
+LOCATION:RA 2231
+DESCRIPTION:Sensors (202600289)\nToets Inzage\nTeachers: E.C. Dertien\nMap 
+ RA 2231: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier
+ &sharepoi=RA2231\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 09
+  Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2231
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:858573fb07fc42c3d1e5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261102T134500
+DTEND;TZID=Europe/Amsterdam:20261102T153000
+SUMMARY:ST Core – Toets Inzage
+LOCATION:CR 2G
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nToets Inzage\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Gro
+ enhuis\nMap CR 2G: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=
+ identifier&sharepoi=CRC2173\nModule: M5A Smart Technology\nFrom TimeEdit\,
+  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2173
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:579cee380b0ada24e09f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261103T084500
+DTEND;TZID=Europe/Amsterdam:20261103T114500
+SUMMARY:ST Core – Toets Schriftelijk
+LOCATION:RA 2504
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nToets Schriftelijk\nTeachers: E.J. Faber\nMap RA 2504: https://use.ma
+ zemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA2504\nNote:
+  Resit\; Exam 1+2\nModule: M5A Smart Technology\nFrom TimeEdit\, updated 0
+ 9 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2504
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e3440dc1b68b30f9b419@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261104T134500
+DTEND;TZID=Europe/Amsterdam:20261104T164500
+SUMMARY:ST Core – Toets Schriftelijk
+LOCATION:SP 5
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nToets Schriftelijk\nTeachers: K. Kruse\, M.S. Nikken\nMap SP 5: https://u
+ se.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC110\n
+ Note: Resit\; Exam 1+2\nModule: M5A Smart Technology\nFrom TimeEdit\, upda
+ ted 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC110
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:83aa69bfd77e25eef29a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261105T084500
+DTEND;TZID=Europe/Amsterdam:20261105T123000
+SUMMARY:ProfDev – Presentatie(s)
+LOCATION:RA 2334
+DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
+ ers: R.B.M. Oumenad\nMap RA 2334: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=RA2334\nModule: M5A Smart Technology\, 
+ M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroen
+ huis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2334
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2f15e1e98b6e4257aaf5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261105T084500
+DTEND;TZID=Europe/Amsterdam:20261105T123000
+SUMMARY:ProfDev – Presentatie(s)
+LOCATION:RA 2334
+DESCRIPTION:Professional Development M5B (202600262)\nPresentatie(s)\nTeach
+ ers: R.B.M. Oumenad\nMap RA 2334: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=RA2334\nModule: M5A Smart Technology\, 
+ M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroen
+ huis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2334
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:89ebcccbfc29c5f97803@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261105T134500
+DTEND;TZID=Europe/Amsterdam:20261105T173000
+SUMMARY:ProfDev – Presentatie(s)
+LOCATION:RA 3237\, RA 3334
+DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
+ ers: R.B.M. Oumenad\nMap RA 3237: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=RA3237\nMap RA 3334: https://use.mazema
+ p.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA3334\nModule: M
+ 5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA3237
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1a604934e0ad404f33b7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261105T134500
+DTEND;TZID=Europe/Amsterdam:20261105T173000
+SUMMARY:ProfDev – Presentatie(s)
+LOCATION:RA 3237\, RA 3334
+DESCRIPTION:Professional Development M5B (202600262)\nPresentatie(s)\nTeach
+ ers: R.B.M. Oumenad\nMap RA 3237: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=RA3237\nMap RA 3334: https://use.mazema
+ p.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA3334\nModule: M
+ 5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA3237
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0cae2317b24940680d83@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261105T134500
+DTEND;TZID=Europe/Amsterdam:20261105T164500
+SUMMARY:Sensors – Toets Schriftelijk
+LOCATION:OH 111
+DESCRIPTION:Sensors (202600289)\nToets Schriftelijk\nTeachers: E.C. Dertien
+ \nMap OH 111: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ident
+ ifier&sharepoi=HCOH111\nNote: Resit\; Exam 1+2\nModule: M5A Smart Technolo
+ gy\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/crea
+ te-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH111
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:191690b9f92d7627847b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261106T084500
+DTEND;TZID=Europe/Amsterdam:20261106T114500
+SUMMARY:ST Core – Toets Chromebook
+LOCATION:Therm 1
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nToets Chromebook\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V.
+  Groenhuis\nMap Therm 1: https://use.mazemap.com/#v=1&campusid=171&sharepo
+ itype=identifier&sharepoi=TM103\nNote: Resit\; Exam 1+2\nModule: M5A Smart
+  Technology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.githu
+ b.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM103
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:af3e85d8d503273f81bc@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261106T134500
+DTEND;TZID=Europe/Amsterdam:20261106T173000
+SUMMARY:ST Core – Practicum
+LOCATION:CR 2114
+DESCRIPTION:Smart Technology Core (202600288)\nCircuits & Eletronics 202600
+ 288\nPracticum\nTeachers: E.J. Faber\nMap CR 2114: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2114\nNote: Resit\n
+ Module: M5A Smart Technology\nFrom TimeEdit\, updated 09 Dec 2026. https:/
+ /vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2114
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a32e6115bb417c5364ff@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261106T134500
+DTEND;TZID=Europe/Amsterdam:20261106T173000
+SUMMARY:ST Core – Practicum
+LOCATION:CR 2114
+DESCRIPTION:Smart Technology Core (202600288)\nModelling & Control 20260028
+ 8\nPracticum\nTeachers: G.J.M. Krijnen\, J. Canyelles Pericàs\, V. Groenh
+ uis\nMap CR 2114: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=CRC2114\nNote: Resit\nModule: M5A Smart Technology\nFro
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modu
+ les/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2114
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f9c6af679327f94e075e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261119T124500
+DTEND;TZID=Europe/Amsterdam:20261119T133000
+SUMMARY:ST Core – Toets Inzage
+LOCATION:CR 3D
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nToets Inzage\nTeachers: K. Kruse\, M.S. Nikken\nMap CR 3D: https://use.ma
+ zemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3178\nModu
+ le: M5A Smart Technology\, M6 Interaction Design\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3178
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

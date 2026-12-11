@@ -1,0 +1,1506 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M6 Interaction Design
+X-WR-CALDESC:All educational activities of Creative Technology module M6 In
+ teraction Design\, University of Twente\, from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f738881b62d11f1a2129@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261110T084500
+DTEND;TZID=Europe/Amsterdam:20261110T103000
+SUMMARY:M6 Interaction Design – Hoorcollege
+LOCATION:OH 215
+DESCRIPTION:M6 Interaction Design (202400410)\nHoorcollege\nTeachers: D. Re
+ idsma\nMap OH 215: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=
+ identifier&sharepoi=HCOH215\nNote: Kick-off\nModule: M6 Interaction Design
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH215
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9cdf330092ec120a3458@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261110T104500
+DTEND;TZID=Europe/Amsterdam:20261110T123000
+SUMMARY:Design and Research of User Experience – Colstructie
+LOCATION:CR 3C
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nColstructie\nTeachers: D. Reidsma\, L. Sánchez Chamorro\,
+  R.W. van Delden\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=CRC3183\nModule: M6 Interaction Design\nFrom
+  TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modul
+ es/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1e263b00f1fe07efee15@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261110T134500
+DTEND;TZID=Europe/Amsterdam:20261110T153000
+SUMMARY:Design and Research of User Experience – Colstructie
+LOCATION:CR 3C
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nColstructie\nTeachers: D. Reidsma\, L. Sánchez Chamorro\,
+  R.W. van Delden\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=CRC3183\nModule: M6 Interaction Design\nFrom
+  TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modul
+ es/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cc3d7fce580c9c35f487@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261111T084500
+DTEND;TZID=Europe/Amsterdam:20261111T123000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject begeleid\nTeachers: D. Reidsma\, D.P. Davison\, L
+ . Sánchez Chamorro\, R.W. van Delden\nMap ZI A138: https://use.mazemap.co
+ m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: LAB Ses
+ sion\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. 
+ https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:afab0644d8279977500a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261111T134500
+DTEND;TZID=Europe/Amsterdam:20261111T173000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:CR 3C
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject begeleid\nTeachers: D. Reidsma\, D.P. Davison\, L
+ . Sánchez Chamorro\, R.W. van Delden\nMap CR 3C: https://use.mazemap.com/
+ #v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3183\nNote: LAB Sess
+ ion\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e3fef7c65fae213e8018@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261112T084500
+DTEND;TZID=Europe/Amsterdam:20261112T123000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject begeleid\nTeachers: D. Reidsma\, D.P. Davison\, L
+ . Sánchez Chamorro\, R.W. van Delden\nMap ZI A138: https://use.mazemap.co
+ m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: LAB Ses
+ sion\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. 
+ https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ec44052ac1a92f194ddf@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261113T134500
+DTEND;TZID=Europe/Amsterdam:20261113T153000
+SUMMARY:Design and Research of User Experience – Colstructie
+LOCATION:CR 3C
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nColstructie\nTeachers: D. Reidsma\, L. Sánchez Chamorro\,
+  R.W. van Delden\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=CRC3183\nModule: M6 Interaction Design\nFrom
+  TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modul
+ es/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0501a0c01498a6b7af41@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261116T104500
+DTEND;TZID=Europe/Amsterdam:20261116T123000
+SUMMARY:Design and Research of User Experience – Colstructie
+LOCATION:LA 2101 + 2105
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nColstructie\nTeachers: D. Reidsma\, L. Sánchez Chamorro\,
+  R.W. van Delden\nMap LA 2101 + 2105: https://use.mazemap.com/#v=1&campusi
+ d=171&sharepoitype=identifier&sharepoi=LA2101\nModule: M6 Interaction Desi
+ gn\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/crea
+ te-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fcc4ac1c6e5acb48d59c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261116T134500
+DTEND;TZID=Europe/Amsterdam:20261116T173000
+SUMMARY:Design and Research of User Experience – Project onbegeleid
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject onbegeleid\nTeachers: D. Reidsma\, D.P. Davison\,
+  L. Sánchez Chamorro\, R.W. van Delden\nMap ZI A138: https://use.mazemap.
+ com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: Open 
+ office\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b6ccdde0b11eded22059@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261117T134500
+DTEND;TZID=Europe/Amsterdam:20261117T153000
+SUMMARY:Data Analysis for CreaTe – Hoorcollege
+LOCATION:WA 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nHoorcollege\nTeachers: X.
+  Yu\nMap WA 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=WA143\nModule: M6 Interaction Design\nFrom TimeEdit\, upda
+ ted 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=WA143
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f2d90ef03bc93fa19c8d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261117T154500
+DTEND;TZID=Europe/Amsterdam:20261117T173000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:SP 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: X.
+  Yu\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=SPC102\nModule: M6 Interaction Design\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b8fce76baccc6fc656f2@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261118T104500
+DTEND;TZID=Europe/Amsterdam:20261118T123000
+SUMMARY:Design and Research of User Experience – Colstructie
+LOCATION:TL 2275
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nColstructie\nTeachers: D. Reidsma\, L. Sánchez Chamorro\,
+  R.W. van Delden\nMap TL 2275: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=TL2275\nModule: M6 Interaction Design\nFro
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modu
+ les/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL2275
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ca00467c4ec8f120d4ee@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261118T134500
+DTEND;TZID=Europe/Amsterdam:20261118T173000
+SUMMARY:Professional Development M6 – Hoorcollege
+LOCATION:ZI A138
+DESCRIPTION:Professional Development M6 (202400413)\nHoorcollege\nTeachers:
+  R.B.M. Oumenad\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=ZIA138\nModule: M6 Interaction Design\nFrom
+  TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modul
+ es/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:90006db6cc3004c6bb38@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261119T084500
+DTEND;TZID=Europe/Amsterdam:20261119T123000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:HT 1100
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject begeleid\nTeachers: D. Reidsma\, D.P. Davison\, L
+ . Sánchez Chamorro\, R.W. van Delden\nMap HT 1100: https://use.mazemap.co
+ m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCT1100\nNote: LAB Se
+ ssion\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026.
+  https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT1100
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f9c6af679327f94e075e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261119T124500
+DTEND;TZID=Europe/Amsterdam:20261119T133000
+SUMMARY:ST Core – Toets Inzage
+LOCATION:CR 3D
+DESCRIPTION:Smart Technology Core (202600288)\nSystems & Signals 202600288\
+ nToets Inzage\nTeachers: K. Kruse\, M.S. Nikken\nMap CR 3D: https://use.ma
+ zemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3178\nModu
+ le: M5A Smart Technology\, M6 Interaction Design\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3178
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d63eee11bd28ea91630c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261119T153000
+DTEND;TZID=Europe/Amsterdam:20261119T200000
+SUMMARY:M6 Interaction Design – Overig niet-onderwijsgerelateerd
+LOCATION:
+DESCRIPTION:M6 Interaction Design (202400410)\nOverig niet-onderwijsgerelat
+ eerd\nNote: Master Open Day\nModule: M6 Interaction Design\nFrom TimeEdit\
+ , updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3ff6b05725f678f45b34@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261120T084500
+DTEND;TZID=Europe/Amsterdam:20261120T123000
+SUMMARY:Design and Research of User Experience – Project onbegeleid
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject onbegeleid\nTeachers: D. Reidsma\, D.P. Davison\,
+  L. Sánchez Chamorro\, R.W. van Delden\nMap ZI A138: https://use.mazemap.
+ com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: Open 
+ Office\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:65ea4197391ddc36e06c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261123T104500
+DTEND;TZID=Europe/Amsterdam:20261123T123000
+SUMMARY:Design and Research of User Experience – Colstructie
+LOCATION:SP 4
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nColstructie\nTeachers: D. Reidsma\, L. Sánchez Chamorro\,
+  R.W. van Delden\nMap SP 4: https://use.mazemap.com/#v=1&campusid=171&shar
+ epoitype=identifier&sharepoi=SPC106\nModule: M6 Interaction Design\nFrom T
+ imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC106
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fb4939286dd3171476ed@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261123T134500
+DTEND;TZID=Europe/Amsterdam:20261123T173000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject begeleid\nTeachers: D. Reidsma\, D.P. Davison\, L
+ . Sánchez Chamorro\, R.W. van Delden\nMap ZI A138: https://use.mazemap.co
+ m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: LAB Ses
+ sion\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. 
+ https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6d8cff46c35e5a9e9d9a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261124T104500
+DTEND;TZID=Europe/Amsterdam:20261124T123000
+SUMMARY:Data Analysis for CreaTe – Hoorcollege
+LOCATION:NH 205
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nHoorcollege\nTeachers: J.
+ M. Schaumann\nMap NH 205: https://use.mazemap.com/#v=1&campusid=171&sharep
+ oitype=identifier&sharepoi=HCNH205\nModule: M6 Interaction Design\nFrom Ti
+ meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH205
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6b24efde77f84a5e1c47@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261124T134500
+DTEND;TZID=Europe/Amsterdam:20261124T173000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:SP 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: J.
+ M. Schaumann\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=SPC102\nModule: M6 Interaction Design\nFrom TimeE
+ dit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:18ce96036ff809ef15d9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261125T104500
+DTEND;TZID=Europe/Amsterdam:20261125T123000
+SUMMARY:Design and Research of User Experience – Colstructie
+LOCATION:HT 1100
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nColstructie\nTeachers: D. Reidsma\, L. Sánchez Chamorro\,
+  R.W. van Delden\nMap HT 1100: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=HCT1100\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT1100
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5a2baf7181a89e05fac9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261125T134500
+DTEND;TZID=Europe/Amsterdam:20261125T173000
+SUMMARY:Professional Development M6 – Workshop
+LOCATION:HT 700B
+DESCRIPTION:Professional Development M6 (202400413)\nWorkshop\nTeachers: R.
+ B.M. Oumenad\nMap HT 700B: https://use.mazemap.com/#v=1&campusid=171&share
+ poitype=identifier&sharepoi=HCT700B\nModule: M6 Interaction Design\nFrom T
+ imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT700B
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5e7e9dc790451ffaf7ee@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261126T084500
+DTEND;TZID=Europe/Amsterdam:20261126T123000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject begeleid\nTeachers: D. Reidsma\, D.P. Davison\, L
+ . Sánchez Chamorro\, R.W. van Delden\nMap ZI A138: https://use.mazemap.co
+ m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: LAB Ses
+ sion\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. 
+ https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8b290a9b5f4b19b526ec@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261130T153000
+DTEND;TZID=Europe/Amsterdam:20261130T163000
+SUMMARY:Design and Research of User Experience – Toets Schriftelijk
+LOCATION:Therm 1
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nToets Schriftelijk\nTeachers: D. Reidsma\, L. Sánchez Cha
+ morro\, R.W. van Delden\nMap Therm 1: https://use.mazemap.com/#v=1&campusi
+ d=171&sharepoitype=identifier&sharepoi=TM103\nModule: M6 Interaction Desig
+ n\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ e-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM103
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c8dc011241d7abbf5299@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261201T084500
+DTEND;TZID=Europe/Amsterdam:20261201T103000
+SUMMARY:Data Analysis for CreaTe – Vragenuur
+LOCATION:**Online
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nVragenuur\nTeachers: J.M.
+  Schaumann\nNote: Open office (digital)\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7da748a0af3f18ce3945@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261201T084500
+DTEND;TZID=Europe/Amsterdam:20261201T123000
+SUMMARY:Design and Research of User Experience – Project onbegeleid
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject onbegeleid\nTeachers: D. Reidsma\, D.P. Davison\,
+  L. Sánchez Chamorro\, R.W. van Delden\nMap ZI A138: https://use.mazemap.
+ com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: Open 
+ office\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1d82010608536fa420e7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261201T134500
+DTEND;TZID=Europe/Amsterdam:20261201T153000
+SUMMARY:Data Analysis for CreaTe – Hoorcollege
+LOCATION:WA 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nHoorcollege\nTeachers: X.
+  Yu\nMap WA 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=WA143\nModule: M6 Interaction Design\nFrom TimeEdit\, upda
+ ted 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=WA143
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c004993735df4673b142@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261201T154500
+DTEND;TZID=Europe/Amsterdam:20261201T173000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:SP 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: X.
+  Yu\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=SPC102\nModule: M6 Interaction Design\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2282fd672cdca2afb2da@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261202T084500
+DTEND;TZID=Europe/Amsterdam:20261202T123000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject begeleid\nTeachers: D. Reidsma\, D.P. Davison\, L
+ . Sánchez Chamorro\, R.W. van Delden\nMap ZI A138: https://use.mazemap.co
+ m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: LAB Ses
+ sion\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. 
+ https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0526a8852601a1489ea5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261202T134500
+DTEND;TZID=Europe/Amsterdam:20261202T173000
+SUMMARY:Professional Development M6 – Workshop
+LOCATION:CR 3H
+DESCRIPTION:Professional Development M6 (202400413)\nWorkshop\nTeachers: R.
+ B.M. Oumenad\nMap CR 3H: https://use.mazemap.com/#v=1&campusid=171&sharepo
+ itype=identifier&sharepoi=CRC3194\nModule: M6 Interaction Design\nFrom Tim
+ eEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3194
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4ab0dc3729d70a8870e4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261203T104500
+DTEND;TZID=Europe/Amsterdam:20261203T123000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:RA 2334\, RA 3334
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\, DesResUX Theory 202402061\nProject begeleid\nTeachers: C.
+  Tjahja\, D. Reidsma\, D.P. Davison\, L. Sánchez Chamorro\, R.R. Noortman
+ \, R.W. van Delden\nMap RA 2334: https://use.mazemap.com/#v=1&campusid=171
+ &sharepoitype=identifier&sharepoi=RA2334\nMap RA 3334: https://use.mazemap
+ .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA3334\nNote: Revi
+ ew\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. ht
+ tps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2334
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:10f81222513536663790@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261203T134500
+DTEND;TZID=Europe/Amsterdam:20261203T173000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\, DesResUX Project 202402061\nProject begeleid\nTeachers: 
+ C. Tjahja\, D. Reidsma\, D.P. Davison\, L. Sánchez Chamorro\, R.R. Noortm
+ an\, R.W. van Delden\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=ZIA138\nNote: Review\nModule: M6 Inter
+ action Design\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ hub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9d6dede56e4f13e94c93@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261207T104500
+DTEND;TZID=Europe/Amsterdam:20261207T123000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:CR 2H\, CR 3C
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nProject begeleid\nTeachers: D. Reidsma\, D.P. Davison\, L.
+  Sánchez Chamorro\, R.R. Noortman\, R.W. van Delden\nMap CR 2H: https://u
+ se.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2175\
+ nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identif
+ ier&sharepoi=CRC3183\nNote: LAB Session\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2175
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:59f2bd6775b70a50a88d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261207T124500
+DTEND;TZID=Europe/Amsterdam:20261207T133000
+SUMMARY:M6 Interaction Design – Hoorcollege
+LOCATION:RA 2504
+DESCRIPTION:M6 Interaction Design (202400410)\nHoorcollege\nTeachers: D. Re
+ idsma\nMap RA 2504: https://use.mazemap.com/#v=1&campusid=171&sharepoitype
+ =identifier&sharepoi=RA2504\nNote: CRITEEC Panel meeting\nModule: M6 Inter
+ action Design\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ hub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2504
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b17b3cfb6f0fe9007146@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261207T134500
+DTEND;TZID=Europe/Amsterdam:20261207T173000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject begeleid\nTeachers: D. Reidsma\, D.P. Davison\, L
+ . Sánchez Chamorro\, R.R. Noortman\, R.W. van Delden\nMap ZI A138: https:
+ //use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA13
+ 8\nNote: LAB Session\nModule: M6 Interaction Design\nFrom TimeEdit\, updat
+ ed 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0d702d0a899b3cfa10a0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261208T084500
+DTEND;TZID=Europe/Amsterdam:20261208T103000
+SUMMARY:Design and Research of User Experience – Colstructie
+LOCATION:OH 115
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nColstructie\nTeachers: D. Reidsma\, L. Sánchez Chamorro\,
+  R.W. van Delden\nMap OH 115: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=HCOH115\nModule: M6 Interaction Design\nFro
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modu
+ les/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH115
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3755ec324804deff254c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261208T104500
+DTEND;TZID=Europe/Amsterdam:20261208T123000
+SUMMARY:Design and Research of User Experience – Project onbegeleid
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject onbegeleid\nTeachers: D. Reidsma\, D.P. Davison\,
+  L. Sánchez Chamorro\, R.W. van Delden\nMap ZI A138: https://use.mazemap.
+ com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: Open 
+ Office\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:eba812d74b81354e12ac@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261208T134500
+DTEND;TZID=Europe/Amsterdam:20261208T153000
+SUMMARY:Data Analysis for CreaTe – Hoorcollege
+LOCATION:HR N109
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nHoorcollege\nTeachers: X.
+  Yu\nMap HR N109: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCN109\nModule: M6 Interaction Design\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCN109
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:975af9cce15e449c282f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261208T154500
+DTEND;TZID=Europe/Amsterdam:20261208T173000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:HT 900
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: X.
+  Yu\nMap HT 900: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=HCT900\nModule: M6 Interaction Design\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3b8f3372e2474d0119e6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261209T104500
+DTEND;TZID=Europe/Amsterdam:20261209T123000
+SUMMARY:Design and Research of User Experience – Colstructie
+LOCATION:SP 3
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nColstructie\nTeachers: D. Reidsma\, L. Sánchez Chamorro\,
+  R.W. van Delden\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&shar
+ epoitype=identifier&sharepoi=SPC102\nModule: M6 Interaction Design\nFrom T
+ imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7865c8ebf2df8db9fbf8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261209T134500
+DTEND;TZID=Europe/Amsterdam:20261209T173000
+SUMMARY:Professional Development M6 – Zelfstudie met begeleiding
+LOCATION:OH 210
+DESCRIPTION:Professional Development M6 (202400413)\nZelfstudie met begelei
+ ding\nTeachers: R.B.M. Oumenad\nMap OH 210: https://use.mazemap.com/#v=1&c
+ ampusid=171&sharepoitype=identifier&sharepoi=HCOH210\nModule: M6 Interacti
+ on Design\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH210
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f7f0516874cc463c6844@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261210T104500
+DTEND;TZID=Europe/Amsterdam:20261210T123000
+SUMMARY:Design and Research of User Experience – Hoorcollege
+LOCATION:LA 2101 + 2105
+DESCRIPTION:Design and Research of User Experience (202400411)\nEntrepreneu
+ rship Theory & Practice 202400411\nHoorcollege\nTeachers: K. Zalewska\nMap
+  LA 2101 + 2105: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=LA2101\nModule: M6 Interaction Design\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e4587b76d5221664e48a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261211T084500
+DTEND;TZID=Europe/Amsterdam:20261211T123000
+SUMMARY:Design and Research of User Experience – Werkcollege
+LOCATION:LA 2101 + 2105
+DESCRIPTION:Design and Research of User Experience (202400411)\nEntrepreneu
+ rship Theory & Practice 202400411\nWerkcollege\nTeachers: K. Zalewska\nMap
+  LA 2101 + 2105: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=LA2101\nModule: M6 Interaction Design\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b7c703b10699c15cd064@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261214T104500
+DTEND;TZID=Europe/Amsterdam:20261214T123000
+SUMMARY:Design and Research of User Experience – Colstructie
+LOCATION:OH 215
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nColstructie\nTeachers: D. Reidsma\, L. Sánchez Chamorro\,
+  R.W. van Delden\nMap OH 215: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=HCOH215\nModule: M6 Interaction Design\nFro
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modu
+ les/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH215
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4ef04b9e772dbc13207f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261214T134500
+DTEND;TZID=Europe/Amsterdam:20261214T173000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:CR 2K
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject begeleid\nTeachers: D. Reidsma\, D.P. Davison\, L
+ . Sánchez Chamorro\, R.W. van Delden\nMap CR 2K: https://use.mazemap.com/
+ #v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2183\nNote: LAB Sess
+ ion\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9df0b008f4d342209230@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261215T084500
+DTEND;TZID=Europe/Amsterdam:20261215T123000
+SUMMARY:Design and Research of User Experience – Project onbegeleid
+LOCATION:OH 113
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject onbegeleid\nTeachers: D. Reidsma\, D.P. Davison\,
+  L. Sánchez Chamorro\, R.W. van Delden\nMap OH 113: https://use.mazemap.c
+ om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCOH113\nNote: Open 
+ Office\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH113
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:eca899e7a688c59e719b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261215T134500
+DTEND;TZID=Europe/Amsterdam:20261215T153000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:SP 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: X.
+  Yu\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=SPC102\nModule: M6 Interaction Design\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:85dea3546d69bb31b8dd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261215T154500
+DTEND;TZID=Europe/Amsterdam:20261215T173000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:SP 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: X.
+  Yu\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=SPC102\nModule: M6 Interaction Design\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:82094788c6b9bfa00e6a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261216T104500
+DTEND;TZID=Europe/Amsterdam:20261216T123000
+SUMMARY:Design and Research of User Experience – Colstructie
+LOCATION:HT 1100
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nColstructie\nTeachers: D. Reidsma\, L. Sánchez Chamorro\,
+  R.W. van Delden\nMap HT 1100: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=HCT1100\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT1100
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7852a3880a6b3189a764@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261216T134500
+DTEND;TZID=Europe/Amsterdam:20261216T173000
+SUMMARY:Professional Development M6 – Zelfstudie met begeleiding
+LOCATION:HT 700B
+DESCRIPTION:Professional Development M6 (202400413)\nZelfstudie met begelei
+ ding\nTeachers: R.B.M. Oumenad\nMap HT 700B: https://use.mazemap.com/#v=1&
+ campusid=171&sharepoitype=identifier&sharepoi=HCT700B\nModule: M6 Interact
+ ion Design\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT700B
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e4b726e4f2124d4f0122@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261217T084500
+DTEND;TZID=Europe/Amsterdam:20261217T123000
+SUMMARY:Design and Research of User Experience – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nWerkcollege\nTeachers: D. Reidsma\, D.P. Davison\, L. Sá
+ nchez Chamorro\, R.W. van Delden\nMap ZI A138: https://use.mazemap.com/#v=
+ 1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: LAB Session\
+ nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. https
+ ://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7311c2ec48db435371bb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270104T104500
+DTEND;TZID=Europe/Amsterdam:20270104T123000
+SUMMARY:Design and Research of User Experience – Colstructie
+LOCATION:OH 115
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nColstructie\nTeachers: D. Reidsma\, L. Sánchez Chamorro\,
+  R.W. van Delden\nMap OH 115: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=HCOH115\nModule: M6 Interaction Design\nFro
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modu
+ les/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH115
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0216eef6ac36661ba827@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270104T134500
+DTEND;TZID=Europe/Amsterdam:20270104T173000
+SUMMARY:Design and Research of User Experience – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nWerkcollege\nTeachers: D. Reidsma\, D.P. Davison\, L. Sá
+ nchez Chamorro\, R.W. van Delden\nMap ZI A138: https://use.mazemap.com/#v=
+ 1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: LAB Session\
+ nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. https
+ ://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:94ee2360b1c5d4e891f2@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270105T084500
+DTEND;TZID=Europe/Amsterdam:20270105T123000
+SUMMARY:Design and Research of User Experience – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nWerkcollege\nTeachers: D. Reidsma\, D.P. Davison\, L. Sá
+ nchez Chamorro\, R.W. van Delden\nMap ZI A138: https://use.mazemap.com/#v=
+ 1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: LAB Session\
+ nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. https
+ ://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3a13f4dfef4ef8763777@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270105T134500
+DTEND;TZID=Europe/Amsterdam:20270105T153000
+SUMMARY:Data Analysis for CreaTe – Hoorcollege
+LOCATION:HR N109
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nHoorcollege\nTeachers: X.
+  Yu\nMap HR N109: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCN109\nModule: M6 Interaction Design\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCN109
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20fcc5b98a75b1fb7800@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270105T154500
+DTEND;TZID=Europe/Amsterdam:20270105T173000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:HT 900
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: X.
+  Yu\nMap HT 900: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=HCT900\nModule: M6 Interaction Design\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5e0d68c644bc6daa6608@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270106T104500
+DTEND;TZID=Europe/Amsterdam:20270106T123000
+SUMMARY:Design and Research of User Experience – Vragenuur
+LOCATION:LA 2101 + 2105
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nVragenuur\nTeachers: D. Reidsma\, L. Sánchez Chamorro\, R
+ .W. van Delden\nMap LA 2101 + 2105: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=LA2101\nModule: M6 Interaction Design
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7ad6c9a95b4586658328@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270107T084500
+DTEND;TZID=Europe/Amsterdam:20270107T094500
+SUMMARY:Design and Research of User Experience – Toets Schriftelijk
+LOCATION:NH 205\, NH 207
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nToets Schriftelijk\nTeachers: D. Reidsma\, L. Sánchez Cha
+ morro\, R.W. van Delden\nMap NH 205: https://use.mazemap.com/#v=1&campusid
+ =171&sharepoitype=identifier&sharepoi=HCNH205\nMap NH 207: https://use.maz
+ emap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCNH207\nModul
+ e: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. https://vgr
+ oenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH205
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3a1684203035ffa09ebd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270108T084500
+DTEND;TZID=Europe/Amsterdam:20270108T103000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:GY 1.78 Learn-X\, GY 1.80 Inspire
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject begeleid\nTeachers: C. Tjahja\, D. Reidsma\, D.P.
+  Davison\, L. Sánchez Chamorro\, R.R. Noortman\, R.W. van Delden\nMap GY 
+ 1.78 Learn-X: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ident
+ ifier&sharepoi=GY\nMap GY 1.80 Inspire: https://use.mazemap.com/#v=1&campu
+ sid=171&sharepoitype=identifier&sharepoi=GY\nNote: zaalblokkade\nModule: M
+ 6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenh
+ uis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=GY
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:83224f55ca64881f9820@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270108T104500
+DTEND;TZID=Europe/Amsterdam:20270108T123000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:GY 1.78 Learn-X\, GY 1.80 Inspire
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\, DesResUX Project 202402061\nProject begeleid\nTeachers: 
+ C. Tjahja\, D. Reidsma\, D.P. Davison\, L. Sánchez Chamorro\, R.R. Noortm
+ an\, R.W. van Delden\nMap GY 1.78 Learn-X: https://use.mazemap.com/#v=1&ca
+ mpusid=171&sharepoitype=identifier&sharepoi=GY\nMap GY 1.80 Inspire: https
+ ://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=GY\n
+ Note: Interaction Test\nModule: M6 Interaction Design\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=GY
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a4d0614bfa566131c9b5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270108T134500
+DTEND;TZID=Europe/Amsterdam:20270108T173000
+SUMMARY:Design and Research of User Experience – Project begeleid
+LOCATION:GY 1.78 Learn-X\, GY 1.80 Inspire
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\, DesResUX Project 202402061\nProject begeleid\nTeachers: 
+ C. Tjahja\, D. Reidsma\, D.P. Davison\, L. Sánchez Chamorro\, R.R. Noortm
+ an\, R.W. van Delden\nMap GY 1.78 Learn-X: https://use.mazemap.com/#v=1&ca
+ mpusid=171&sharepoitype=identifier&sharepoi=GY\nMap GY 1.80 Inspire: https
+ ://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=GY\n
+ Note: Interaction test\nModule: M6 Interaction Design\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=GY
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:79659df44663f2af25c9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270111T084500
+DTEND;TZID=Europe/Amsterdam:20270111T123000
+SUMMARY:Design and Research of User Experience – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject onbegeleid\nTeachers: D. Reidsma\, D.P. Davison\,
+  L. Sánchez Chamorro\, R.W. van Delden\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:70ac9f6e89fb196504e3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270111T084500
+DTEND;TZID=Europe/Amsterdam:20270111T123000
+SUMMARY:Professional Development M6 – Presentatie(s)
+LOCATION:HB 2C
+DESCRIPTION:Professional Development M6 (202400413)\nPresentatie(s)\nTeache
+ rs: R.B.M. Oumenad\nMap HB 2C: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=CRB2005\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2005
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:725f02a0f639202aeec9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270111T134500
+DTEND;TZID=Europe/Amsterdam:20270111T173000
+SUMMARY:Design and Research of User Experience – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject onbegeleid\nTeachers: D. Reidsma\, D.P. Davison\,
+  L. Sánchez Chamorro\, R.W. van Delden\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:da5c0a5fcd281ee49ad1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270111T134500
+DTEND;TZID=Europe/Amsterdam:20270111T173000
+SUMMARY:Professional Development M6 – Presentatie(s)
+LOCATION:HB 2E
+DESCRIPTION:Professional Development M6 (202400413)\nPresentatie(s)\nTeache
+ rs: R.B.M. Oumenad\nMap HB 2E: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=CRB2009\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2009
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f33220dd9ca523a4a656@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270112T084500
+DTEND;TZID=Europe/Amsterdam:20270112T123000
+SUMMARY:Design and Research of User Experience – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject onbegeleid\nTeachers: D. Reidsma\, D.P. Davison\,
+  L. Sánchez Chamorro\, R.W. van Delden\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:80161a66b1ef3ab8f6b7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270112T084500
+DTEND;TZID=Europe/Amsterdam:20270112T123000
+SUMMARY:Professional Development M6 – Presentatie(s)
+LOCATION:HB 2C
+DESCRIPTION:Professional Development M6 (202400413)\nPresentatie(s)\nTeache
+ rs: R.B.M. Oumenad\nMap HB 2C: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=CRB2005\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2005
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a2e3fb25a51b7ee08e79@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270112T134500
+DTEND;TZID=Europe/Amsterdam:20270112T173000
+SUMMARY:Design and Research of User Experience – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject onbegeleid\nTeachers: D. Reidsma\, D.P. Davison\,
+  L. Sánchez Chamorro\, R.W. van Delden\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f8b76b112bf140fd4674@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270112T134500
+DTEND;TZID=Europe/Amsterdam:20270112T173000
+SUMMARY:Professional Development M6 – Presentatie(s)
+LOCATION:HB 2F
+DESCRIPTION:Professional Development M6 (202400413)\nPresentatie(s)\nTeache
+ rs: R.B.M. Oumenad\nMap HB 2F: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=CRB2011\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2011
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a3e2df56ed712cb665d8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270113T084500
+DTEND;TZID=Europe/Amsterdam:20270113T123000
+SUMMARY:Design and Research of User Experience – Project onbegeleid
+LOCATION:ZI A138
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject onbegeleid\nTeachers: D. Reidsma\, D.P. Davison\,
+  L. Sánchez Chamorro\, R.W. van Delden\nMap ZI A138: https://use.mazemap.
+ com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: Open 
+ office\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1bf180c250298f1c77eb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270113T104500
+DTEND;TZID=Europe/Amsterdam:20270113T123000
+SUMMARY:Professional Development M6 – Presentatie(s)
+LOCATION:HB 2E
+DESCRIPTION:Professional Development M6 (202400413)\nPresentatie(s)\nTeache
+ rs: R.B.M. Oumenad\nMap HB 2E: https://use.mazemap.com/#v=1&campusid=171&s
+ harepoitype=identifier&sharepoi=CRB2009\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2009
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3c332a7def038215e6db@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270113T153000
+DTEND;TZID=Europe/Amsterdam:20270113T163000
+SUMMARY:Data Analysis for CreaTe – Toets Chromebook
+LOCATION:Therm 1
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nToets Chromebook\nTeacher
+ s: X. Yu\nMap Therm 1: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=TM103\nModule: M6 Interaction Design\nFrom TimeEdi
+ t\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM103
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:32095c3c57a9e8cc70a3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270114T084500
+DTEND;TZID=Europe/Amsterdam:20270114T123000
+SUMMARY:Design and Research of User Experience – Werkcollege
+LOCATION:TL 2275
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nWerkcollege\nTeachers: D. Reidsma\, D.P. Davison\, L. Sá
+ nchez Chamorro\, R.W. van Delden\nMap TL 2275: https://use.mazemap.com/#v=
+ 1&campusid=171&sharepoitype=identifier&sharepoi=TL2275\nNote: LAB Session\
+ nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. https
+ ://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL2275
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:52a1a222ff587889d4cd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270114T154500
+DTEND;TZID=Europe/Amsterdam:20270114T173000
+SUMMARY:Design and Research of User Experience – Toets Inzage
+LOCATION:TL 3338
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nToets Inzage\nTeachers: D. Reidsma\, L. Sánchez Chamorro\
+ , R.W. van Delden\nMap TL 3338: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=TL3338\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3338
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:aac4441d40114b5cc6d8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270118T084500
+DTEND;TZID=Europe/Amsterdam:20270118T123000
+SUMMARY:Design and Research of User Experience – Werkcollege
+LOCATION:RA 2504
+DESCRIPTION:Design and Research of User Experience (202400411)\nEntrepreneu
+ rship Theory & Practice 202400411\nWerkcollege\nTeachers: K. Zalewska\nMap
+  RA 2504: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifie
+ r&sharepoi=RA2504\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2504
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a9d7cd0edd9beea14b4d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270118T124500
+DTEND;TZID=Europe/Amsterdam:20270118T133000
+SUMMARY:Data Analysis for CreaTe – Toets Inzage
+LOCATION:CR 2K
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nToets Inzage\nTeachers: X
+ . Yu\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=CRC2183\nModule: M6 Interaction Design\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2080d74bef86ec3d94d9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270118T134500
+DTEND;TZID=Europe/Amsterdam:20270118T173000
+SUMMARY:Design and Research of User Experience – Werkcollege
+LOCATION:RA 2504
+DESCRIPTION:Design and Research of User Experience (202400411)\nEntrepreneu
+ rship Theory & Practice 202400411\nWerkcollege\nTeachers: K. Zalewska\nMap
+  RA 2504: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifie
+ r&sharepoi=RA2504\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2504
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8fb300dbe3ff2aea45cd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270119T084500
+DTEND;TZID=Europe/Amsterdam:20270119T123000
+SUMMARY:Design and Research of User Experience – Werkcollege
+LOCATION:RA 2504
+DESCRIPTION:Design and Research of User Experience (202400411)\nEntrepreneu
+ rship Theory & Practice 202400411\nWerkcollege\nTeachers: K. Zalewska\nMap
+  RA 2504: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifie
+ r&sharepoi=RA2504\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2504
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0c8ffb17a3d10adf8c8d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270119T134500
+DTEND;TZID=Europe/Amsterdam:20270119T173000
+SUMMARY:Design and Research of User Experience – Werkcollege
+LOCATION:RA 2504
+DESCRIPTION:Design and Research of User Experience (202400411)\nEntrepreneu
+ rship Theory & Practice 202400411\nWerkcollege\nTeachers: K. Zalewska\nMap
+  RA 2504: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifie
+ r&sharepoi=RA2504\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2504
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e5ce0872b69087294b77@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270120T084500
+DTEND;TZID=Europe/Amsterdam:20270120T123000
+SUMMARY:Design and Research of User Experience – Project onbegeleid
+LOCATION:OH 111
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject onbegeleid\nTeachers: D. Reidsma\, D.P. Davison\,
+  L. Sánchez Chamorro\, R.W. van Delden\nMap OH 111: https://use.mazemap.c
+ om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCOH111\nNote: Open 
+ office\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH111
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4e6734852a1908a705c4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270120T134500
+DTEND;TZID=Europe/Amsterdam:20270120T173000
+SUMMARY:Design and Research of User Experience – Project onbegeleid
+LOCATION:OH 111
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nProject onbegeleid\nTeachers: D. Reidsma\, D.P. Davison\,
+  L. Sánchez Chamorro\, R.W. van Delden\nMap OH 111: https://use.mazemap.c
+ om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCOH111\nNote: Open 
+ office\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH111
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:aed590677dad32724b03@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270125T084500
+DTEND;TZID=Europe/Amsterdam:20270125T123000
+SUMMARY:Design and Research of User Experience – Overig onderwijs
+LOCATION:HB 2C
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nOverig onderwijs\nTeachers: D. Reidsma\, D.P. Davison\, L
+ . Sánchez Chamorro\, R.W. van Delden\nMap HB 2C: https://use.mazemap.com/
+ #v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2005\nNote: Oral exa
+ m\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. htt
+ ps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2005
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ab8e80da53190a67f6e8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270125T134500
+DTEND;TZID=Europe/Amsterdam:20270125T153000
+SUMMARY:Design and Research of User Experience – Overig onderwijs
+LOCATION:HB 2B
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nOverig onderwijs\nTeachers: D. Reidsma\, D.P. Davison\, L
+ . Sánchez Chamorro\, R.W. van Delden\nMap HB 2B: https://use.mazemap.com/
+ #v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2003\nNote: Oral exa
+ m\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. htt
+ ps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2003
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8c186c9594a226c542c8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270125T153000
+DTEND;TZID=Europe/Amsterdam:20270125T163000
+SUMMARY:Data Analysis for CreaTe – Toets Chromebook
+LOCATION:NH 207
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nToets Chromebook\nTeacher
+ s: X. Yu\nMap NH 207: https://use.mazemap.com/#v=1&campusid=171&sharepoity
+ pe=identifier&sharepoi=HCNH207\nNote: Resit\nModule: M6 Interaction Design
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH207
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dd2a6d8514fd5aff4cbc@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270126T084500
+DTEND;TZID=Europe/Amsterdam:20270126T173000
+SUMMARY:Design and Research of User Experience – Overig onderwijs
+LOCATION:CR 2L
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nOverig onderwijs\nTeachers: D. Reidsma\, D.P. Davison\, L
+ . Sánchez Chamorro\, R.W. van Delden\nMap CR 2L: https://use.mazemap.com/
+ #v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2178\nNote: Oral exa
+ m\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. htt
+ ps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2178
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f496d84283436a065801@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270127T084500
+DTEND;TZID=Europe/Amsterdam:20270127T104500
+SUMMARY:Design and Research of User Experience – Toets Schriftelijk
+LOCATION:*Request Exam Room Allocation
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Th
+ eory 202400411\nToets Schriftelijk\nTeachers: D. Reidsma\, L. Sánchez Cha
+ morro\, R.W. van Delden\nNote: Resit\nModule: M6 Interaction Design\nFrom 
+ TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-module
+ s/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:41813e6093e90bef91a1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270127T134500
+DTEND;TZID=Europe/Amsterdam:20270127T173000
+SUMMARY:Design and Research of User Experience – Overig onderwijs
+LOCATION:RA 3237
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\nOverig onderwijs\nTeachers: D. Reidsma\, D.P. Davison\, L
+ . Sánchez Chamorro\, R.W. van Delden\nMap RA 3237: https://use.mazemap.co
+ m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA3237\nNote: Oral ex
+ am\nModule: M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. ht
+ tps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA3237
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1edf9f46bb52511a5467@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270129T084500
+DTEND;TZID=Europe/Amsterdam:20270129T173000
+SUMMARY:Design and Research of User Experience – Presentatie(s)
+LOCATION:SP 1\, SP 2\, SP 3\, SP 4\, SP 5
+DESCRIPTION:Design and Research of User Experience (202400411)\nDesResUX Pr
+ oject 202400411\, DesResUX Project 202402061\nPresentatie(s)\nTeachers: C.
+  Tjahja\, D. Reidsma\, D.P. Davison\, L. Gatti\, L. Sánchez Chamorro\, R.
+  Klaassen\, R.R. Noortman\, R.W. van Delden\nMap SP 1: https://use.mazemap
+ .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC101\nMap SP 2: 
+ https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi
+ =SPC105\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=
+ identifier&sharepoi=SPC102\nMap SP 4: https://use.mazemap.com/#v=1&campusi
+ d=171&sharepoitype=identifier&sharepoi=SPC106\nMap SP 5: https://use.mazem
+ ap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC110\nModule: 
+ M6 Interaction Design\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroen
+ huis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:725606e87aa299ed2cd8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270129T084500
+DTEND;TZID=Europe/Amsterdam:20270129T173000
+SUMMARY:UX Theory – Presentatie(s)
+LOCATION:SP 1\, SP 2\, SP 3\, SP 4\, SP 5
+DESCRIPTION:UX Theory (202600108)\nDesResUX Project 202400411\, DesResUX Pr
+ oject 202402061\nPresentatie(s)\nTeachers: C. Tjahja\, D. Reidsma\, D.P. D
+ avison\, L. Gatti\, L. Sánchez Chamorro\, R. Klaassen\, R.R. Noortman\, R
+ .W. van Delden\nMap SP 1: https://use.mazemap.com/#v=1&campusid=171&sharep
+ oitype=identifier&sharepoi=SPC101\nMap SP 2: https://use.mazemap.com/#v=1&
+ campusid=171&sharepoitype=identifier&sharepoi=SPC105\nMap SP 3: https://us
+ e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC102\nM
+ ap SP 4: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier
+ &sharepoi=SPC106\nMap SP 5: https://use.mazemap.com/#v=1&campusid=171&shar
+ epoitype=identifier&sharepoi=SPC110\nModule: M6 Interaction Design\nFrom T
+ imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC101
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

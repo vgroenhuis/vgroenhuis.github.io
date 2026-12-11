@@ -1,0 +1,651 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M12a Graduation Project II
+X-WR-CALDESC:Educational activities of Graduation Project II in Creative Te
+ chnology module M12 CreaTe Impact (quartile 2)\, University of Twente\, fr
+ om TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2344255062d6cef247be@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261109T084500
+DTEND;TZID=Europe/Amsterdam:20261109T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:28a9ffd7b0f17dda60ef@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261110T084500
+DTEND;TZID=Europe/Amsterdam:20261110T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0ebc9b690800c7412722@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261111T084500
+DTEND;TZID=Europe/Amsterdam:20261111T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:70ab9586df04fa707964@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261112T084500
+DTEND;TZID=Europe/Amsterdam:20261112T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:716bf71372a52d30f152@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261113T084500
+DTEND;TZID=Europe/Amsterdam:20261113T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fcfc7bbfc5d4f9ccedbd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261116T084500
+DTEND;TZID=Europe/Amsterdam:20261116T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7bf8cb1f8cf152e15855@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261117T084500
+DTEND;TZID=Europe/Amsterdam:20261117T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f1ec61a430f28a4297ce@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261118T084500
+DTEND;TZID=Europe/Amsterdam:20261118T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:adbd1b744c625b606476@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261119T084500
+DTEND;TZID=Europe/Amsterdam:20261119T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e601c4a4af652854e1d9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261120T084500
+DTEND;TZID=Europe/Amsterdam:20261120T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0bc6934659269cb121a7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261123T084500
+DTEND;TZID=Europe/Amsterdam:20261123T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2b75271000fc1d63c855@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261124T084500
+DTEND;TZID=Europe/Amsterdam:20261124T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3b69fce2fe73aabfff4a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261125T084500
+DTEND;TZID=Europe/Amsterdam:20261125T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0132179ab92dd798fd3e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261126T084500
+DTEND;TZID=Europe/Amsterdam:20261126T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0d357e55f7386f91a0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261127T084500
+DTEND;TZID=Europe/Amsterdam:20261127T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a2f75820b7bd3b5d8f36@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261130T084500
+DTEND;TZID=Europe/Amsterdam:20261130T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4c4385f0c75088b958a1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261201T084500
+DTEND;TZID=Europe/Amsterdam:20261201T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:055bb4d3e24f70302a77@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261202T084500
+DTEND;TZID=Europe/Amsterdam:20261202T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:03ffb0f21889af39c6ad@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261203T084500
+DTEND;TZID=Europe/Amsterdam:20261203T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:395887fb22d0785e1a08@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261204T084500
+DTEND;TZID=Europe/Amsterdam:20261204T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:44641461bee09f501932@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261207T084500
+DTEND;TZID=Europe/Amsterdam:20261207T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8ce38839ab494e07c93f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261208T084500
+DTEND;TZID=Europe/Amsterdam:20261208T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c025ce3d1a1d19f527c0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261209T084500
+DTEND;TZID=Europe/Amsterdam:20261209T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:80ea5b195d778562e20d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261210T084500
+DTEND;TZID=Europe/Amsterdam:20261210T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:518f40b72c935b6cede8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261211T084500
+DTEND;TZID=Europe/Amsterdam:20261211T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d9145d3452ee10f2677d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261211T130000
+DTEND;TZID=Europe/Amsterdam:20261211T140000
+SUMMARY:Graduation Project II – Presentatie(s)
+LOCATION:RA 2503
+DESCRIPTION:Graduation Project II (202400425)\nPresentatie(s)\nTeachers: R.
+ G.A. Bults\nMap RA 2503: https://use.mazemap.com/#v=1&campusid=171&sharepo
+ itype=identifier&sharepoi=RA2503\nModule: M12 CreaTe Impact (quartile 2)\n
+ From TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-m
+ odules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2503
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d2603187f04559746115@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261214T084500
+DTEND;TZID=Europe/Amsterdam:20261214T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4f0f446039d32aadd50c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261215T084500
+DTEND;TZID=Europe/Amsterdam:20261215T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:55dee18bfbd14d737a9b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261216T084500
+DTEND;TZID=Europe/Amsterdam:20261216T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:aed95183a62c812809fb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261217T084500
+DTEND;TZID=Europe/Amsterdam:20261217T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:59cca9cf0a2f18e432cb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261218T084500
+DTEND;TZID=Europe/Amsterdam:20261218T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1daa5aadadbb09141581@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270104T084500
+DTEND;TZID=Europe/Amsterdam:20270104T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:109a87e50c7512ded2c6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270105T084500
+DTEND;TZID=Europe/Amsterdam:20270105T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7eb356d16f3a6dae3a29@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270106T084500
+DTEND;TZID=Europe/Amsterdam:20270106T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:95ad344530c854f405d5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270107T084500
+DTEND;TZID=Europe/Amsterdam:20270107T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1ef480a964034c795b5c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270108T084500
+DTEND;TZID=Europe/Amsterdam:20270108T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:98cef84bf573bba990ab@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270111T084500
+DTEND;TZID=Europe/Amsterdam:20270111T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:41bb08f92efefcbd88ef@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270112T084500
+DTEND;TZID=Europe/Amsterdam:20270112T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a6232e8ca86be46677e0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270113T084500
+DTEND;TZID=Europe/Amsterdam:20270113T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0dd3343e70e05aaa0dc2@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270114T084500
+DTEND;TZID=Europe/Amsterdam:20270114T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:181a927f08b8dcd070e0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270115T084500
+DTEND;TZID=Europe/Amsterdam:20270115T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a237fb1399c5c742ee3e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270118T084500
+DTEND;TZID=Europe/Amsterdam:20270118T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ffeeff8ea7f58ec5fbaf@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270119T084500
+DTEND;TZID=Europe/Amsterdam:20270119T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fa8fc9081a3f2d906e24@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270120T084500
+DTEND;TZID=Europe/Amsterdam:20270120T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9f045016a2afcf3a5317@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270121T084500
+DTEND;TZID=Europe/Amsterdam:20270121T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ad470e24b58e4dfb8516@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270122T084500
+DTEND;TZID=Europe/Amsterdam:20270122T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:023c503aefbd3b87b316@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270125T084500
+DTEND;TZID=Europe/Amsterdam:20270125T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c46a8c33a5dc1ec09ac5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270126T084500
+DTEND;TZID=Europe/Amsterdam:20270126T173000
+SUMMARY:Graduation Project II – Presentatie(s)
+LOCATION:RA 4237\, RA 4336
+DESCRIPTION:Graduation Project II (202400425)\nPresentatie(s)\nTeachers: R.
+ G.A. Bults\nMap RA 4237: https://use.mazemap.com/#v=1&campusid=171&sharepo
+ itype=identifier&sharepoi=RA4237\nMap RA 4336: https://use.mazemap.com/#v=
+ 1&campusid=171&sharepoitype=identifier&sharepoi=RA4336\nModule: M12 CreaTe
+  Impact (quartile 2)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenh
+ uis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA4237
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:29cdd65f8f0785db8ebd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270127T084500
+DTEND;TZID=Europe/Amsterdam:20270127T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d75fafd11588c90e25a3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270128T084500
+DTEND;TZID=Europe/Amsterdam:20270128T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5b0138587b53a4e7ef28@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270129T084500
+DTEND;TZID=Europe/Amsterdam:20270129T173000
+SUMMARY:Graduation Project II – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project II (202400425)\nZelfstudie geen begeleiding\
+ nTeachers: R.G.A. Bults\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

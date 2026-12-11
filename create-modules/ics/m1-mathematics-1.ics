@@ -1,0 +1,512 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M1 Mathematics 1
+X-WR-CALDESC:Educational activities of Mathematics 1 in Creative Technology
+  module M1 Foundations of CreaTe\, University of Twente\, from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:feea9f524cf329777a55@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260904T134500
+DTEND;TZID=Europe/Amsterdam:20260904T144500
+SUMMARY:Mathematics 1 – Toets Schriftelijk
+LOCATION:Therm 2
+DESCRIPTION:Mathematics 1 (202200132)\nToets Schriftelijk\nTeachers: E.L. d
+ e Weerd\, J. Goseling\nMap Therm 2: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=TM101\nModule: M1 Foundations of Crea
+ Te\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/crea
+ te-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e757c3841e6c03302d11@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260911T084500
+DTEND;TZID=Europe/Amsterdam:20260911T123000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:RA 2502
+DESCRIPTION:Mathematics 1 (202200132)\nColstructie\nTeachers: E.L. de Weerd
+ \, F. Kula\nMap RA 2502: https://use.mazemap.com/#v=1&campusid=171&sharepo
+ itype=identifier&sharepoi=RA2502\nModule: M1 Foundations of CreaTe\nFrom T
+ imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2502
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:26f784769c7db2b59558@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260928T084500
+DTEND;TZID=Europe/Amsterdam:20260928T103000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:HT 500B
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nColstructie\nTea
+ chers: J. Goseling\nMap HT 500B: https://use.mazemap.com/#v=1&campusid=171
+ &sharepoitype=identifier&sharepoi=HCT500B\nModule: M1 Foundations of CreaT
+ e\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ e-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT500B
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4db9c12a62a2e4c64c57@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260928T084500
+DTEND;TZID=Europe/Amsterdam:20260928T123000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:CR 2G\, CR 3F\, HB 2A
+DESCRIPTION:Mathematics 1 (202200132)\nBasic 202200132\nColstructie\nTeache
+ rs: E.L. de Weerd\nMap CR 2G: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=CRC2173\nMap CR 3F: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3186\nMap HB 2A: ht
+ tps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=C
+ RB2001\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2
+ 026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2173
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:319d7d212e993a60e9b3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260928T104500
+DTEND;TZID=Europe/Amsterdam:20260928T123000
+SUMMARY:Mathematics 1 – Zelfstudie geen begeleiding
+LOCATION:HT 500B
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nZelfstudie geen 
+ begeleiding\nTeachers: *Unsupervised\nMap HT 500B: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCT500B\nModule: M1 Fo
+ undations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhu
+ is.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT500B
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4d5fa5e33bd30601a350@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260928T134500
+DTEND;TZID=Europe/Amsterdam:20260928T153000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:HT 500B
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nColstructie\nTea
+ chers: J. Goseling\nMap HT 500B: https://use.mazemap.com/#v=1&campusid=171
+ &sharepoitype=identifier&sharepoi=HCT500B\nModule: M1 Foundations of CreaT
+ e\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ e-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT500B
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:70c5adde6d35e09ab4de@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260928T134500
+DTEND;TZID=Europe/Amsterdam:20260928T173000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:CR 2G\, CR 3F\, HB 2A
+DESCRIPTION:Mathematics 1 (202200132)\nBasic 202200132\nColstructie\nTeache
+ rs: E.L. de Weerd\nMap CR 2G: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=CRC2173\nMap CR 3F: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3186\nMap HB 2A: ht
+ tps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=C
+ RB2001\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2
+ 026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2173
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ad4a09953a4c004b7cf2@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260929T084500
+DTEND;TZID=Europe/Amsterdam:20260929T103000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:OH 210
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nColstructie\nTea
+ chers: J. Goseling\nMap OH 210: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=HCOH210\nModule: M1 Foundations of CreaTe
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH210
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8a367999ae2c2c8004b5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260929T084500
+DTEND;TZID=Europe/Amsterdam:20260929T123000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:CR 2H\, CR 3B\, HB 2A
+DESCRIPTION:Mathematics 1 (202200132)\nBasic 202200132\nColstructie\nTeache
+ rs: E.L. de Weerd\nMap CR 2H: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=CRC2175\nMap CR 3B: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3175\nMap HB 2A: ht
+ tps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=C
+ RB2001\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2
+ 026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2175
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ac829fabc89ea0cebb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260929T104500
+DTEND;TZID=Europe/Amsterdam:20260929T123000
+SUMMARY:Mathematics 1 – Zelfstudie geen begeleiding
+LOCATION:OH 210
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nZelfstudie geen 
+ begeleiding\nTeachers: *Unsupervised\nMap OH 210: https://use.mazemap.com/
+ #v=1&campusid=171&sharepoitype=identifier&sharepoi=HCOH210\nModule: M1 Fou
+ ndations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ s.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH210
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1c1ed4107be41553a591@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260929T134500
+DTEND;TZID=Europe/Amsterdam:20260929T153000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:OH 210
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nColstructie\nTea
+ chers: J. Goseling\nMap OH 210: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=HCOH210\nModule: M1 Foundations of CreaTe
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH210
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:af4a66fcf2636b707d67@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260929T134500
+DTEND;TZID=Europe/Amsterdam:20260929T173000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:CR 2H\, CR 3B\, HB 2A
+DESCRIPTION:Mathematics 1 (202200132)\nBasic 202200132\nColstructie\nTeache
+ rs: E.L. de Weerd\nMap CR 2H: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=CRC2175\nMap CR 3B: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3175\nMap HB 2A: ht
+ tps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=C
+ RB2001\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2
+ 026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2175
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fb835c9e0535f9a3ba36@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260930T084500
+DTEND;TZID=Europe/Amsterdam:20260930T103000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:DR 102A
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nColstructie\nTea
+ chers: J. Goseling\nMap DR 102A: https://use.mazemap.com/#v=1&campusid=171
+ &sharepoitype=identifier&sharepoi=DR102A\nModule: M1 Foundations of CreaTe
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR102A
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2cdb053bbc2b1803c69c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260930T084500
+DTEND;TZID=Europe/Amsterdam:20260930T123000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:LA 2310\, LA 2312\, LA 2409
+DESCRIPTION:Mathematics 1 (202200132)\nBasic 202200132\nColstructie\nTeache
+ rs: E.L. de Weerd\nMap LA 2310: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=LA2310\nMap LA 2312: https://use.mazemap.
+ com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=LA2312\nMap LA 2409
+ : https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharep
+ oi=LA2409\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 De
+ c 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2310
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2cbe35f13a94ebc7345c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260930T104500
+DTEND;TZID=Europe/Amsterdam:20260930T123000
+SUMMARY:Mathematics 1 – Zelfstudie geen begeleiding
+LOCATION:DR 102A
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nZelfstudie geen 
+ begeleiding\nTeachers: *Unsupervised\nMap DR 102A: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=DR102A\nModule: M1 Fou
+ ndations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ s.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR102A
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d00f7d604a9fd5b36e76@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260930T134500
+DTEND;TZID=Europe/Amsterdam:20260930T153000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:DR 102A
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nColstructie\nTea
+ chers: J. Goseling\nMap DR 102A: https://use.mazemap.com/#v=1&campusid=171
+ &sharepoitype=identifier&sharepoi=DR102A\nModule: M1 Foundations of CreaTe
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=DR102A
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3631f094f5d106e7f68d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260930T134500
+DTEND;TZID=Europe/Amsterdam:20260930T173000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:LA 2310\, LA 2312\, LA 2409
+DESCRIPTION:Mathematics 1 (202200132)\nBasic 202200132\nColstructie\nTeache
+ rs: E.L. de Weerd\, N. Skrepek\nMap LA 2310: https://use.mazemap.com/#v=1&
+ campusid=171&sharepoitype=identifier&sharepoi=LA2310\nMap LA 2312: https:/
+ /use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=LA2312
+ \nMap LA 2409: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=LA2409\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2310
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c1b7e49850524781171a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261001T084500
+DTEND;TZID=Europe/Amsterdam:20261001T103000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:LA 2209 + 2211
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nColstructie\nTea
+ chers: J. Goseling\nMap LA 2209 + 2211: https://use.mazemap.com/#v=1&campu
+ sid=171&sharepoitype=identifier&sharepoi=LA2209\nModule: M1 Foundations of
+  CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io
+ /create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2209
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:84a6bb85b59eccf071b8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261001T084500
+DTEND;TZID=Europe/Amsterdam:20261001T123000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:CR 2G\, CR 3G\, CR 3H
+DESCRIPTION:Mathematics 1 (202200132)\nBasic 202200132\nColstructie\nTeache
+ rs: E.L. de Weerd\, N. Skrepek\nMap CR 2G: https://use.mazemap.com/#v=1&ca
+ mpusid=171&sharepoitype=identifier&sharepoi=CRC2173\nMap CR 3G: https://us
+ e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3190\n
+ Map CR 3H: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifi
+ er&sharepoi=CRC3194\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2173
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:be8780e150caa346027a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261001T104500
+DTEND;TZID=Europe/Amsterdam:20261001T123000
+SUMMARY:Mathematics 1 – Zelfstudie geen begeleiding
+LOCATION:LA 2209 + 2211
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nZelfstudie geen 
+ begeleiding\nTeachers: *Unsupervised\nMap LA 2209 + 2211: https://use.maze
+ map.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=LA2209\nModule:
+  M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vg
+ roenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2209
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8fe87c3f67a4def1197e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261001T134500
+DTEND;TZID=Europe/Amsterdam:20261001T153000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:SP 3
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nColstructie\nTea
+ chers: J. Goseling\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=SPC102\nModule: M1 Foundations of CreaTe\nF
+ rom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mo
+ dules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bb87a7e056bde675ceaa@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261001T134500
+DTEND;TZID=Europe/Amsterdam:20261001T173000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:CR 2G\, CR 3G\, CR 3H
+DESCRIPTION:Mathematics 1 (202200132)\nBasic 202200132\nColstructie\nTeache
+ rs: E.L. de Weerd\, N. Skrepek\nMap CR 2G: https://use.mazemap.com/#v=1&ca
+ mpusid=171&sharepoitype=identifier&sharepoi=CRC2173\nMap CR 3G: https://us
+ e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3190\n
+ Map CR 3H: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifi
+ er&sharepoi=CRC3194\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2173
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a8cc3c10a82d3d879511@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261002T084500
+DTEND;TZID=Europe/Amsterdam:20261002T103000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:LA 2409
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nColstructie\nTea
+ chers: J. Goseling\nMap LA 2409: https://use.mazemap.com/#v=1&campusid=171
+ &sharepoitype=identifier&sharepoi=LA2409\nModule: M1 Foundations of CreaTe
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2409
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:704400accda07f1aa999@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261002T084500
+DTEND;TZID=Europe/Amsterdam:20261002T123000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:CR 3D\, CR 3E\, HB 2A
+DESCRIPTION:Mathematics 1 (202200132)\nBasic 202200132\nColstructie\nTeache
+ rs: E.L. de Weerd\nMap CR 3D: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=CRC3178\nMap CR 3E: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3182\nMap HB 2A: ht
+ tps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=C
+ RB2001\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2
+ 026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3178
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:513bebbb854ac0780022@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261002T104500
+DTEND;TZID=Europe/Amsterdam:20261002T123000
+SUMMARY:Mathematics 1 – Zelfstudie geen begeleiding
+LOCATION:LA 2409
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nZelfstudie geen 
+ begeleiding\nTeachers: *Unsupervised\nMap LA 2409: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=LA2409\nModule: M1 Fou
+ ndations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ s.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2409
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:02f22601790ad0998ab6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261002T134500
+DTEND;TZID=Europe/Amsterdam:20261002T153000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:LA 2409
+DESCRIPTION:Mathematics 1 (202200132)\nAdvanced 202200132\nColstructie\nTea
+ chers: J. Goseling\nMap LA 2409: https://use.mazemap.com/#v=1&campusid=171
+ &sharepoitype=identifier&sharepoi=LA2409\nModule: M1 Foundations of CreaTe
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2409
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b9bb695176e0757461c6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261002T134500
+DTEND;TZID=Europe/Amsterdam:20261002T173000
+SUMMARY:Mathematics 1 – Colstructie
+LOCATION:CR 3D\, CR 3E\, HB 2A
+DESCRIPTION:Mathematics 1 (202200132)\nBasic 202200132\nColstructie\nTeache
+ rs: E.L. de Weerd\nMap CR 3D: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=CRC3178\nMap CR 3E: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3182\nMap HB 2A: ht
+ tps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=C
+ RB2001\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2
+ 026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3178
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cc316331e539bdf119e7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261005T084500
+DTEND;TZID=Europe/Amsterdam:20261005T104500
+SUMMARY:Mathematics 1 – Toets Schriftelijk
+LOCATION:SC 1
+DESCRIPTION:Mathematics 1 (202200132)\nToets Schriftelijk\nTeachers: E.L. d
+ e Weerd\, J. Goseling\, T.J. Heeringa\nMap SC 1: https://use.mazemap.com/#
+ v=1&campusid=171&sharepoitype=identifier&sharepoi=SC012\nModule: M1 Founda
+ tions of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.g
+ ithub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SC012
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ad85290de3b0fb41ceae@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261028T153000
+DTEND;TZID=Europe/Amsterdam:20261028T173000
+SUMMARY:Mathematics 1 – Toets Schriftelijk
+LOCATION:NH 115
+DESCRIPTION:Mathematics 1 (202200132)\nToets Schriftelijk\nTeachers: E.L. d
+ e Weerd\, J. Goseling\, T.J. Heeringa\nMap NH 115: https://use.mazemap.com
+ /#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCNH115\nNote: Resit\n
+ Module: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. htt
+ ps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH115
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

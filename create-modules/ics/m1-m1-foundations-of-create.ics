@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M1 M1 Foundations of CreaTe
+X-WR-CALDESC:Educational activities of M1 Foundations of CreaTe in Creative
+  Technology module M1 Foundations of CreaTe\, University of Twente\, from 
+ TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f3a4c73ea55d417602f0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261009T124500
+DTEND;TZID=Europe/Amsterdam:20261009T133000
+SUMMARY:M1 Foundations of CreaTe – Overig niet-onderwijsgerelateerd
+LOCATION:TL 2275
+DESCRIPTION:M1 Foundations of CreaTe (202200130)\nOverig niet-onderwijsgere
+ lateerd\nMap TL 2275: https://use.mazemap.com/#v=1&campusid=171&sharepoity
+ pe=identifier&sharepoi=TL2275\nNote: CRITEEC Panel meeting\nModule: M1 Fou
+ ndations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ s.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL2275
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

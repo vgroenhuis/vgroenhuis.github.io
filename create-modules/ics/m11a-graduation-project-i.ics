@@ -1,0 +1,623 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M11a Graduation Project I
+X-WR-CALDESC:Educational activities of Graduation Project I in Creative Tec
+ hnology module M11 CreaTive Explorations (quartile 1)\, University of Twen
+ te\, from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ccf32b2a24a9f8ce4b39@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260831T084500
+DTEND;TZID=Europe/Amsterdam:20260831T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c1e127c544af21ff6356@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260901T134500
+DTEND;TZID=Europe/Amsterdam:20260901T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a6ca85f87d2901e526cd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260902T134500
+DTEND;TZID=Europe/Amsterdam:20260902T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:02913f79b8a4bce72c69@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260903T084500
+DTEND;TZID=Europe/Amsterdam:20260903T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d0e88d187a61b77e5c0e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260904T084500
+DTEND;TZID=Europe/Amsterdam:20260904T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:413f533cd778227cc8ed@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260907T084500
+DTEND;TZID=Europe/Amsterdam:20260907T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:337e6ff0e2c78ceeba94@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260908T134500
+DTEND;TZID=Europe/Amsterdam:20260908T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:80812268038ba5cc2320@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260909T134500
+DTEND;TZID=Europe/Amsterdam:20260909T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:af90b318b16f26127c46@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260910T084500
+DTEND;TZID=Europe/Amsterdam:20260910T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3186be7d59b35b6f8344@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260911T084500
+DTEND;TZID=Europe/Amsterdam:20260911T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5e7d3821e8cf46e579ac@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260914T084500
+DTEND;TZID=Europe/Amsterdam:20260914T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5eb04f3283bee3fcba11@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260915T134500
+DTEND;TZID=Europe/Amsterdam:20260915T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:494eb5dd22b87f7ed063@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260916T134500
+DTEND;TZID=Europe/Amsterdam:20260916T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b29268a6db2fa8cb1064@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260917T084500
+DTEND;TZID=Europe/Amsterdam:20260917T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5af283cafb0366ba4f6c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260918T084500
+DTEND;TZID=Europe/Amsterdam:20260918T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5999e8240718ddfdc42c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260921T084500
+DTEND;TZID=Europe/Amsterdam:20260921T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:78db74a4fbae300e9f82@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260922T084500
+DTEND;TZID=Europe/Amsterdam:20260922T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b1c82ef8688b536bf5a2@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260923T134500
+DTEND;TZID=Europe/Amsterdam:20260923T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ce7a975e618aada1ca28@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260924T084500
+DTEND;TZID=Europe/Amsterdam:20260924T123000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:db3c30d0e57438c0dce1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260925T084500
+DTEND;TZID=Europe/Amsterdam:20260925T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:63bd279bc3b5a55a1aac@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260928T084500
+DTEND;TZID=Europe/Amsterdam:20260928T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a91c66d4046dee771d4b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260929T134500
+DTEND;TZID=Europe/Amsterdam:20260929T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:94cf2c37340d895d5559@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260930T134500
+DTEND;TZID=Europe/Amsterdam:20260930T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b13ecbbdcb71517ed674@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261001T084500
+DTEND;TZID=Europe/Amsterdam:20261001T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c83579c3ed083b16d952@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261002T084500
+DTEND;TZID=Europe/Amsterdam:20261002T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:adccdb3f6e5fbb6c7bd0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261005T084500
+DTEND;TZID=Europe/Amsterdam:20261005T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d31d3ac3b43fecac5776@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261006T134500
+DTEND;TZID=Europe/Amsterdam:20261006T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fc20e5974ad9651d3cd1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261007T134500
+DTEND;TZID=Europe/Amsterdam:20261007T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:80ef41ec0258203d2139@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261008T084500
+DTEND;TZID=Europe/Amsterdam:20261008T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3da2b78f65a8facf4ff8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261009T084500
+DTEND;TZID=Europe/Amsterdam:20261009T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c0f5d7d387ba14ad4e3c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261012T084500
+DTEND;TZID=Europe/Amsterdam:20261012T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f669f81c4db0f1da3c3c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261013T134500
+DTEND;TZID=Europe/Amsterdam:20261013T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c90b5993da89f762becf@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261014T134500
+DTEND;TZID=Europe/Amsterdam:20261014T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2a2188f3eee4e075a218@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261015T084500
+DTEND;TZID=Europe/Amsterdam:20261015T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6fed094d0ac491904076@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261016T084500
+DTEND;TZID=Europe/Amsterdam:20261016T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d5023351967b733d2dd8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261019T084500
+DTEND;TZID=Europe/Amsterdam:20261019T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4450deed608321e5e8f9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261020T134500
+DTEND;TZID=Europe/Amsterdam:20261020T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1f7b1c521fc651f36fca@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261021T134500
+DTEND;TZID=Europe/Amsterdam:20261021T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b50cd95506213bf4cd8a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261022T084500
+DTEND;TZID=Europe/Amsterdam:20261022T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5a8a75fe1589a42027cc@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261023T084500
+DTEND;TZID=Europe/Amsterdam:20261023T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b28792e39136392ae2e1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261026T084500
+DTEND;TZID=Europe/Amsterdam:20261026T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:230a4432e36a9cda8a81@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261028T084500
+DTEND;TZID=Europe/Amsterdam:20261028T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b1d9e0f1fa02ceef37ab@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261029T084500
+DTEND;TZID=Europe/Amsterdam:20261029T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:59fe5b0f4b99f225c85a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261030T084500
+DTEND;TZID=Europe/Amsterdam:20261030T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:462fbcfe54ff53fd80ba@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261102T084500
+DTEND;TZID=Europe/Amsterdam:20261102T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:226b9051619f96d4bbdd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261103T084500
+DTEND;TZID=Europe/Amsterdam:20261103T173000
+SUMMARY:Graduation Project I – Presentatie(s)
+LOCATION:RA 4334\, RA 4336
+DESCRIPTION:Graduation Project I (202400422)\nPresentatie(s)\nTeachers: R.G
+ .A. Bults\nMap RA 4334: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=RA4334\nMap RA 4336: https://use.mazemap.com/#v=1
+ &campusid=171&sharepoitype=identifier&sharepoi=RA4336\nModule: M11 CreaTiv
+ e Explorations (quartile 1)\nFrom TimeEdit\, updated 09 Dec 2026. https://
+ vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA4334
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7d281fc8503280b30bd6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261104T084500
+DTEND;TZID=Europe/Amsterdam:20261104T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8d30dd73028343da425c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261105T084500
+DTEND;TZID=Europe/Amsterdam:20261105T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:40868da965516a7590cc@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261106T084500
+DTEND;TZID=Europe/Amsterdam:20261106T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 1)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

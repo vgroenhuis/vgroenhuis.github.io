@@ -1,0 +1,269 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M6 Data Analysis for CreaTe
+X-WR-CALDESC:Educational activities of Data Analysis for CreaTe in Creative
+  Technology module M6 Interaction Design\, University of Twente\, from Tim
+ eEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b6ccdde0b11eded22059@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261117T134500
+DTEND;TZID=Europe/Amsterdam:20261117T153000
+SUMMARY:Data Analysis for CreaTe – Hoorcollege
+LOCATION:WA 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nHoorcollege\nTeachers: X.
+  Yu\nMap WA 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=WA143\nModule: M6 Interaction Design\nFrom TimeEdit\, upda
+ ted 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=WA143
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f2d90ef03bc93fa19c8d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261117T154500
+DTEND;TZID=Europe/Amsterdam:20261117T173000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:SP 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: X.
+  Yu\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=SPC102\nModule: M6 Interaction Design\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6d8cff46c35e5a9e9d9a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261124T104500
+DTEND;TZID=Europe/Amsterdam:20261124T123000
+SUMMARY:Data Analysis for CreaTe – Hoorcollege
+LOCATION:NH 205
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nHoorcollege\nTeachers: J.
+ M. Schaumann\nMap NH 205: https://use.mazemap.com/#v=1&campusid=171&sharep
+ oitype=identifier&sharepoi=HCNH205\nModule: M6 Interaction Design\nFrom Ti
+ meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH205
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6b24efde77f84a5e1c47@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261124T134500
+DTEND;TZID=Europe/Amsterdam:20261124T173000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:SP 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: J.
+ M. Schaumann\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=SPC102\nModule: M6 Interaction Design\nFrom TimeE
+ dit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c8dc011241d7abbf5299@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261201T084500
+DTEND;TZID=Europe/Amsterdam:20261201T103000
+SUMMARY:Data Analysis for CreaTe – Vragenuur
+LOCATION:**Online
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nVragenuur\nTeachers: J.M.
+  Schaumann\nNote: Open office (digital)\nModule: M6 Interaction Design\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1d82010608536fa420e7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261201T134500
+DTEND;TZID=Europe/Amsterdam:20261201T153000
+SUMMARY:Data Analysis for CreaTe – Hoorcollege
+LOCATION:WA 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nHoorcollege\nTeachers: X.
+  Yu\nMap WA 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=WA143\nModule: M6 Interaction Design\nFrom TimeEdit\, upda
+ ted 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=WA143
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c004993735df4673b142@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261201T154500
+DTEND;TZID=Europe/Amsterdam:20261201T173000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:SP 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: X.
+  Yu\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=SPC102\nModule: M6 Interaction Design\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:eba812d74b81354e12ac@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261208T134500
+DTEND;TZID=Europe/Amsterdam:20261208T153000
+SUMMARY:Data Analysis for CreaTe – Hoorcollege
+LOCATION:HR N109
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nHoorcollege\nTeachers: X.
+  Yu\nMap HR N109: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCN109\nModule: M6 Interaction Design\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCN109
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:975af9cce15e449c282f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261208T154500
+DTEND;TZID=Europe/Amsterdam:20261208T173000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:HT 900
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: X.
+  Yu\nMap HT 900: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=HCT900\nModule: M6 Interaction Design\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:eca899e7a688c59e719b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261215T134500
+DTEND;TZID=Europe/Amsterdam:20261215T153000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:SP 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: X.
+  Yu\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=SPC102\nModule: M6 Interaction Design\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:85dea3546d69bb31b8dd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261215T154500
+DTEND;TZID=Europe/Amsterdam:20261215T173000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:SP 3
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: X.
+  Yu\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
+ tifier&sharepoi=SPC102\nModule: M6 Interaction Design\nFrom TimeEdit\, upd
+ ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3a13f4dfef4ef8763777@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270105T134500
+DTEND;TZID=Europe/Amsterdam:20270105T153000
+SUMMARY:Data Analysis for CreaTe – Hoorcollege
+LOCATION:HR N109
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nHoorcollege\nTeachers: X.
+  Yu\nMap HR N109: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCN109\nModule: M6 Interaction Design\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCN109
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20fcc5b98a75b1fb7800@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270105T154500
+DTEND;TZID=Europe/Amsterdam:20270105T173000
+SUMMARY:Data Analysis for CreaTe – Werkcollege
+LOCATION:HT 900
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nWerkcollege\nTeachers: X.
+  Yu\nMap HT 900: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=HCT900\nModule: M6 Interaction Design\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3c332a7def038215e6db@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270113T153000
+DTEND;TZID=Europe/Amsterdam:20270113T163000
+SUMMARY:Data Analysis for CreaTe – Toets Chromebook
+LOCATION:Therm 1
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nToets Chromebook\nTeacher
+ s: X. Yu\nMap Therm 1: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=TM103\nModule: M6 Interaction Design\nFrom TimeEdi
+ t\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM103
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a9d7cd0edd9beea14b4d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270118T124500
+DTEND;TZID=Europe/Amsterdam:20270118T133000
+SUMMARY:Data Analysis for CreaTe – Toets Inzage
+LOCATION:CR 2K
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nToets Inzage\nTeachers: X
+ . Yu\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=CRC2183\nModule: M6 Interaction Design\nFrom TimeEdit\, 
+ updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8c186c9594a226c542c8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270125T153000
+DTEND;TZID=Europe/Amsterdam:20270125T163000
+SUMMARY:Data Analysis for CreaTe – Toets Chromebook
+LOCATION:NH 207
+DESCRIPTION:Data Analysis for CreaTe (202400412)\nToets Chromebook\nTeacher
+ s: X. Yu\nMap NH 207: https://use.mazemap.com/#v=1&campusid=171&sharepoity
+ pe=identifier&sharepoi=HCNH207\nNote: Resit\nModule: M6 Interaction Design
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCNH207
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1048 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M11 CreaTive Explorations (quartile 3)
+X-WR-CALDESC:All educational activities of Creative Technology module M11 C
+ reaTive Explorations (quartile 3)\, University of Twente\, from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5c7af3914fdf8b5e6ac3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270201T084500
+DTEND;TZID=Europe/Amsterdam:20270201T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:db9819004eff35d1fcdf@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270202T084500
+DTEND;TZID=Europe/Amsterdam:20270202T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4ac656b2cf03f979aaf4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270203T104500
+DTEND;TZID=Europe/Amsterdam:20270203T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:CR 3C
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: M. Bourban\, P.D
+ . Reyes Benavides\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=CRC3183\nModule: M11 CreaTive Explorations 
+ (quartile 3)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.gith
+ ub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b7bd8f0ce869dae8493f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270203T134500
+DTEND;TZID=Europe/Amsterdam:20270203T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a8dc1942295a1b990c09@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270204T084500
+DTEND;TZID=Europe/Amsterdam:20270204T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:afc334daf39af344df2c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270204T104500
+DTEND;TZID=Europe/Amsterdam:20270204T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0760fb50a76a4498654b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270204T134500
+DTEND;TZID=Europe/Amsterdam:20270204T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2747fed74efa7fe77309@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270205T084500
+DTEND;TZID=Europe/Amsterdam:20270205T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2311e8626fb96b9b0c6c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270208T084500
+DTEND;TZID=Europe/Amsterdam:20270208T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:24c7a46235d3c3cc1d05@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270209T084500
+DTEND;TZID=Europe/Amsterdam:20270209T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:df39ccc450dcca8321bb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270210T104500
+DTEND;TZID=Europe/Amsterdam:20270210T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:CR 3C
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: M. Bourban\, P.D
+ . Reyes Benavides\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=CRC3183\nModule: M11 CreaTive Explorations 
+ (quartile 3)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.gith
+ ub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e141217105fd237c7d66@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270210T134500
+DTEND;TZID=Europe/Amsterdam:20270210T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bf88e5e57f3339379d3b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270211T084500
+DTEND;TZID=Europe/Amsterdam:20270211T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b64758ed8ccce6d467da@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270211T104500
+DTEND;TZID=Europe/Amsterdam:20270211T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1b35f913ecd87ea45170@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270211T134500
+DTEND;TZID=Europe/Amsterdam:20270211T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:90071c5e15a0518a2075@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270212T084500
+DTEND;TZID=Europe/Amsterdam:20270212T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f940f65935d6959aca0c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270215T084500
+DTEND;TZID=Europe/Amsterdam:20270215T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:55777f51d90c4371a667@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270216T084500
+DTEND;TZID=Europe/Amsterdam:20270216T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8b86e35f407fdb70651e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270217T104500
+DTEND;TZID=Europe/Amsterdam:20270217T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:SP 3
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: M. Bourban\, P.D
+ . Reyes Benavides\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=SPC102\nModule: M11 CreaTive Explorations (q
+ uartile 3)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ .io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:aad2c8f7beb46e2c3087@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270217T134500
+DTEND;TZID=Europe/Amsterdam:20270217T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2b04ddd2b0029d73c0bb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270218T084500
+DTEND;TZID=Europe/Amsterdam:20270218T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e3efb35fba85cd49dd5b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270218T104500
+DTEND;TZID=Europe/Amsterdam:20270218T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:37169a873aeab898eb25@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270218T134500
+DTEND;TZID=Europe/Amsterdam:20270218T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fe2d8407a73eba315995@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270219T084500
+DTEND;TZID=Europe/Amsterdam:20270219T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:328a20d1cee8e72006be@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270301T084500
+DTEND;TZID=Europe/Amsterdam:20270301T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:68e81f729c95067b50a5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270302T084500
+DTEND;TZID=Europe/Amsterdam:20270302T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:77eedc6dcc0acbe9c30e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270303T104500
+DTEND;TZID=Europe/Amsterdam:20270303T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:CR 3C
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: M. Bourban\, P.D
+ . Reyes Benavides\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=CRC3183\nModule: M11 CreaTive Explorations 
+ (quartile 3)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.gith
+ ub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:75b9d81aae922d7daba5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270303T134500
+DTEND;TZID=Europe/Amsterdam:20270303T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1a1bd5a48be09bbd90d3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270304T084500
+DTEND;TZID=Europe/Amsterdam:20270304T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:351499c759cd269cdd52@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270304T104500
+DTEND;TZID=Europe/Amsterdam:20270304T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bab4f5e35dda990c9a39@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270304T134500
+DTEND;TZID=Europe/Amsterdam:20270304T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f3e4bc51e3a9d4799d8f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270305T084500
+DTEND;TZID=Europe/Amsterdam:20270305T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:51bd16f83e0003fa56ce@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270308T084500
+DTEND;TZID=Europe/Amsterdam:20270308T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:66eec85514e4d69c097e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270309T084500
+DTEND;TZID=Europe/Amsterdam:20270309T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:73658ca4027bbb67348e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270310T104500
+DTEND;TZID=Europe/Amsterdam:20270310T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:CR 3C
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: M. Bourban\, P.D
+ . Reyes Benavides\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=CRC3183\nModule: M11 CreaTive Explorations 
+ (quartile 3)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.gith
+ ub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f17cbb87dfb3621b0736@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270310T134500
+DTEND;TZID=Europe/Amsterdam:20270310T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1885607019998696cfbd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270311T084500
+DTEND;TZID=Europe/Amsterdam:20270311T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:CR 3E
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap CR 3E: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=CRC3182\nModule: M11 CreaTive Explorations (quartile 3)\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3182
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:abed783cba4c44e120da@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270311T104500
+DTEND;TZID=Europe/Amsterdam:20270311T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3f8c685ae60317b4ec1b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270311T134500
+DTEND;TZID=Europe/Amsterdam:20270311T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7a16752cae01b0fa68a3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270312T084500
+DTEND;TZID=Europe/Amsterdam:20270312T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e62653bbfa8e264090c8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270315T084500
+DTEND;TZID=Europe/Amsterdam:20270315T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:442e3e15e1567d486862@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270316T084500
+DTEND;TZID=Europe/Amsterdam:20270316T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4dc3ae2fe461c5c703b7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270317T104500
+DTEND;TZID=Europe/Amsterdam:20270317T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:CR 3C
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: M. Bourban\, P.D
+ . Reyes Benavides\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=CRC3183\nModule: M11 CreaTive Explorations 
+ (quartile 3)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.gith
+ ub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a72205ac926cfcd0bd6b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270317T134500
+DTEND;TZID=Europe/Amsterdam:20270317T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:108cd267137604668907@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270318T084500
+DTEND;TZID=Europe/Amsterdam:20270318T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:de2f8656846309ebc1ce@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270318T104500
+DTEND;TZID=Europe/Amsterdam:20270318T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:CR 3E
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap CR 3E: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=CRC3182\nModule: M11 CreaTive Explorations (quartile 3)\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3182
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2afceb615207dac21296@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270318T134500
+DTEND;TZID=Europe/Amsterdam:20270318T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9e3982225baa0e0ca2ac@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270318T153000
+DTEND;TZID=Europe/Amsterdam:20270318T200000
+SUMMARY:M11 CreaTive Explorations – Overig niet-onderwijsgerelateerd
+LOCATION:
+DESCRIPTION:M11 CreaTive Explorations (202400420)\nOverig niet-onderwijsger
+ elateerd\nNote: Master Open Day\nModule: M11 CreaTive Explorations (quarti
+ le 3)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ reate-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:53340cbc61ccbc81a995@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270319T084500
+DTEND;TZID=Europe/Amsterdam:20270319T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:44383f99daeafc3173ed@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270322T084500
+DTEND;TZID=Europe/Amsterdam:20270322T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0947ae4aee5812dae158@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270323T084500
+DTEND;TZID=Europe/Amsterdam:20270323T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e79c58a8d987babbca47@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270324T104500
+DTEND;TZID=Europe/Amsterdam:20270324T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:TL 3138
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: M. Bourban\, P.D
+ . Reyes Benavides\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=TL3138\nModule: M11 CreaTive Explorations
+  (quartile 3)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ hub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e156e3e60b6455b2fc70@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270324T134500
+DTEND;TZID=Europe/Amsterdam:20270324T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c921622dd7b9b40dcc24@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270325T084500
+DTEND;TZID=Europe/Amsterdam:20270325T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:149bfaf628650ceba2b0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270325T104500
+DTEND;TZID=Europe/Amsterdam:20270325T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4ae7f83fec0e96524f46@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270325T134500
+DTEND;TZID=Europe/Amsterdam:20270325T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c287764b4b58d891ff14@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270330T084500
+DTEND;TZID=Europe/Amsterdam:20270330T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f63e8578c01323142f48@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270331T104500
+DTEND;TZID=Europe/Amsterdam:20270331T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:TL 3138
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: M. Bourban\, P.D
+ . Reyes Benavides\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=TL3138\nModule: M11 CreaTive Explorations
+  (quartile 3)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ hub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:94c574aeda00a19173fa@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270331T134500
+DTEND;TZID=Europe/Amsterdam:20270331T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:366421ae0a3705b14837@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270401T084500
+DTEND;TZID=Europe/Amsterdam:20270401T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:45bf3180bc64a89c8d21@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270401T104500
+DTEND;TZID=Europe/Amsterdam:20270401T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:25e921fed72af17a26b4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270401T134500
+DTEND;TZID=Europe/Amsterdam:20270401T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1c7dbfc2c0e8f52649ed@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270402T084500
+DTEND;TZID=Europe/Amsterdam:20270402T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a8d2201df75cdfca6ed5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270405T084500
+DTEND;TZID=Europe/Amsterdam:20270405T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1523993b7d6cf8ad5aa0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270406T084500
+DTEND;TZID=Europe/Amsterdam:20270406T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1421024d1e55c58b17e7@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270407T084500
+DTEND;TZID=Europe/Amsterdam:20270407T173000
+SUMMARY:Reflection – Werkcollege
+LOCATION:TL 3138
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: M. Bourban\, P.D
+ . Reyes Benavides\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=TL3138\nModule: M11 CreaTive Explorations
+  (quartile 3)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ hub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dc07f88bcab878308e91@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270408T084500
+DTEND;TZID=Europe/Amsterdam:20270408T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:695ce7550301991023c4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270408T104500
+DTEND;TZID=Europe/Amsterdam:20270408T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5d1776768f7c808355de@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270408T134500
+DTEND;TZID=Europe/Amsterdam:20270408T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bf1e3196298ee817a6ed@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270409T084500
+DTEND;TZID=Europe/Amsterdam:20270409T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6db23ea167ed498dc822@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270412T084500
+DTEND;TZID=Europe/Amsterdam:20270412T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2114d8e4131f75f28ec2@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270413T084500
+DTEND;TZID=Europe/Amsterdam:20270413T173000
+SUMMARY:Graduation Project I – Presentatie(s)
+LOCATION:CR 3A\, CR 3B\, CR 3D\, CR 3F\, CR 3G\, CR 3H
+DESCRIPTION:Graduation Project I (202400422)\nPresentatie(s)\nTeachers: R.G
+ .A. Bults\nMap CR 3A: https://use.mazemap.com/#v=1&campusid=171&sharepoity
+ pe=identifier&sharepoi=CRC3173\nMap CR 3B: https://use.mazemap.com/#v=1&ca
+ mpusid=171&sharepoitype=identifier&sharepoi=CRC3175\nMap CR 3D: https://us
+ e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3178\n
+ Map CR 3F: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifi
+ er&sharepoi=CRC3186\nMap CR 3G: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=CRC3190\nMap CR 3H: https://use.mazemap.c
+ om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3194\nModule: M11
+  CreaTive Explorations (quartile 3)\nFrom TimeEdit\, updated 09 Dec 2026. 
+ https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3173
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:50da5c311b1900619953@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270414T084500
+DTEND;TZID=Europe/Amsterdam:20270414T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8cd764bf9147449129f6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270415T084500
+DTEND;TZID=Europe/Amsterdam:20270415T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:405189c6ee871ac82fc3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270416T084500
+DTEND;TZID=Europe/Amsterdam:20270416T173000
+SUMMARY:Graduation Project I – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Graduation Project I (202400422)\nProject onbegeleid\nTeachers:
+  R.G.A. Bults\nModule: M11 CreaTive Explorations (quartile 3)\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

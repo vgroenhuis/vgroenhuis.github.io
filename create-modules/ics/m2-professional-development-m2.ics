@@ -1,0 +1,266 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M2 Professional Development M2
+X-WR-CALDESC:Educational activities of Professional Development M2 in Creat
+ ive Technology module M2 Smart Environments\, University of Twente\, from 
+ TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0a8fbbefaaead07ad65e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261110T134500
+DTEND;TZID=Europe/Amsterdam:20261110T153000
+SUMMARY:Professional Development M2 – Hoorcollege
+LOCATION:RA 2503
+DESCRIPTION:Professional Development M2 (202000963)\nHoorcollege\nTeachers:
+  D.S. Okonga - Halman\nMap RA 2503: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=RA2503\nModule: M2 Smart Environments
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2503
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:107f3b372e4857404535@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261110T154500
+DTEND;TZID=Europe/Amsterdam:20261110T173000
+SUMMARY:Professional Development M2 – Hoorcollege
+LOCATION:RA 2503
+DESCRIPTION:Professional Development M2 (202000963)\nHoorcollege\nTeachers:
+  D.S. Okonga - Halman\nMap RA 2503: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=RA2503\nModule: M2 Smart Environments
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2503
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:33a728c1e9d58aa54387@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261117T134500
+DTEND;TZID=Europe/Amsterdam:20261117T153000
+SUMMARY:Professional Development M2 – Workshop
+LOCATION:SP 5
+DESCRIPTION:Professional Development M2 (202000963)\nWorkshop\nTeachers: D.
+ S. Okonga - Halman\nMap SP 5: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=SPC110\nModule: M2 Smart Environments\nFrom
+  TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modul
+ es/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC110
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0486edc5afc50f0d77db@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261117T154500
+DTEND;TZID=Europe/Amsterdam:20261117T173000
+SUMMARY:Professional Development M2 – Workshop
+LOCATION:SP 5
+DESCRIPTION:Professional Development M2 (202000963)\nWorkshop\nTeachers: D.
+ S. Okonga - Halman\nMap SP 5: https://use.mazemap.com/#v=1&campusid=171&sh
+ arepoitype=identifier&sharepoi=SPC110\nModule: M2 Smart Environments\nFrom
+  TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modul
+ es/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC110
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8fab63e5400aa69f2db3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261118T154500
+DTEND;TZID=Europe/Amsterdam:20261118T173000
+SUMMARY:Professional Development M2 – Overig onderwijs
+LOCATION:HB 2B\, HB 2D
+DESCRIPTION:Professional Development M2 (202000963)\nOverig onderwijs\nTeac
+ hers: D.S. Okonga - Halman\, P. Tuinman\nMap HB 2B: https://use.mazemap.co
+ m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2003\nMap HB 2D: h
+ ttps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=
+ CRB2007\nNote: Group Challenge Discussions\nModule: M2 Smart Environments\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2003
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1064c4da4da81745d82b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261124T134500
+DTEND;TZID=Europe/Amsterdam:20261124T153000
+SUMMARY:Professional Development M2 – Overig onderwijs
+LOCATION:HB 2C
+DESCRIPTION:Professional Development M2 (202000963)\nOverig onderwijs\nTeac
+ hers: D.S. Okonga - Halman\nMap HB 2C: https://use.mazemap.com/#v=1&campus
+ id=171&sharepoitype=identifier&sharepoi=CRB2005\nNote: Group Challenge Dis
+ cussions\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 20
+ 26. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2005
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2d8d0987f79862dad15e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261124T154500
+DTEND;TZID=Europe/Amsterdam:20261124T173000
+SUMMARY:Professional Development M2 – Overig onderwijs
+LOCATION:VR 212
+DESCRIPTION:Professional Development M2 (202000963)\nOverig onderwijs\nTeac
+ hers: D.S. Okonga - Halman\nMap VR 212: https://use.mazemap.com/#v=1&campu
+ sid=171&sharepoitype=identifier&sharepoi=VR212\nNote: Group Challenge Disc
+ ussions\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 202
+ 6. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=VR212
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7d4e6bd8f319bc97de24@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261201T134500
+DTEND;TZID=Europe/Amsterdam:20261201T153000
+SUMMARY:Professional Development M2 – Overig onderwijs
+LOCATION:CR 3H
+DESCRIPTION:Professional Development M2 (202000963)\nOverig onderwijs\nTeac
+ hers: D.S. Okonga - Halman\nMap CR 3H: https://use.mazemap.com/#v=1&campus
+ id=171&sharepoitype=identifier&sharepoi=CRC3194\nNote: Peerfeedback\nModul
+ e: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgr
+ oenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3194
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f829be9a1e1d45422d07@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261201T154500
+DTEND;TZID=Europe/Amsterdam:20261201T173000
+SUMMARY:Professional Development M2 – Overig onderwijs
+LOCATION:HB 2F
+DESCRIPTION:Professional Development M2 (202000963)\nOverig onderwijs\nTeac
+ hers: D.S. Okonga - Halman\nMap HB 2F: https://use.mazemap.com/#v=1&campus
+ id=171&sharepoitype=identifier&sharepoi=CRB2011\nNote: Peerfeedback\nModul
+ e: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgr
+ oenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2011
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a21d86be0b6c9b7d927b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261208T134500
+DTEND;TZID=Europe/Amsterdam:20261208T153000
+SUMMARY:Professional Development M2 – Overig onderwijs
+LOCATION:RA 4334\, RA 4336
+DESCRIPTION:Professional Development M2 (202000963)\nOverig onderwijs\nTeac
+ hers: D.S. Okonga - Halman\, P. Tuinman\nMap RA 4334: https://use.mazemap.
+ com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA4334\nMap RA 4336
+ : https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharep
+ oi=RA4336\nNote: Peerfeedback\nModule: M2 Smart Environments\nFrom TimeEdi
+ t\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA4334
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b21c2d0a7999113cb778@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261208T154500
+DTEND;TZID=Europe/Amsterdam:20261208T173000
+SUMMARY:Professional Development M2 – Overig onderwijs
+LOCATION:RA 4334
+DESCRIPTION:Professional Development M2 (202000963)\nOverig onderwijs\nTeac
+ hers: D.S. Okonga - Halman\nMap RA 4334: https://use.mazemap.com/#v=1&camp
+ usid=171&sharepoitype=identifier&sharepoi=RA4334\nNote: Peerfeedback\nModu
+ le: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vg
+ roenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA4334
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bb2a8bac323afa37142d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261215T134500
+DTEND;TZID=Europe/Amsterdam:20261215T153000
+SUMMARY:Professional Development M2 – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M2 (202000963)\nZelfstudie geen begele
+ iding\nTeachers: *Unsupervised\nModule: M2 Smart Environments\nFrom TimeEd
+ it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3e4b7ffeed8fbaa123e0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270105T104500
+DTEND;TZID=Europe/Amsterdam:20270105T123000
+SUMMARY:Professional Development M2 – Hoorcollege
+LOCATION:WA 3
+DESCRIPTION:Professional Development M2 (202000963)\nHoorcollege\nTeachers:
+  D.S. Okonga - Halman\nMap WA 3: https://use.mazemap.com/#v=1&campusid=171
+ &sharepoitype=identifier&sharepoi=WA143\nModule: M2 Smart Environments\nFr
+ om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ ules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=WA143
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:afb81846b4221dc413a6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270112T104500
+DTEND;TZID=Europe/Amsterdam:20270112T123000
+SUMMARY:Professional Development M2 – Vragenuur
+LOCATION:RA 2503
+DESCRIPTION:Professional Development M2 (202000963)\nVragenuur\nTeachers: D
+ .S. Okonga - Halman\nMap RA 2503: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=RA2503\nNote: Open Q&A Final Assignment
+ \nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. http
+ s://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2503
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:263c9c57925a9bae9457@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270119T104500
+DTEND;TZID=Europe/Amsterdam:20270119T123000
+SUMMARY:Professional Development M2 – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M2 (202000963)\nZelfstudie geen begele
+ iding\nTeachers: D.S. Okonga - Halman\nModule: M2 Smart Environments\nFrom
+  TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modul
+ es/
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

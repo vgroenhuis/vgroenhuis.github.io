@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M5A M5A Smart Technology
+X-WR-CALDESC:Educational activities of M5A Smart Technology in Creative Tec
+ hnology module M5A Smart Technology\, University of Twente\, from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2d57fa0e17ecd2c0d8a9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260831T084500
+DTEND;TZID=Europe/Amsterdam:20260831T103000
+SUMMARY:Smart Tech – Hoorcollege
+LOCATION:ZI A138
+DESCRIPTION:M5A Smart Technology (202400430)\nHoorcollege\nTeachers: E.J. F
+ aber\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=
+ identifier&sharepoi=ZIA138\nNote: Kick-off\nModule: M5A Smart Technology\n
+ From TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-m
+ odules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5026b3b5eff7709045b9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261008T124500
+DTEND;TZID=Europe/Amsterdam:20261008T133000
+SUMMARY:Smart Tech – Overig niet-onderwijsgerelateerd
+LOCATION:CR 2N
+DESCRIPTION:M5A Smart Technology (202400430)\nOverig niet-onderwijsgerelate
+ erd\nMap CR 2N: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ide
+ ntifier&sharepoi=CRC2186\nNote: CRITEEC panel meeting\nModule: M5A Smart T
+ echnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2186
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

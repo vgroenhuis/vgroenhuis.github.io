@@ -1,0 +1,190 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M11a Reflection
+X-WR-CALDESC:Educational activities of Reflection in Creative Technology mo
+ dule M11 CreaTive Explorations (quartile 1)\, University of Twente\, from 
+ TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a8fd8977edefe1cfc301@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260901T104500
+DTEND;TZID=Europe/Amsterdam:20260901T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:CR 3G
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: A.K. Poole\, D. 
+ S. Lenzi\, M. Bourban\nMap CR 3G: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=CRC3190\nModule: M11 CreaTive Explorati
+ ons (quartile 1)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3190
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4e8632318897c2c75210@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260908T104500
+DTEND;TZID=Europe/Amsterdam:20260908T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:CR 3G
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: A.K. Poole\, D. 
+ S. Lenzi\, M. Bourban\nMap CR 3G: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=CRC3190\nModule: M11 CreaTive Explorati
+ ons (quartile 1)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3190
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:49c2acd9aea74f7b2748@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260915T104500
+DTEND;TZID=Europe/Amsterdam:20260915T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:CR 3G
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: A.K. Poole\, D. 
+ S. Lenzi\, M. Bourban\nMap CR 3G: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=CRC3190\nModule: M11 CreaTive Explorati
+ ons (quartile 1)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3190
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ff60e741c7aa761b6dfd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260924T134500
+DTEND;TZID=Europe/Amsterdam:20260924T153000
+SUMMARY:Reflection – Werkcollege
+LOCATION:OH 215
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: A.K. Poole\, D. 
+ S. Lenzi\, M. Bourban\nMap OH 215: https://use.mazemap.com/#v=1&campusid=1
+ 71&sharepoitype=identifier&sharepoi=HCOH215\nModule: M11 CreaTive Explorat
+ ions (quartile 1)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis
+ .github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH215
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:546399342fb196d7b2fd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260929T104500
+DTEND;TZID=Europe/Amsterdam:20260929T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:CR 3G
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: A.K. Poole\, D. 
+ S. Lenzi\, M. Bourban\nMap CR 3G: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=CRC3190\nModule: M11 CreaTive Explorati
+ ons (quartile 1)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3190
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:856f51c6a73f3a63d6be@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261006T104500
+DTEND;TZID=Europe/Amsterdam:20261006T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:CR 3G
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: A.K. Poole\, D. 
+ S. Lenzi\, M. Bourban\nMap CR 3G: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=CRC3190\nModule: M11 CreaTive Explorati
+ ons (quartile 1)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3190
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ba14e70251dbe71e356b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261013T104500
+DTEND;TZID=Europe/Amsterdam:20261013T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:CR 3G
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: A.K. Poole\, D. 
+ S. Lenzi\, M. Bourban\nMap CR 3G: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=CRC3190\nModule: M11 CreaTive Explorati
+ ons (quartile 1)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3190
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:001f1ead191d2ac4733f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261020T104500
+DTEND;TZID=Europe/Amsterdam:20261020T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:CR 3G
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: A.K. Poole\, D. 
+ S. Lenzi\, M. Bourban\nMap CR 3G: https://use.mazemap.com/#v=1&campusid=17
+ 1&sharepoitype=identifier&sharepoi=CRC3190\nModule: M11 CreaTive Explorati
+ ons (quartile 1)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3190
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3d02eb66c6c01d38bdb9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261027T084500
+DTEND;TZID=Europe/Amsterdam:20261027T123000
+SUMMARY:Reflection – Werkcollege
+LOCATION:LA 1208
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: A.K. Poole\, D. 
+ S. Lenzi\, M. Bourban\nMap LA 1208: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=LA1208\nModule: M11 CreaTive Explorat
+ ions (quartile 1)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis
+ .github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA1208
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e25da38cd5a248260a4e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261027T134500
+DTEND;TZID=Europe/Amsterdam:20261027T173000
+SUMMARY:Reflection – Werkcollege
+LOCATION:LA 1208
+DESCRIPTION:Reflection (202600406)\nWerkcollege\nTeachers: A.K. Poole\, D. 
+ S. Lenzi\, M. Bourban\nMap LA 1208: https://use.mazemap.com/#v=1&campusid=
+ 171&sharepoitype=identifier&sharepoi=LA1208\nModule: M11 CreaTive Explorat
+ ions (quartile 1)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis
+ .github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA1208
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,270 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M5B Advanced 3D Modeling & Animation
+X-WR-CALDESC:Educational activities of Advanced 3D Modeling & Animation in 
+ Creative Technology module M5B Interactive Media\, University of Twente\, 
+ from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:aa016ab97cd9325c38c8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260901T084500
+DTEND;TZID=Europe/Amsterdam:20260901T123000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:CR 3C
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\, T.S.L. Bergsma\nMap CR 3C: https://use.mazem
+ ap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3183\nModule:
+  M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroe
+ nhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:229e943bd2d50f7cab82@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260907T134500
+DTEND;TZID=Europe/Amsterdam:20260907T173000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:TL 3338
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap TL 3338: https://use.mazemap.com/#v=1&cam
+ pusid=171&sharepoitype=identifier&sharepoi=TL3338\nModule: M5B Interactive
+  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+ create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3338
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:403f71268fa381c2ced8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260910T134500
+DTEND;TZID=Europe/Amsterdam:20260910T173000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:RA 2502
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap RA 2502: https://use.mazemap.com/#v=1&cam
+ pusid=171&sharepoitype=identifier&sharepoi=RA2502\nModule: M5B Interactive
+  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+ create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2502
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c8279e676bc8afe8e961@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260914T134500
+DTEND;TZID=Europe/Amsterdam:20260914T173000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:TL 3138
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap TL 3138: https://use.mazemap.com/#v=1&cam
+ pusid=171&sharepoitype=identifier&sharepoi=TL3138\nModule: M5B Interactive
+  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+ create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7d9d5a7e9fc6017e7c6c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260921T134500
+DTEND;TZID=Europe/Amsterdam:20260921T173000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:CR 3H
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap CR 3H: https://use.mazemap.com/#v=1&campu
+ sid=171&sharepoitype=identifier&sharepoi=CRC3194\nModule: M5B Interactive 
+ Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ reate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3194
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:15a53aa072ea7a438297@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260924T134500
+DTEND;TZID=Europe/Amsterdam:20260924T173000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:CR 2L
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap CR 2L: https://use.mazemap.com/#v=1&campu
+ sid=171&sharepoitype=identifier&sharepoi=CRC2178\nModule: M5B Interactive 
+ Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ reate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2178
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d3a67d987ea90aa8fcef@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260928T134500
+DTEND;TZID=Europe/Amsterdam:20260928T173000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:LA 2101
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap LA 2101: https://use.mazemap.com/#v=1&cam
+ pusid=171&sharepoitype=identifier&sharepoi=LA2101\nModule: M5B Interactive
+  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+ create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:adfc150a61616b7618bd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261005T104500
+DTEND;TZID=Europe/Amsterdam:20261005T123000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:LA 2101
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap LA 2101: https://use.mazemap.com/#v=1&cam
+ pusid=171&sharepoitype=identifier&sharepoi=LA2101\nModule: M5B Interactive
+  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+ create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:030e53ebc33cd68ca1dc@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261005T134500
+DTEND;TZID=Europe/Amsterdam:20261005T173000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:CR 3H
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap CR 3H: https://use.mazemap.com/#v=1&campu
+ sid=171&sharepoitype=identifier&sharepoi=CRC3194\nModule: M5B Interactive 
+ Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ reate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3194
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:da1066c8f34033ab813d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261008T134500
+DTEND;TZID=Europe/Amsterdam:20261008T173000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:CI T100
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap CI T100: https://use.mazemap.com/#v=1&cam
+ pusid=171&sharepoitype=identifier&sharepoi=CIT100\nModule: M5B Interactive
+  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+ create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CIT100
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6fa7ddac5edbb96f69f0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261012T104500
+DTEND;TZID=Europe/Amsterdam:20261012T123000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:LA 2101
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap LA 2101: https://use.mazemap.com/#v=1&cam
+ pusid=171&sharepoitype=identifier&sharepoi=LA2101\nModule: M5B Interactive
+  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+ create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:63360a5a9e7b664a0ef0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261012T134500
+DTEND;TZID=Europe/Amsterdam:20261012T173000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:LA 2101
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap LA 2101: https://use.mazemap.com/#v=1&cam
+ pusid=171&sharepoitype=identifier&sharepoi=LA2101\nModule: M5B Interactive
+  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+ create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=LA2101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7c686a0e6a9677db4113@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261019T104500
+DTEND;TZID=Europe/Amsterdam:20261019T123000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:CR 3G
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap CR 3G: https://use.mazemap.com/#v=1&campu
+ sid=171&sharepoitype=identifier&sharepoi=CRC3190\nModule: M5B Interactive 
+ Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ reate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3190
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5998242d18b0dab4b8ce@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261019T134500
+DTEND;TZID=Europe/Amsterdam:20261019T173000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:CR 3G
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap CR 3G: https://use.mazemap.com/#v=1&campu
+ sid=171&sharepoitype=identifier&sharepoi=CRC3190\nModule: M5B Interactive 
+ Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ reate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3190
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2740558c809342b90d0e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261022T134500
+DTEND;TZID=Europe/Amsterdam:20261022T173000
+SUMMARY:Advanced 3D Modeling & Animation – Colstructie
+LOCATION:RA 2502
+DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
+ hers: M. A. Gómez Maureira\nMap RA 2502: https://use.mazemap.com/#v=1&cam
+ pusid=171&sharepoitype=identifier&sharepoi=RA2502\nModule: M5B Interactive
+  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+ create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2502
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

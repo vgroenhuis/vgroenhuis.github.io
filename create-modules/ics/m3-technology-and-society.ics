@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M3 Technology and Society
+X-WR-CALDESC:Educational activities of Technology and Society in Creative T
+ echnology module M3 Living and Working Tomorrow\, University of Twente\, f
+ rom TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:895abc2758b30f9d22be@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270209T154500
+DTEND;TZID=Europe/Amsterdam:20270209T173000
+SUMMARY:T&S – Hoorcollege
+LOCATION:WA 3
+DESCRIPTION:Technology and Society (202300037)\nHoorcollege\nTeachers: G.D.
+  Smit\nMap WA 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=WA143\nModule: M3 Living and Working Tomorrow\nFrom Time
+ Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=WA143
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6774cfa656961a6906fc@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270304T134500
+DTEND;TZID=Europe/Amsterdam:20270304T173000
+SUMMARY:T&S – Presentatie(s)
+LOCATION:HT 900
+DESCRIPTION:Technology and Society (202300037)\nPresentatie(s)\nTeachers: G
+ .D. Smit\nMap HT 900: https://use.mazemap.com/#v=1&campusid=171&sharepoity
+ pe=identifier&sharepoi=HCT900\nModule: M3 Living and Working Tomorrow\nFro
+ m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modu
+ les/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:92406696d82257230e91@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270318T134500
+DTEND;TZID=Europe/Amsterdam:20270318T173000
+SUMMARY:T&S – Werkcollege
+LOCATION:HT 900
+DESCRIPTION:Technology and Society (202300037)\nWerkcollege\nTeachers: G.D.
+  Smit\nMap HT 900: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=
+ identifier&sharepoi=HCT900\nModule: M3 Living and Working Tomorrow\nFrom T
+ imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9c46248dca907b3ba3e5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270401T134500
+DTEND;TZID=Europe/Amsterdam:20270401T173000
+SUMMARY:T&S – Werkcollege
+LOCATION:HT 900
+DESCRIPTION:Technology and Society (202300037)\nWerkcollege\nTeachers: G.D.
+  Smit\nMap HT 900: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=
+ identifier&sharepoi=HCT900\nModule: M3 Living and Working Tomorrow\nFrom T
+ imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

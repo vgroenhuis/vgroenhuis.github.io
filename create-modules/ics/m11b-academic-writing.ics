@@ -1,0 +1,318 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M11b Academic Writing
+X-WR-CALDESC:Educational activities of Academic Writing in Creative Technol
+ ogy module M11 CreaTive Explorations (quartile 3)\, University of Twente\,
+  from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a8dc1942295a1b990c09@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270204T084500
+DTEND;TZID=Europe/Amsterdam:20270204T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:afc334daf39af344df2c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270204T104500
+DTEND;TZID=Europe/Amsterdam:20270204T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bf88e5e57f3339379d3b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270211T084500
+DTEND;TZID=Europe/Amsterdam:20270211T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b64758ed8ccce6d467da@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270211T104500
+DTEND;TZID=Europe/Amsterdam:20270211T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2b04ddd2b0029d73c0bb@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270218T084500
+DTEND;TZID=Europe/Amsterdam:20270218T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e3efb35fba85cd49dd5b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270218T104500
+DTEND;TZID=Europe/Amsterdam:20270218T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1a1bd5a48be09bbd90d3@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270304T084500
+DTEND;TZID=Europe/Amsterdam:20270304T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:351499c759cd269cdd52@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270304T104500
+DTEND;TZID=Europe/Amsterdam:20270304T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1885607019998696cfbd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270311T084500
+DTEND;TZID=Europe/Amsterdam:20270311T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:CR 3E
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap CR 3E: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=CRC3182\nModule: M11 CreaTive Explorations (quartile 3)\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3182
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:abed783cba4c44e120da@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270311T104500
+DTEND;TZID=Europe/Amsterdam:20270311T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:108cd267137604668907@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270318T084500
+DTEND;TZID=Europe/Amsterdam:20270318T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:de2f8656846309ebc1ce@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270318T104500
+DTEND;TZID=Europe/Amsterdam:20270318T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:CR 3E
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap CR 3E: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=CRC3182\nModule: M11 CreaTive Explorations (quartile 3)\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3182
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c921622dd7b9b40dcc24@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270325T084500
+DTEND;TZID=Europe/Amsterdam:20270325T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:149bfaf628650ceba2b0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270325T104500
+DTEND;TZID=Europe/Amsterdam:20270325T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:366421ae0a3705b14837@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270401T084500
+DTEND;TZID=Europe/Amsterdam:20270401T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:45bf3180bc64a89c8d21@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270401T104500
+DTEND;TZID=Europe/Amsterdam:20270401T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dc07f88bcab878308e91@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270408T084500
+DTEND;TZID=Europe/Amsterdam:20270408T103000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:695ce7550301991023c4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270408T104500
+DTEND;TZID=Europe/Amsterdam:20270408T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 116
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 116: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH116\nModule: M11 CreaTive Explorations (quartile 3)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH116
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

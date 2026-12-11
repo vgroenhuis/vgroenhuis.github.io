@@ -229,6 +229,7 @@ td.today{box-shadow:inset 0 0 0 2.5px var(--accent)}
 .gate-new{align-self:flex-start;background:none;border:none;color:var(--accent-text);text-decoration:underline;font:inherit;font-size:12px;cursor:pointer;padding:0}
 .person-pick{display:flex;align-items:center;gap:8px;margin-top:6px;font-size:13px;color:var(--text-2);flex-wrap:wrap}
 .person-pick select{height:36px;border-radius:8px;border:0.5px solid var(--border-strong);background:var(--surface);color:var(--text);font:inherit;font-size:14px;padding:0 8px;max-width:100%}
+.sub-pick{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:14px}.sub-pick select{font:inherit;padding:4px 6px;max-width:100%}
 .sub-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:6px}
 .sub-btn{height:36px;border-radius:8px;border:0.5px solid var(--border-strong);background:var(--surface);color:var(--text);font:inherit;font-size:13px;padding:0 .75rem;cursor:pointer}
 .sub-btn:hover{background:var(--surface-2)}
@@ -330,6 +331,9 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
     modules.forEach(m => m.courses.forEach(c => { c.mine = acts.some(a => a.mine && a.code === c.code); }));
   }
   const MODMODE = !!DATA.moduleMode;
+  let subReady = false;
+  let URLP = new URLSearchParams();
+  try { URLP = new URLSearchParams(location.search); } catch(e){}
   let qSwitch = null, qLabel = null, qInfo = null;
   state.otherQ = false;
   try { state.otherQ = localStorage.getItem('te_otherq') === '1'; } catch(e){}
@@ -338,6 +342,10 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
   if (MODMODE){
     curModule = modList[0].code;
     try { const v = localStorage.getItem('te_module'); if (modList.some(m => m.code === v)) curModule = v; } catch(e){}
+    // A link such as ?module=M3&course=IPS opens that module with only those courses ticked.
+    const qm = (URLP.get('module') || '').trim().toLowerCase();
+    const hit = modList.find(m => m.code.toLowerCase() === qm);
+    if (hit) curModule = hit.code;
   }
   if (GROUP){
     let pi = Math.max(0, persons.findIndex(p => p.name === DATA.defaultPerson));
@@ -354,6 +362,25 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
     } catch(e){}
     if (v) state.checked.add(c.code);
   }));
+  const courseToken = c => ABBR[c.code] || ABBR_NAME[c.course] || c.code;
+  if (MODMODE && URLP.get('course')){
+    const m = modules.find(x => x.code === curModule);
+    const want = URLP.get('course').split(',').map(x => x.trim().toLowerCase()).filter(Boolean);
+    const pick = m ? m.courses.filter(c => want.some(w => w === c.code.toLowerCase() || w === c.course.toLowerCase() || w === courseToken(c).toLowerCase())) : [];
+    if (pick.length){
+      m.courses.forEach(c => state.checked.delete(c.code));
+      pick.forEach(c => state.checked.add(c.code));
+    }
+  }
+  // Keep the address bar in step with the module and course selection, so it can be copied and shared.
+  function syncUrl(){
+    if (!MODMODE) return;
+    const m = modules.find(x => x.code === curModule);
+    const on = m ? m.courses.filter(c => state.checked.has(c.code)) : [];
+    let q = '?module=' + encodeURIComponent(curModule);
+    if (m && on.length && on.length < m.courses.length) q += '&course=' + on.map(c => encodeURIComponent(courseToken(c))).join(',');
+    try { if (location.search !== q) history.replaceState(null, '', location.pathname + q + location.hash); } catch(e){}
+  }
 
   function abbrHint(c){
     const ab = ABBR[c.code];
@@ -639,7 +666,7 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
     Object.keys(viewBtns).forEach(k => viewBtns[k].setAttribute('aria-pressed', state.view === k));
     document.getElementById('wrap').classList.toggle('wide', state.view === 'acad');
     state.blockFilter = null;
-    if (MODMODE) updateQuartiles();
+    if (MODMODE){ updateQuartiles(); syncUrl(); if (subReady) fillSub(); }
     const inShown = d => state.shownRanges.some(([s0, e0]) => d >= s0 && d < e0);
     const visible = MODMODE
       ? acts.filter(a => a.modules.includes(curModule) && inShown(a.date) && state.checked.has(a.code) && matchesQuery(a, state.query))
@@ -1011,23 +1038,53 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
     syncToolbar();
   });
   function subName(){ return GROUP ? person.name : DATA.icsPerson; }
+  let subChoice = null, subChoiceFor = null;
+  function modCalendars(){
+    // [value, label, url, calendar name] for the current module and each of its courses
+    const e = ICS[curModule];
+    const m = modules.find(x => x.code === curModule);
+    if (!e || !m) return [];
+    const label = ((modList.find(x => x.code === curModule) || {}).label || curModule).replace(' (not yet scheduled)', '');
+    const list = [['module', 'Whole module: ' + label, e.module, label]];
+    m.courses.forEach(c => { if (e.courses[c.code]) list.push([c.code, c.course, e.courses[c.code], curModule.replace(/[ab]$/, '') + ' ' + c.course]); });
+    return list;
+  }
   function fillSub(){
-    const name = subName();
-    const url = ICS[name];
+    let url, calName, lead, picker = '';
+    if (MODMODE){
+      const cals = modCalendars();
+      if (cals.length){
+        const m = modules.find(x => x.code === curModule);
+        const on = m.courses.filter(c => state.checked.has(c.code));
+        const key = curModule + '|' + on.map(c => c.code).join(',');
+        // Follow the checkboxes: one course ticked offers that course's calendar, otherwise the whole module.
+        if (subChoiceFor !== key){ subChoiceFor = key; subChoice = on.length === 1 ? on[0].code : 'module'; }
+        const cur = cals.find(c => c[0] === subChoice) || cals[0];
+        [, , url, calName] = cur;
+        picker = '<label class="sub-pick">Calendar <select id="subPick">' + cals.map(c => '<option value="' + esc(c[0]) + '"' + (c === cur ? ' selected' : '') + '>' + esc(c[1]) + '</option>').join('') + '</select></label>';
+        lead = 'Subscribe to the educational activities of ' + esc(cur[0] === 'module' ? 'module ' + calName : cur[1] + ' (' + curModule.replace(/[ab]$/, '') + ')') + ' in your own calendar. Your calendar app checks this link for changes by itself.';
+      }
+    } else {
+      const name = subName();
+      url = ICS[name];
+      calName = 'Teaching ' + name;
+      lead = 'Subscribe to ' + esc(name) + '\'s teaching activities in your own calendar. Your calendar app checks this link for changes by itself.';
+    }
     subRow.hidden = !url;
     if (!url){ subPanel.hidden = true; subBtn.setAttribute('aria-expanded', 'false'); return; }
     const webcal = url.replace(/^https:/, 'webcal:');
-    const calName = 'Teaching ' + name;
     const google = 'https://calendar.google.com/calendar/render?cid=' + encodeURIComponent(webcal);
     const outlook = 'https://outlook.office.com/calendar/0/addfromweb?url=' + encodeURIComponent(url) + '&name=' + encodeURIComponent(calName);
     subPanel.innerHTML =
-      '<p class="lead">Subscribe to ' + esc(name) + '\'s teaching activities in your own calendar. Your calendar app checks this link for changes by itself.</p>' +
+      '<p class="lead">' + lead + '</p>' + picker +
       '<div class="sub-url"><input id="subUrl" readonly aria-label="Calendar subscription link" value="' + esc(url) + '"><button type="button" id="subCopy">Copy link</button></div>' +
       '<div class="sub-links"><a href="' + esc(outlook) + '" target="_blank" rel="noopener">Outlook (Microsoft 365)</a>' +
       '<a href="' + esc(google) + '" target="_blank" rel="noopener">Google Calendar</a>' +
       '<a href="' + esc(webcal) + '">Apple Calendar / Outlook desktop</a>' +
       '<a href="' + esc(url) + '" target="_blank" rel="noopener">Download .ics</a></div>' +
-      '<p>Elsewhere, add a calendar "from URL" or "from internet" and paste the link. Outlook refreshes every few hours, Google Calendar about once a day. Times are Dutch time; data from TimeEdit, updated ' + UPDATED + '.</p>';
+      '<p>Elsewhere, add a calendar "from URL" or "from internet" and paste the link. Outlook refreshes every few hours, Google Calendar about once a day. Times are Dutch time; data from TimeEdit, updated ' + UPDATED + ', refreshed weekly.</p>';
+    const pickSel = subPanel.querySelector('#subPick');
+    if (pickSel) pickSel.addEventListener('change', () => { subChoice = pickSel.value; fillSub(); });
     const copyBtn = subPanel.querySelector('#subCopy');
     const urlInput = subPanel.querySelector('#subUrl');
     copyBtn.addEventListener('click', () => {
@@ -1199,6 +1256,7 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "10
 
   if (!GROUP) headerEl.appendChild(subRow);
   headerEl.appendChild(subPanel);
+  subReady = true;
   fillSub();
   render();
 })();

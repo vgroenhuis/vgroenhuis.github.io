@@ -1,0 +1,479 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M3 Living and Working Tomorrow
+X-WR-CALDESC:Educational activities of Living and Working Tomorrow in Creat
+ ive Technology module M3 Living and Working Tomorrow\, University of Twent
+ e\, from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c36452bab0938ce9ac2a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270203T084500
+DTEND;TZID=Europe/Amsterdam:20270203T123000
+SUMMARY:LWT – Werkcollege
+LOCATION:GY 1.78 Learn-X + Inspire
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nWer
+ kcollege\nTeachers: F. Nijboer\nMap GY 1.78 Learn-X + Inspire: https://use
+ .mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=GY\nModule
+ : M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. htt
+ ps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=GY
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:36c8c3dd9bf09775e6f1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270204T134500
+DTEND;TZID=Europe/Amsterdam:20270204T173000
+SUMMARY:LWT – Colstructie
+LOCATION:HT 900
+DESCRIPTION:Living and Working Tomorrow (202400602)\nHuman Centred Design 2
+ 02400602\nColstructie\nTeachers: R.J. den Haan\nMap HT 900: https://use.ma
+ zemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCT900\nModul
+ e: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. ht
+ tps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3cf6e631533db7bf9cc6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270205T094500
+DTEND;TZID=Europe/Amsterdam:20270205T113000
+SUMMARY:LWT – Werkcollege
+LOCATION:GY 1.78 Learn-X + Inspire
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nWer
+ kcollege\nTeachers: F. Nijboer\nMap GY 1.78 Learn-X + Inspire: https://use
+ .mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=GY\nModule
+ : M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. htt
+ ps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=GY
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:13c3a14f383647765a49@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270208T084500
+DTEND;TZID=Europe/Amsterdam:20270208T123000
+SUMMARY:LWT – Project begeleid
+LOCATION:GY 1.78 Learn-X + Inspire
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject begeleid\nTeachers: F. Nijboer\nMap GY 1.78 Learn-X + Inspire: https:
+ //use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=GY\nM
+ odule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=GY
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:91c809472f6da77f54d2@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270209T084500
+DTEND;TZID=Europe/Amsterdam:20270209T123000
+SUMMARY:LWT – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject onbegeleid\nTeachers: F. Nijboer\nModule: M3 Living and Working Tomor
+ row\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ ate-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ea201b8903ab1984e36d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270211T134500
+DTEND;TZID=Europe/Amsterdam:20270211T173000
+SUMMARY:LWT – Colstructie
+LOCATION:SP 1
+DESCRIPTION:Living and Working Tomorrow (202400602)\nHuman Centred Design 2
+ 02400602\nColstructie\nTeachers: R.J. den Haan\nMap SP 1: https://use.maze
+ map.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SPC101\nModule:
+  M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. http
+ s://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ca13c899dc0cb887cbe8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270215T084500
+DTEND;TZID=Europe/Amsterdam:20270215T123000
+SUMMARY:LWT – Project begeleid
+LOCATION:GY 1.78 Learn-X + Inspire
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject begeleid\nTeachers: F. Nijboer\nMap GY 1.78 Learn-X + Inspire: https:
+ //use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=GY\nM
+ odule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=GY
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:35dc9bc3506575245bd1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270216T084500
+DTEND;TZID=Europe/Amsterdam:20270216T123000
+SUMMARY:LWT – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject onbegeleid\nTeachers: F. Nijboer\nModule: M3 Living and Working Tomor
+ row\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ ate-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:80a0392e0c73cf9e31bf@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270219T134500
+DTEND;TZID=Europe/Amsterdam:20270219T173000
+SUMMARY:LWT – Colstructie
+LOCATION:TL 3130
+DESCRIPTION:Living and Working Tomorrow (202400602)\nHuman Centred Design 2
+ 02400602\nColstructie\nTeachers: R.J. den Haan\nMap TL 3130: https://use.m
+ azemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TL3130\nModu
+ le: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3130
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a35957f3a04b8d9756@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270301T084500
+DTEND;TZID=Europe/Amsterdam:20270301T123000
+SUMMARY:LWT – Project begeleid
+LOCATION:GY 1.78 Learn-X + Inspire
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject begeleid\nTeachers: F. Nijboer\nMap GY 1.78 Learn-X + Inspire: https:
+ //use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=GY\nM
+ odule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=GY
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:06609774bcf55976575f@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270302T084500
+DTEND;TZID=Europe/Amsterdam:20270302T123000
+SUMMARY:LWT – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject onbegeleid\nTeachers: F. Nijboer\nModule: M3 Living and Working Tomor
+ row\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ ate-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:609eac9897cc67a94cd1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270305T134500
+DTEND;TZID=Europe/Amsterdam:20270305T173000
+SUMMARY:LWT – Colstructie
+LOCATION:HT 900
+DESCRIPTION:Living and Working Tomorrow (202400602)\nHuman Centred Design 2
+ 02400602\nColstructie\nTeachers: R.J. den Haan\nMap HT 900: https://use.ma
+ zemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCT900\nModul
+ e: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. ht
+ tps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:357b5d9250bf578a6d85@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270308T084500
+DTEND;TZID=Europe/Amsterdam:20270308T123000
+SUMMARY:LWT – Project begeleid
+LOCATION:GY 1.78 Learn-X + Inspire
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject begeleid\nTeachers: F. Nijboer\nMap GY 1.78 Learn-X + Inspire: https:
+ //use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=GY\nM
+ odule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=GY
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9d9d15f8cc23c0663fbe@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270309T084500
+DTEND;TZID=Europe/Amsterdam:20270309T123000
+SUMMARY:LWT – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject onbegeleid\nTeachers: F. Nijboer\nModule: M3 Living and Working Tomor
+ row\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ ate-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1c120fb241bdc81ea0cf@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270311T134500
+DTEND;TZID=Europe/Amsterdam:20270311T173000
+SUMMARY:LWT – Colstructie
+LOCATION:HT 900
+DESCRIPTION:Living and Working Tomorrow (202400602)\nHuman Centred Design 2
+ 02400602\nColstructie\nTeachers: R.J. den Haan\nMap HT 900: https://use.ma
+ zemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCT900\nModul
+ e: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. ht
+ tps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bd068e8395cc572d6a96@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270315T084500
+DTEND;TZID=Europe/Amsterdam:20270315T123000
+SUMMARY:LWT – Project begeleid
+LOCATION:GY 1.78 Learn-X + Inspire
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject begeleid\nTeachers: F. Nijboer\nMap GY 1.78 Learn-X + Inspire: https:
+ //use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=GY\nM
+ odule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=GY
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a9b4677704a6df3ea9ab@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270316T084500
+DTEND;TZID=Europe/Amsterdam:20270316T123000
+SUMMARY:LWT – Project onbegeleid
+LOCATION:**No Room Required
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject onbegeleid\nTeachers: F. Nijboer\nModule: M3 Living and Working Tomor
+ row\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ ate-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:68823397ba5d53072797@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270317T084500
+DTEND;TZID=Europe/Amsterdam:20270317T123000
+SUMMARY:LWT – Colstructie
+LOCATION:HT 900
+DESCRIPTION:Living and Working Tomorrow (202400602)\nHuman Centred Design 2
+ 02400602\nColstructie\nTeachers: R.J. den Haan\nMap HT 900: https://use.ma
+ zemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCT900\nModul
+ e: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. ht
+ tps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCT900
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7e52a22468a5a5af6df9@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270319T104500
+DTEND;TZID=Europe/Amsterdam:20270319T123000
+SUMMARY:LWT – Vragenuur
+LOCATION:OH 113
+DESCRIPTION:Living and Working Tomorrow (202400602)\nHuman Centred Design 2
+ 02400602\nVragenuur\nTeachers: R.J. den Haan\nMap OH 113: https://use.maze
+ map.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCOH113\nModule
+ : M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. htt
+ ps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH113
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fa636b802541a07708ef@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270322T084500
+DTEND;TZID=Europe/Amsterdam:20270322T123000
+SUMMARY:LWT – Project begeleid
+LOCATION:GY 1.78 Learn-X + Inspire
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject begeleid\nTeachers: F. Nijboer\nMap GY 1.78 Learn-X + Inspire: https:
+ //use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=GY\nM
+ odule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026
+ . https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=GY
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a0a898ad22a9d2e9ed67@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270323T084500
+DTEND;TZID=Europe/Amsterdam:20270323T123000
+SUMMARY:LWT – Project begeleid
+LOCATION:ZI A138
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject begeleid\nTeachers: F. Nijboer\nMap ZI A138: https://use.mazemap.com/
+ #v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: Mid-term 
+ Demomarkt\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated
+  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:698e8d8bf9c637e7984c@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270325T084500
+DTEND;TZID=Europe/Amsterdam:20270325T104500
+SUMMARY:LWT – Toets Chromebook
+LOCATION:Therm 2
+DESCRIPTION:Living and Working Tomorrow (202400602)\nHuman Centred Design 2
+ 02400602\nToets Chromebook\nTeachers: R.J. den Haan\nMap Therm 2: https://
+ use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TM101\n
+ Module: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 202
+ 6. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c6925140a0cb97f34d93@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270331T084500
+DTEND;TZID=Europe/Amsterdam:20270331T123000
+SUMMARY:LWT – Project onbegeleid
+LOCATION:ZI A138
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject onbegeleid\nTeachers: F. Nijboer\nMap ZI A138: https://use.mazemap.co
+ m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: Use eva
+ luation\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 0
+ 9 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:05b46af866d9a2365680@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270401T084500
+DTEND;TZID=Europe/Amsterdam:20270401T123000
+SUMMARY:LWT – Project onbegeleid
+LOCATION:ZI A138
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPro
+ ject onbegeleid\nTeachers: F. Nijboer\nMap ZI A138: https://use.mazemap.co
+ m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nNote: Use eva
+ luation\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 0
+ 9 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0803ec355c9e275a8e98@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270406T084500
+DTEND;TZID=Europe/Amsterdam:20270406T123000
+SUMMARY:LWT – Presentatie(s)
+LOCATION:CR 3G
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPre
+ sentatie(s)\nTeachers: F. Nijboer\nMap CR 3G: https://use.mazemap.com/#v=1
+ &campusid=171&sharepoitype=identifier&sharepoi=CRC3190\nModule: M3 Living 
+ and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenh
+ uis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3190
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c197680aaa1f8c6bf31d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270407T084500
+DTEND;TZID=Europe/Amsterdam:20270407T123000
+SUMMARY:LWT – Presentatie(s)
+LOCATION:CR 3H
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nPre
+ sentatie(s)\nTeachers: F. Nijboer\nMap CR 3H: https://use.mazemap.com/#v=1
+ &campusid=171&sharepoitype=identifier&sharepoi=CRC3194\nModule: M3 Living 
+ and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenh
+ uis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3194
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6789f31fc2d0ab0c64ae@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270408T154500
+DTEND;TZID=Europe/Amsterdam:20270408T173000
+SUMMARY:LWT – Toets Inzage
+LOCATION:CR 2G
+DESCRIPTION:Living and Working Tomorrow (202400602)\nHuman Centred Design 2
+ 02400602\nToets Inzage\nTeachers: R.J. den Haan\nMap CR 2G: https://use.ma
+ zemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2173\nModu
+ le: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. h
+ ttps://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC2173
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3104543e138b0949311e@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270412T134500
+DTEND;TZID=Europe/Amsterdam:20270412T173000
+SUMMARY:LWT – Overig onderwijs
+LOCATION:GY 1.86-1.88 Ideate
+DESCRIPTION:Living and Working Tomorrow (202400602)\nProject 202400602\nOve
+ rig onderwijs\nTeachers: F. Nijboer\nMap GY 1.86-1.88 Ideate: https://use.
+ mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=GY\nNote: D
+ emomarkt\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 
+ 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=GY
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e1f042ad3d01a14ac7d2@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270413T084500
+DTEND;TZID=Europe/Amsterdam:20270413T104500
+SUMMARY:LWT – Toets Chromebook
+LOCATION:Therm 2
+DESCRIPTION:Living and Working Tomorrow (202400602)\nHuman Centred Design 2
+ 02400602\nToets Chromebook\nTeachers: R.J. den Haan\nMap Therm 2: https://
+ use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TM101\n
+ Note: Resit\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updat
+ ed 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TM101
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

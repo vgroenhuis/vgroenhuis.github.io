@@ -1,0 +1,139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M7 Professional Development M7
+X-WR-CALDESC:Educational activities of Professional Development M7 in Creat
+ ive Technology module M7 Hands-on AI\, University of Twente\, from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4e23c711cea63556a2a4@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270208T134500
+DTEND;TZID=Europe/Amsterdam:20270208T173000
+SUMMARY:Professional Development M7 – Hoorcollege
+LOCATION:SP 3\, SP 4
+DESCRIPTION:Professional Development M7 (202300280)\nHoorcollege\nTeachers:
+  R.B.M. Oumenad\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&share
+ poitype=identifier&sharepoi=SPC102\nMap SP 4: https://use.mazemap.com/#v=1
+ &campusid=171&sharepoitype=identifier&sharepoi=SPC106\nModule: M7 Hands-on
+  AI\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ ate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=SPC102
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dacfce318cb985f6f538@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270212T084500
+DTEND;TZID=Europe/Amsterdam:20270212T123000
+SUMMARY:Professional Development M7 – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M7 (202300280)\nZelfstudie geen begele
+ iding\nTeachers: R.B.M. Oumenad\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9f7a171857abe1197d65@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270215T134500
+DTEND;TZID=Europe/Amsterdam:20270215T173000
+SUMMARY:Professional Development M7 – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M7 (202300280)\nZelfstudie geen begele
+ iding\nTeachers: R.B.M. Oumenad\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:aa18e2b1a4b6ec97377d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270301T134500
+DTEND;TZID=Europe/Amsterdam:20270301T173000
+SUMMARY:Professional Development M7 – Workshop
+LOCATION:RA 2231
+DESCRIPTION:Professional Development M7 (202300280)\nWorkshop\nTeachers: R.
+ B.M. Oumenad\nMap RA 2231: https://use.mazemap.com/#v=1&campusid=171&share
+ poitype=identifier&sharepoi=RA2231\nModule: M7 Hands-on AI\nFrom TimeEdit\
+ , updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2231
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4a1be93f1f0d899fac42@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270308T134500
+DTEND;TZID=Europe/Amsterdam:20270308T173000
+SUMMARY:Professional Development M7 – Workshop
+LOCATION:RA 2237
+DESCRIPTION:Professional Development M7 (202300280)\nWorkshop\nTeachers: R.
+ B.M. Oumenad\nMap RA 2237: https://use.mazemap.com/#v=1&campusid=171&share
+ poitype=identifier&sharepoi=RA2237\nModule: M7 Hands-on AI\nFrom TimeEdit\
+ , updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2237
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fda3442be2ad06e71ece@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270315T134500
+DTEND;TZID=Europe/Amsterdam:20270315T173000
+SUMMARY:Professional Development M7 – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M7 (202300280)\nZelfstudie geen begele
+ iding\nTeachers: R.B.M. Oumenad\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d4a7adf232053c68a4f1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270322T134500
+DTEND;TZID=Europe/Amsterdam:20270322T173000
+SUMMARY:Professional Development M7 – Zelfstudie geen begeleiding
+LOCATION:**No Room Required
+DESCRIPTION:Professional Development M7 (202300280)\nZelfstudie geen begele
+ iding\nTeachers: R.B.M. Oumenad\nModule: M7 Hands-on AI\nFrom TimeEdit\, u
+ pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7c2f6e34cb99efe1cfce@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270330T084500
+DTEND;TZID=Europe/Amsterdam:20270330T173000
+SUMMARY:Professional Development M7 – Presentatie(s)
+LOCATION:VR 212
+DESCRIPTION:Professional Development M7 (202300280)\nPresentatie(s)\nTeache
+ rs: R.B.M. Oumenad\nMap VR 212: https://use.mazemap.com/#v=1&campusid=171&
+ sharepoitype=identifier&sharepoi=VR212\nModule: M7 Hands-on AI\nFrom TimeE
+ dit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=VR212
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

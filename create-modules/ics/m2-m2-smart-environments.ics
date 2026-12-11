@@ -1,0 +1,270 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M2 M2 Smart Environments
+X-WR-CALDESC:Educational activities of M2 Smart Environments in Creative Te
+ chnology module M2 Smart Environments\, University of Twente\, from TimeEd
+ it
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:455a4cbd4dd85f0f9166@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261109T084500
+DTEND;TZID=Europe/Amsterdam:20261109T103000
+SUMMARY:M2 Smart Environments – Hoorcollege
+LOCATION:TL 3138
+DESCRIPTION:M2 Smart Environments (202000960)\nHoorcollege\nTeachers: M. Za
+ ngiabady\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=TL3138\nNote: Module introduction\nModule: M2 Smar
+ t Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.gi
+ thub.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5d2f9113ff4a13ba3888@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261113T134500
+DTEND;TZID=Europe/Amsterdam:20261113T153000
+SUMMARY:M2 Smart Environments – Werkcollege
+LOCATION:CR 3A
+DESCRIPTION:M2 Smart Environments (202000960)\nBuild-Up Physics\nWerkcolleg
+ e\nTeachers: E.L. de Weerd\nMap CR 3A: https://use.mazemap.com/#v=1&campus
+ id=171&sharepoitype=identifier&sharepoi=CRC3173\nModule: M2 Smart Environm
+ ents\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ eate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3173
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9b2a90b20b9270e0e498@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261113T134500
+DTEND;TZID=Europe/Amsterdam:20261113T173000
+SUMMARY:M2 Smart Environments – Werkcollege
+LOCATION:TL 3138
+DESCRIPTION:M2 Smart Environments (202000960)\nWerkcollege\nTeachers: *Teac
+ hing Assistant\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=TL3138\nNote: General tutorials\nModule: M2 
+ Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ s.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:44a1dea3b7a7379e0399@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261120T134500
+DTEND;TZID=Europe/Amsterdam:20261120T153000
+SUMMARY:M2 Smart Environments – Werkcollege
+LOCATION:HB 2F
+DESCRIPTION:M2 Smart Environments (202000960)\nBuild-Up Physics\nWerkcolleg
+ e\nTeachers: E.L. de Weerd\nMap HB 2F: https://use.mazemap.com/#v=1&campus
+ id=171&sharepoitype=identifier&sharepoi=CRB2011\nModule: M2 Smart Environm
+ ents\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ eate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2011
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b600282b7e8d5258d2a2@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261120T134500
+DTEND;TZID=Europe/Amsterdam:20261120T173000
+SUMMARY:M2 Smart Environments – Werkcollege
+LOCATION:TL 3138
+DESCRIPTION:M2 Smart Environments (202000960)\nWerkcollege\nTeachers: *Teac
+ hing Assistant\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=TL3138\nNote: General tutorials\nModule: M2 
+ Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ s.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a480c72bf4e783279e3d@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261127T104500
+DTEND;TZID=Europe/Amsterdam:20261127T123000
+SUMMARY:M2 Smart Environments – Werkcollege
+LOCATION:RA 3231
+DESCRIPTION:M2 Smart Environments (202000960)\nBuild-Up Physics\nWerkcolleg
+ e\nTeachers: E.L. de Weerd\nMap RA 3231: https://use.mazemap.com/#v=1&camp
+ usid=171&sharepoitype=identifier&sharepoi=RA3231\nModule: M2 Smart Environ
+ ments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ reate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA3231
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:21f753f1ae3d29ae6aa0@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261127T134500
+DTEND;TZID=Europe/Amsterdam:20261127T153000
+SUMMARY:M2 Smart Environments – Werkcollege
+LOCATION:RA 4336
+DESCRIPTION:M2 Smart Environments (202000960)\nBuild-Up Physics\nWerkcolleg
+ e\nTeachers: E.L. de Weerd\nMap RA 4336: https://use.mazemap.com/#v=1&camp
+ usid=171&sharepoitype=identifier&sharepoi=RA4336\nModule: M2 Smart Environ
+ ments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ reate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA4336
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7f23ba75867808de9dfd@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261127T134500
+DTEND;TZID=Europe/Amsterdam:20261127T173000
+SUMMARY:M2 Smart Environments – Werkcollege
+LOCATION:OH 113
+DESCRIPTION:M2 Smart Environments (202000960)\nWerkcollege\nTeachers: *Teac
+ hing Assistant\nMap OH 113: https://use.mazemap.com/#v=1&campusid=171&shar
+ epoitype=identifier&sharepoi=HCOH113\nNote: General tutorials\nModule: M2 
+ Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ s.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH113
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a164f8289d96da065124@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261204T134500
+DTEND;TZID=Europe/Amsterdam:20261204T153000
+SUMMARY:M2 Smart Environments – Werkcollege
+LOCATION:HB 2F
+DESCRIPTION:M2 Smart Environments (202000960)\nBuild-Up Physics\nWerkcolleg
+ e\nTeachers: E.L. de Weerd\nMap HB 2F: https://use.mazemap.com/#v=1&campus
+ id=171&sharepoitype=identifier&sharepoi=CRB2011\nModule: M2 Smart Environm
+ ents\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ eate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRB2011
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3a08563cbbdf55d0cb80@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261204T134500
+DTEND;TZID=Europe/Amsterdam:20261204T173000
+SUMMARY:M2 Smart Environments – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:M2 Smart Environments (202000960)\nWerkcollege\nTeachers: *Teac
+ hing Assistant\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=ZIA138\nNote: General tutorials\nModule: M2 
+ Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ s.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:57d832912c4967958f85@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261208T124500
+DTEND;TZID=Europe/Amsterdam:20261208T133000
+SUMMARY:M2 Smart Environments – Hoorcollege
+LOCATION:TL 3138
+DESCRIPTION:M2 Smart Environments (202000960)\nHoorcollege\nTeachers: M. Za
+ ngiabady\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&sharepoit
+ ype=identifier&sharepoi=TL3138\nNote: CRITEEC Panel meeting\nModule: M2 Sm
+ art Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=TL3138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c699a8389212a666212b@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261211T134500
+DTEND;TZID=Europe/Amsterdam:20261211T153000
+SUMMARY:M2 Smart Environments – Werkcollege
+LOCATION:CR 3A
+DESCRIPTION:M2 Smart Environments (202000960)\nBuild-Up Physics\nWerkcolleg
+ e\nTeachers: E.L. de Weerd\nMap CR 3A: https://use.mazemap.com/#v=1&campus
+ id=171&sharepoitype=identifier&sharepoi=CRC3173\nModule: M2 Smart Environm
+ ents\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ eate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3173
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6580a12331bfa6d4fcd1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261211T134500
+DTEND;TZID=Europe/Amsterdam:20261211T173000
+SUMMARY:M2 Smart Environments – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:M2 Smart Environments (202000960)\nWerkcollege\nTeachers: *Teac
+ hing Assistant\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=ZIA138\nNote: General tutorials\nModule: M2 
+ Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ s.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b82e4ca64e6b674447e8@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270108T134500
+DTEND;TZID=Europe/Amsterdam:20270108T173000
+SUMMARY:M2 Smart Environments – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:M2 Smart Environments (202000960)\nWerkcollege\nTeachers: *Teac
+ hing Assistant\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=ZIA138\nNote: General tutorials\nModule: M2 
+ Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ s.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c3ac4592a99d647f4786@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20270115T134500
+DTEND;TZID=Europe/Amsterdam:20270115T173000
+SUMMARY:M2 Smart Environments – Werkcollege
+LOCATION:ZI A138
+DESCRIPTION:M2 Smart Environments (202000960)\nWerkcollege\nTeachers: *Teac
+ hing Assistant\nMap ZI A138: https://use.mazemap.com/#v=1&campusid=171&sha
+ repoitype=identifier&sharepoi=ZIA138\nNote: General tutorials\nModule: M2 
+ Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ s.github.io/create-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=ZIA138
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vgroenhuis.github.io//Creative Technology modules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M11a Academic Writing
+X-WR-CALDESC:Educational activities of Academic Writing in Creative Technol
+ ogy module M11 CreaTive Explorations (quartile 1)\, University of Twente\,
+  from TimeEdit
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ef35775e53bdfd70d8a5@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260902T104500
+DTEND;TZID=Europe/Amsterdam:20260902T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:CR 3H
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap CR 3H: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=CRC3194\nModule: M11 CreaTive Explorations (quartile 1)\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3194
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6878e0928ba96a522050@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260909T104500
+DTEND;TZID=Europe/Amsterdam:20260909T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:CR 3H
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap CR 3H: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=CRC3194\nModule: M11 CreaTive Explorations (quartile 1)\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3194
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f30cc9354a720d162c7a@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260916T104500
+DTEND;TZID=Europe/Amsterdam:20260916T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:OH 113
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap OH 113: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=i
+ dentifier&sharepoi=HCOH113\nModule: M11 CreaTive Explorations (quartile 1)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=HCOH113
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8b1640daa5472cf2a9b1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260923T104500
+DTEND;TZID=Europe/Amsterdam:20260923T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:VR Audiozaal
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&sharepoi
+ type=identifier&sharepoi=VR101\nModule: M11 CreaTive Explorations (quartil
+ e 1)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ eate-modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=VR101
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:47f1d4391f86cc8befe1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20260930T104500
+DTEND;TZID=Europe/Amsterdam:20260930T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:CR 3H
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap CR 3H: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=CRC3194\nModule: M11 CreaTive Explorations (quartile 1)\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3194
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d74a8a3595739f6acba1@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261007T104500
+DTEND;TZID=Europe/Amsterdam:20261007T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:RA 2502
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap RA 2502: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=
+ identifier&sharepoi=RA2502\nModule: M11 CreaTive Explorations (quartile 1)
+ \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ -modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=RA2502
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c33715c45da330e32877@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261014T104500
+DTEND;TZID=Europe/Amsterdam:20261014T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:CR 3C
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=CRC3183\nModule: M11 CreaTive Explorations (quartile 1)\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3183
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5dd3566bb2a3e7e0f9e6@vgroenhuis.github.io
+DTSTAMP:20261211T123407Z
+DTSTART;TZID=Europe/Amsterdam:20261021T104500
+DTEND;TZID=Europe/Amsterdam:20261021T123000
+SUMMARY:Academic Writing – Werkcollege
+LOCATION:CR 3H
+DESCRIPTION:Academic Writing (202400421)\nWerkcollege\nTeachers: W.B. Tolle
+ naar\nMap CR 3H: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
+ entifier&sharepoi=CRC3194\nModule: M11 CreaTive Explorations (quartile 1)\
+ nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ modules/
+URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
+ poi=CRC3194
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
