@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b8f88d5f67bf7d38dd4d@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261112T154500
 DTEND;TZID=Europe/Amsterdam:20261112T173000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -37,14 +37,14 @@ LOCATION:TL 3138
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=TL3138\nModule: M2 Smart Environments\nFrom T
- imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ imeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1535353aebc7569a5708@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261119T104500
 DTEND;TZID=Europe/Amsterdam:20261119T123000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -52,14 +52,14 @@ LOCATION:CR 3C
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sharep
  oitype=identifier&sharepoi=CRC3183\nModule: M2 Smart Environments\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3183
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1476d2564672e3478412@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261119T134500
 DTEND;TZID=Europe/Amsterdam:20261119T173000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -67,14 +67,14 @@ LOCATION:SP 5
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap SP 5: https://use.mazemap.com/#v=1&campusid=171&sharepo
  itype=identifier&sharepoi=SPC110\nModule: M2 Smart Environments\nFrom Time
- Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ Edit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC110
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:13782ac5e02198039548@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261126T104500
 DTEND;TZID=Europe/Amsterdam:20261126T123000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -82,14 +82,14 @@ LOCATION:TL 3138
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=TL3138\nModule: M2 Smart Environments\nFrom T
- imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ imeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:99a61aa388155030a15c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261126T134500
 DTEND;TZID=Europe/Amsterdam:20261126T173000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -97,14 +97,14 @@ LOCATION:TL 3138
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=TL3138\nModule: M2 Smart Environments\nFrom T
- imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ imeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:feaadbf688f3cd5b5c32@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261203T104500
 DTEND;TZID=Europe/Amsterdam:20261203T123000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -112,14 +112,14 @@ LOCATION:TL 3138
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=TL3138\nModule: M2 Smart Environments\nFrom T
- imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ imeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9af9a6d2bdf8f4529f38@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261203T134500
 DTEND;TZID=Europe/Amsterdam:20261203T173000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -127,14 +127,14 @@ LOCATION:TL 3138
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=TL3138\nModule: M2 Smart Environments\nFrom T
- imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ imeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8f93524684b93a412ab8@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261210T104500
 DTEND;TZID=Europe/Amsterdam:20261210T123000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -142,14 +142,14 @@ LOCATION:CR 3C
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sharep
  oitype=identifier&sharepoi=CRC3183\nModule: M2 Smart Environments\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3183
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5e0496c613f65e6d0f56@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261210T134500
 DTEND;TZID=Europe/Amsterdam:20261210T173000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -157,14 +157,14 @@ LOCATION:TL 3138
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=TL3138\nModule: M2 Smart Environments\nFrom T
- imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ imeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:787cae26399371d7d413@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261217T104500
 DTEND;TZID=Europe/Amsterdam:20261217T123000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -172,14 +172,14 @@ LOCATION:TL 3138
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=TL3138\nModule: M2 Smart Environments\nFrom T
- imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ imeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:791cb4188a0c1ba45788@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261217T134500
 DTEND;TZID=Europe/Amsterdam:20261217T173000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -187,14 +187,14 @@ LOCATION:TL 3138
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=TL3138\nModule: M2 Smart Environments\nFrom T
- imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ imeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5a0d48b4f5481da19ca8@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270105T134500
 DTEND;TZID=Europe/Amsterdam:20270105T173000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -202,14 +202,14 @@ LOCATION:CR 3C
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap CR 3C: https://use.mazemap.com/#v=1&campusid=171&sharep
  oitype=identifier&sharepoi=CRC3183\nModule: M2 Smart Environments\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3183
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:044609ecaa6aef477904@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270112T134500
 DTEND;TZID=Europe/Amsterdam:20270112T173000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -217,14 +217,14 @@ LOCATION:TL 3138
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=TL3138\nModule: M2 Smart Environments\nFrom T
- imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ imeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4d23e89ce1bb901e0a@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270119T134500
 DTEND;TZID=Europe/Amsterdam:20270119T173000
 SUMMARY:Interactive Visualisation – Colstructie
@@ -232,14 +232,14 @@ LOCATION:TL 3138
 DESCRIPTION:Interactive Visualisation (202300041)\nColstructie\nTeachers: T
  .S.L. Bergsma\nMap TL 3138: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=TL3138\nModule: M2 Smart Environments\nFrom T
- imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ imeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9eb46ab3df2731645bc5@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270126T104500
 DTEND;TZID=Europe/Amsterdam:20270126T173000
 SUMMARY:Interactive Visualisation – Presentatie(s)
@@ -247,7 +247,7 @@ LOCATION:RA 3334
 DESCRIPTION:Interactive Visualisation (202300041)\nPresentatie(s)\nTeachers
  : T.S.L. Bergsma\nMap RA 3334: https://use.mazemap.com/#v=1&campusid=171&s
  harepoitype=identifier&sharepoi=RA3334\nModule: M2 Smart Environments\nFro
- m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modu
+ m TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modu
  les/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA3334
@@ -255,7 +255,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c16e94cfc603d43256e9@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270127T104500
 DTEND;TZID=Europe/Amsterdam:20270127T173000
 SUMMARY:Interactive Visualisation – Presentatie(s)
@@ -263,7 +263,7 @@ LOCATION:RA 3334
 DESCRIPTION:Interactive Visualisation (202300041)\nPresentatie(s)\nTeachers
  : T.S.L. Bergsma\nMap RA 3334: https://use.mazemap.com/#v=1&campusid=171&s
  harepoitype=identifier&sharepoi=RA3334\nModule: M2 Smart Environments\nFro
- m TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modu
+ m TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modu
  les/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA3334

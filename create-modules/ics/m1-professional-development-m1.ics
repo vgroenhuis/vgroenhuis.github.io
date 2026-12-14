@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:09cca40c9518013eca66@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260902T134500
 DTEND;TZID=Europe/Amsterdam:20260902T173000
 SUMMARY:Professional Development M1 – Hoorcollege
@@ -37,7 +37,7 @@ LOCATION:OH 115
 DESCRIPTION:Professional Development M1 (202200134)\nHoorcollege\nTeachers:
   D.S. Okonga - Halman\, P. Tuinman\nMap OH 115: https://use.mazemap.com/#v
  =1&campusid=171&sharepoitype=identifier&sharepoi=HCOH115\nModule: M1 Found
- ations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ ations of CreaTe\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.
  github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH115
@@ -45,7 +45,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1f3f5709dd61738d3a53@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260909T134500
 DTEND;TZID=Europe/Amsterdam:20260909T173000
 SUMMARY:Professional Development M1 – Hoorcollege
@@ -53,7 +53,7 @@ LOCATION:RA 2334
 DESCRIPTION:Professional Development M1 (202200134)\nHoorcollege\nTeachers:
   D.S. Okonga - Halman\, P. Tuinman\nMap RA 2334: https://use.mazemap.com/#
  v=1&campusid=171&sharepoitype=identifier&sharepoi=RA2334\nModule: M1 Found
- ations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ ations of CreaTe\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.
  github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2334
@@ -61,7 +61,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a403f40cb2db3408e590@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260916T134500
 DTEND;TZID=Europe/Amsterdam:20260916T173000
 SUMMARY:Professional Development M1 – Hoorcollege
@@ -69,7 +69,7 @@ LOCATION:RA 2504
 DESCRIPTION:Professional Development M1 (202200134)\nHoorcollege\nTeachers:
   D.S. Okonga - Halman\, P. Tuinman\nMap RA 2504: https://use.mazemap.com/#
  v=1&campusid=171&sharepoitype=identifier&sharepoi=RA2504\nModule: M1 Found
- ations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ ations of CreaTe\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.
  github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2504
@@ -77,7 +77,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:42c168b4c360ab63c4c9@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260923T134500
 DTEND;TZID=Europe/Amsterdam:20260923T173000
 SUMMARY:Professional Development M1 – Overig onderwijs
@@ -87,7 +87,7 @@ DESCRIPTION:Professional Development M1 (202200134)\nOverig onderwijs\nTeac
  m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2001\nMap HB 2E: h
  ttps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=
  CRB2009\nNote: Mentor Meeting Groups\nModule: M1 Foundations of CreaTe\nFr
- om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ om TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-mod
  ules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2001
@@ -95,7 +95,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9d9c8dffe8fd87e81f4f@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261007T134500
 DTEND;TZID=Europe/Amsterdam:20261007T173000
 SUMMARY:Professional Development M1 – Overig onderwijs
@@ -104,14 +104,14 @@ DESCRIPTION:Professional Development M1 (202200134)\nOverig onderwijs\nTeac
  hers: D.S. Okonga - Halman\, P. Tuinman\nMap HB 2E: https://use.mazemap.co
  m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2009\nNote: Mentor
   Meeting Groups\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated
-  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+  14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2009
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:54d43efa3204ee298add@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261014T134500
 DTEND;TZID=Europe/Amsterdam:20261014T173000
 SUMMARY:Professional Development M1 – Overig onderwijs
@@ -120,14 +120,14 @@ DESCRIPTION:Professional Development M1 (202200134)\nOverig onderwijs\nTeac
  hers: D.S. Okonga - Halman\, P. Tuinman\nMap HB 2E: https://use.mazemap.co
  m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2009\nNote: Mentor
   Meeting Groups\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated
-  09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+  14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2009
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d5c42010b8a7a7040ca1@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261020T104500
 DTEND;TZID=Europe/Amsterdam:20261020T123000
 SUMMARY:Professional Development M1 – Presentatie(s)
@@ -135,7 +135,7 @@ LOCATION:VR 212
 DESCRIPTION:Professional Development M1 (202200134)\nPresentatie(s)\nTeache
  rs: D.S. Okonga - Halman\, P. Tuinman\nMap VR 212: https://use.mazemap.com
  /#v=1&campusid=171&sharepoitype=identifier&sharepoi=VR212\nModule: M1 Foun
- dations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis
+ dations of CreaTe\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis
  .github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR212
@@ -143,7 +143,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ab43a63ec33965a32476@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261020T134500
 DTEND;TZID=Europe/Amsterdam:20261020T173000
 SUMMARY:Professional Development M1 – Presentatie(s)
@@ -151,7 +151,7 @@ LOCATION:HB 2E
 DESCRIPTION:Professional Development M1 (202200134)\nPresentatie(s)\nTeache
  rs: D.S. Okonga - Halman\, P. Tuinman\nMap HB 2E: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2009\nModule: M1 Fou
- ndations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ ndations of CreaTe\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhui
  s.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2009
@@ -159,7 +159,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8a641616a0fbcd74e0de@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261021T084500
 DTEND;TZID=Europe/Amsterdam:20261021T103000
 SUMMARY:Professional Development M1 – Presentatie(s)
@@ -167,7 +167,7 @@ LOCATION:VR 212
 DESCRIPTION:Professional Development M1 (202200134)\nPresentatie(s)\nTeache
  rs: D.S. Okonga - Halman\, P. Tuinman\nMap VR 212: https://use.mazemap.com
  /#v=1&campusid=171&sharepoitype=identifier&sharepoi=VR212\nModule: M1 Foun
- dations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis
+ dations of CreaTe\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis
  .github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR212
@@ -175,7 +175,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:451243765e19eee964c9@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261021T134500
 DTEND;TZID=Europe/Amsterdam:20261021T173000
 SUMMARY:Professional Development M1 – Presentatie(s)
@@ -183,7 +183,7 @@ LOCATION:VR 212
 DESCRIPTION:Professional Development M1 (202200134)\nPresentatie(s)\nTeache
  rs: D.S. Okonga - Halman\, P. Tuinman\nMap VR 212: https://use.mazemap.com
  /#v=1&campusid=171&sharepoitype=identifier&sharepoi=VR212\nModule: M1 Foun
- dations of CreaTe\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis
+ dations of CreaTe\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis
  .github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR212
@@ -191,7 +191,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:44e05942a11f880fa3a0@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261022T104500
 DTEND;TZID=Europe/Amsterdam:20261022T123000
 SUMMARY:Professional Development M1 – Presentatie(s)
@@ -200,7 +200,7 @@ DESCRIPTION:Professional Development M1 (202200134)\nPresentatie(s)\nTeache
  rs: D.S. Okonga - Halman\, P. Tuinman\nMap HB 2C: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2005\nMap HB 2E: htt
  ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CR
- B2009\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 20
+ B2009\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 14 Dec 20
  26. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2005
@@ -208,7 +208,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:64cb526210847c6c21fe@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261022T134500
 DTEND;TZID=Europe/Amsterdam:20261022T173000
 SUMMARY:Professional Development M1 – Presentatie(s)
@@ -217,7 +217,7 @@ DESCRIPTION:Professional Development M1 (202200134)\nPresentatie(s)\nTeache
  rs: D.S. Okonga - Halman\, P. Tuinman\nMap HB 2B: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2003\nMap HB 2C: htt
  ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CR
- B2005\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 09 Dec 20
+ B2005\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, updated 14 Dec 20
  26. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2003
@@ -225,7 +225,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d31418bc8e59773ce047@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261027T084500
 DTEND;TZID=Europe/Amsterdam:20261027T173000
 SUMMARY:Professional Development M1 – Presentatie(s)
@@ -235,7 +235,7 @@ DESCRIPTION:Professional Development M1 (202200134)\nPresentatie(s)\nTeache
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2005\nMap HB 2E: htt
  ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CR
  B2009\nNote: Repair\nModule: M1 Foundations of CreaTe\nFrom TimeEdit\, upd
- ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ ated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2005
 TRANSP:OPAQUE

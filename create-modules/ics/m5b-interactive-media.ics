@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:27246a48281a1558f4a5@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260831T094500
 DTEND;TZID=Europe/Amsterdam:20260831T123000
 SUMMARY:M5B Interactive Media – Hoorcollege
@@ -36,7 +36,7 @@ LOCATION:OH 115
 DESCRIPTION:M5B Interactive Media (202600255)\nHoorcollege\nTeachers: T.S.L
  . Bergsma\nMap OH 115: https://use.mazemap.com/#v=1&campusid=171&sharepoit
  ype=identifier&sharepoi=HCOH115\nNote: Kick-off\nModule: M5B Interactive M
- edia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ edia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cr
  eate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH115
@@ -44,7 +44,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:48a66502d481711f04d2@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260831T134500
 DTEND;TZID=Europe/Amsterdam:20260831T173000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -52,7 +52,7 @@ LOCATION:OH 115
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap OH 115: https://use.mazemap.com/#v=1&campusid=17
  1&sharepoitype=identifier&sharepoi=HCOH115\nModule: M5B Interactive Media\
- nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-
  modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH115
@@ -60,7 +60,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:46819220ab0d291c060c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260831T134500
 DTEND;TZID=Europe/Amsterdam:20260831T173000
 SUMMARY:MGETXR – Colstructie
@@ -68,14 +68,14 @@ LOCATION:OH 115
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap OH 115: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
  tifier&sharepoi=HCOH115\nModule: M5B Interactive Media\nFrom TimeEdit\, up
- dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ dated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH115
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aa016ab97cd9325c38c8@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260901T084500
 DTEND;TZID=Europe/Amsterdam:20260901T123000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -83,7 +83,7 @@ LOCATION:CR 3C
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\, T.S.L. Bergsma\nMap CR 3C: https://use.mazem
  ap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3183\nModule:
-  M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroe
+  M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroe
  nhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3183
@@ -91,7 +91,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:96674976b77b013d27d9@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260901T084500
 DTEND;TZID=Europe/Amsterdam:20260901T123000
 SUMMARY:Creative Composition – Colstructie
@@ -99,7 +99,7 @@ LOCATION:CR 3C
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: M. A. 
  Gómez Maureira\, T.S.L. Bergsma\nMap CR 3C: https://use.mazemap.com/#v=1&
  campusid=171&sharepoitype=identifier&sharepoi=CRC3183\nModule: M5B Interac
- tive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ tive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github
  .io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3183
@@ -107,7 +107,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:83166dad1b87fd8b41e2@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260901T134500
 DTEND;TZID=Europe/Amsterdam:20260901T173000
 SUMMARY:Game Design & Analysis – Colstructie
@@ -115,7 +115,7 @@ LOCATION:TL 3138
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: R.W.
   van Delden\, T.S.L. Bergsma\nMap TL 3138: https://use.mazemap.com/#v=1&ca
  mpusid=171&sharepoitype=identifier&sharepoi=TL3138\nModule: M5B Interactiv
- e Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io
+ e Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io
  /create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -123,7 +123,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:94e32580cb1cd2caa47e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260902T084500
 DTEND;TZID=Europe/Amsterdam:20260902T123000
 SUMMARY:Interactive Media Development – Colstructie
@@ -131,7 +131,7 @@ LOCATION:OH 111
 DESCRIPTION:Interactive Media Development (202600256)\nColstructie\nTeacher
  s: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap OH 111: h
  ttps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=
- HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 202
+ HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 202
  6. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -139,7 +139,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:42484abb07705acbd881@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260902T134500
 DTEND;TZID=Europe/Amsterdam:20260902T173000
 SUMMARY:Interactive Media Development – Project begeleid
@@ -147,7 +147,7 @@ LOCATION:CR 2K
 DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
  achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 2
  K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
- poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec
+ poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec
   2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -155,7 +155,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e4457bf91f3b6d1e5de0@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260903T084500
 DTEND;TZID=Europe/Amsterdam:20260903T123000
 SUMMARY:Interactive Media Development – Project begeleid
@@ -164,14 +164,14 @@ DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
  achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap LA 2
  310 + 2312: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identif
  ier&sharepoi=LA2310\nModule: M5B Interactive Media\nFrom TimeEdit\, update
- d 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ d 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2310
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:662631805a972a450908@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260903T134500
 DTEND;TZID=Europe/Amsterdam:20260903T173000
 SUMMARY:Interactive Media Development – Project begeleid
@@ -179,7 +179,7 @@ LOCATION:CR 2K
 DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
  achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 2
  K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
- poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec
+ poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec
   2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -187,7 +187,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:360f2c269d8761917e98@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260904T084500
 DTEND;TZID=Europe/Amsterdam:20260904T123000
 SUMMARY:Interactive Media Development – Project begeleid
@@ -195,7 +195,7 @@ LOCATION:CR 2K
 DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
  achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 2
  K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
- poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec
+ poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec
   2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -203,7 +203,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0aab0b0f40c550d23525@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260904T134500
 DTEND;TZID=Europe/Amsterdam:20260904T173000
 SUMMARY:Interactive Media Development – Presentatie(s)
@@ -211,7 +211,7 @@ LOCATION:ZI A138
 DESCRIPTION:Interactive Media Development (202600256)\nPresentatie(s)\nTeac
  hers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap ZI A13
  8: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
- poi=ZIA138\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 
+ poi=ZIA138\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 
  2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -219,7 +219,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:92136e05bf490291a242@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260907T104500
 DTEND;TZID=Europe/Amsterdam:20260907T123000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -227,7 +227,7 @@ LOCATION:OH 115
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap OH 115: https://use.mazemap.com/#v=1&campusid=17
  1&sharepoitype=identifier&sharepoi=HCOH115\nModule: M5B Interactive Media\
- nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-
  modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH115
@@ -235,7 +235,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6b4fbcfed72b71de8356@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260907T104500
 DTEND;TZID=Europe/Amsterdam:20260907T123000
 SUMMARY:MGETXR – Colstructie
@@ -243,14 +243,14 @@ LOCATION:OH 115
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap OH 115: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
  tifier&sharepoi=HCOH115\nModule: M5B Interactive Media\nFrom TimeEdit\, up
- dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ dated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH115
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:229e943bd2d50f7cab82@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260907T134500
 DTEND;TZID=Europe/Amsterdam:20260907T173000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -258,7 +258,7 @@ LOCATION:TL 3338
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap TL 3338: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=TL3338\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3338
@@ -266,7 +266,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9db90ccdd6152f57e412@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260907T134500
 DTEND;TZID=Europe/Amsterdam:20260907T173000
 SUMMARY:Creative Composition – Colstructie
@@ -274,14 +274,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:10c009c46333d68b45ef@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260908T104500
 DTEND;TZID=Europe/Amsterdam:20260908T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Hoorcollege
@@ -289,7 +289,7 @@ LOCATION:LA 2310 + 2312
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nHoorcolle
  ge\nTeachers: J. Goseling\nMap LA 2310 + 2312: https://use.mazemap.com/#v=
  1&campusid=171&sharepoitype=identifier&sharepoi=LA2310\nModule: M5B Intera
- ctive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.githu
+ ctive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.githu
  b.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2310
@@ -297,7 +297,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:76790ba40b9da301d198@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260908T134500
 DTEND;TZID=Europe/Amsterdam:20260908T153000
 SUMMARY:ProfDev – Hoorcollege
@@ -305,7 +305,7 @@ LOCATION:RA 2501
 DESCRIPTION:Professional Development M5B (202600262)\nHoorcollege\nTeachers
  : R.B.M. Oumenad\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&s
  harepoitype=identifier&sharepoi=RA2501\nNote: Kick-off\nModule: M5B Intera
- ctive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.githu
+ ctive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.githu
  b.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2501
@@ -313,7 +313,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:dd6b43d86765ae65093c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260908T154500
 DTEND;TZID=Europe/Amsterdam:20260908T173000
 SUMMARY:ProfDev – Hoorcollege
@@ -322,14 +322,14 @@ DESCRIPTION:Professional Development M5A (202400434)\nHoorcollege\nTeachers
  : R.B.M. Oumenad\nMap HB 2F: https://use.mazemap.com/#v=1&campusid=171&sha
  repoitype=identifier&sharepoi=CRB2011\nNote: Only for minor students\nModu
  le: M5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 
- 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2011
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5b7c07d79c8998fee1c3@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260908T154500
 DTEND;TZID=Europe/Amsterdam:20260908T173000
 SUMMARY:ProfDev – Hoorcollege
@@ -338,14 +338,14 @@ DESCRIPTION:Professional Development M5B (202600262)\nHoorcollege\nTeachers
  : R.B.M. Oumenad\nMap HB 2F: https://use.mazemap.com/#v=1&campusid=171&sha
  repoitype=identifier&sharepoi=CRB2011\nNote: Only for minor students\nModu
  le: M5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 
- 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2011
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:49653fb649e1b92b1efb@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260909T104500
 DTEND;TZID=Europe/Amsterdam:20260909T123000
 SUMMARY:Game Design & Analysis – Hoorcollege
@@ -353,7 +353,7 @@ LOCATION:OH 111
 DESCRIPTION:Game Design & Analysis (202600257)\nHoorcollege\nTeachers: R.W.
   van Delden\, T.S.L. Bergsma\nMap OH 111: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=HCOH111\nNote: Kick-off\nModule
- : M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ : M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -361,7 +361,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e8efeff7ed85a8d1880d@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260909T134500
 DTEND;TZID=Europe/Amsterdam:20260909T173000
 SUMMARY:Game Design & Analysis – Colstructie
@@ -369,14 +369,14 @@ LOCATION:CR 2K
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: R.W.
   van Delden\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sharepoi
  type=identifier&sharepoi=CRC2183\nModule: M5B Interactive Media\nFrom Time
- Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ Edit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d7f4bda2b8b5db6259e9@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260910T104500
 DTEND;TZID=Europe/Amsterdam:20260910T123000
 SUMMARY:Game Design & Analysis – Colstructie
@@ -384,7 +384,7 @@ LOCATION:CR 2K
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: T.S.
  L. Bergsma\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sharepoit
  ype=identifier&sharepoi=CRC2183\nNote: Analysis 1\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -392,7 +392,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:403f71268fa381c2ced8@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260910T134500
 DTEND;TZID=Europe/Amsterdam:20260910T173000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -400,7 +400,7 @@ LOCATION:RA 2502
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap RA 2502: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=RA2502\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2502
@@ -408,7 +408,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6e5d158ede45fca09efc@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260910T134500
 DTEND;TZID=Europe/Amsterdam:20260910T173000
 SUMMARY:Creative Composition – Colstructie
@@ -416,7 +416,7 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: R. Nie
  uwdorp\, T.S.L. Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&ca
  mpusid=171&sharepoitype=identifier&sharepoi=VR101\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
@@ -424,7 +424,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:470ac521cbcb00467a2c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260911T104500
 DTEND;TZID=Europe/Amsterdam:20260911T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Werkcollege
@@ -432,7 +432,7 @@ LOCATION:CR 2K
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nWerkcolle
  ge\nTeachers: J. Goseling\nMap CR 2K: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=CRC2183\nModule: M5B Interactive Me
- dia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ dia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cre
  ate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -440,7 +440,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cae11994bc9fdd6bb034@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260911T134500
 DTEND;TZID=Europe/Amsterdam:20260911T173000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -448,7 +448,7 @@ LOCATION:HT 1100
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap HT 1100: https://use.mazemap.com/#v=1&campusid=1
  71&sharepoitype=identifier&sharepoi=HCT1100\nModule: M5B Interactive Media
- \nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create
+ \nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create
  -modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCT1100
@@ -456,7 +456,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b50ac355812c9bd1b48d@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260911T134500
 DTEND;TZID=Europe/Amsterdam:20260911T173000
 SUMMARY:MGETXR – Colstructie
@@ -464,14 +464,14 @@ LOCATION:HT 1100
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap HT 1100: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ide
  ntifier&sharepoi=HCT1100\nModule: M5B Interactive Media\nFrom TimeEdit\, u
- pdated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ pdated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCT1100
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:34bafec9aec29563632c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260914T104500
 DTEND;TZID=Europe/Amsterdam:20260914T123000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -479,7 +479,7 @@ LOCATION:OH 115
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap OH 115: https://use.mazemap.com/#v=1&campusid=17
  1&sharepoitype=identifier&sharepoi=HCOH115\nModule: M5B Interactive Media\
- nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-
  modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH115
@@ -487,7 +487,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0b32ae737eb3ae377d5f@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260914T104500
 DTEND;TZID=Europe/Amsterdam:20260914T123000
 SUMMARY:MGETXR – Colstructie
@@ -495,14 +495,14 @@ LOCATION:OH 115
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap OH 115: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
  tifier&sharepoi=HCOH115\nModule: M5B Interactive Media\nFrom TimeEdit\, up
- dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ dated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH115
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c8279e676bc8afe8e961@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260914T134500
 DTEND;TZID=Europe/Amsterdam:20260914T173000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -510,7 +510,7 @@ LOCATION:TL 3138
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap TL 3138: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=TL3138\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -518,7 +518,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:adf9ec4fa229f715487b@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260914T134500
 DTEND;TZID=Europe/Amsterdam:20260914T173000
 SUMMARY:Creative Composition – Colstructie
@@ -526,14 +526,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:340ef8f6da7b98b1c0ba@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260915T104500
 DTEND;TZID=Europe/Amsterdam:20260915T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Hoorcollege
@@ -541,7 +541,7 @@ LOCATION:RA 3334
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nHoorcolle
  ge\nTeachers: J. Goseling\nMap RA 3334: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=RA3334\nModule: M5B Interactive M
- edia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ edia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cr
  eate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA3334
@@ -549,7 +549,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7d870dab925152a77b1d@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260915T134500
 DTEND;TZID=Europe/Amsterdam:20260915T173000
 SUMMARY:Game Design & Analysis – Colstructie
@@ -557,14 +557,14 @@ LOCATION:HT 900
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: R.W.
   van Delden\nMap HT 900: https://use.mazemap.com/#v=1&campusid=171&sharepo
  itype=identifier&sharepoi=HCT900\nModule: M5B Interactive Media\nFrom Time
- Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ Edit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCT900
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:18c49670f1cd2fd7f741@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260916T104500
 DTEND;TZID=Europe/Amsterdam:20260916T123000
 SUMMARY:Game Design & Analysis – Colstructie
@@ -572,7 +572,7 @@ LOCATION:OH 111
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: T.S.
  L. Bergsma\nMap OH 111: https://use.mazemap.com/#v=1&campusid=171&sharepoi
  type=identifier&sharepoi=HCOH111\nNote: Analysis 2\nModule: M5B Interactiv
- e Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io
+ e Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io
  /create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -580,7 +580,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:436e9e30b2fb15f9a495@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260916T134500
 DTEND;TZID=Europe/Amsterdam:20260916T153000
 SUMMARY:Game Design & Analysis – Colstructie
@@ -588,7 +588,7 @@ LOCATION:CR 2K
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: T.S.
  L. Bergsma\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sharepoit
  ype=identifier&sharepoi=CRC2183\nNote: Analysis 2\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -596,19 +596,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:25144fc9a237201870f2@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260916T154500
 DTEND;TZID=Europe/Amsterdam:20260916T173000
 SUMMARY:ProfDev – Zelfstudie geen begeleiding
 LOCATION:**No Room Required
 DESCRIPTION:Professional Development M5B (202600262)\nZelfstudie geen begel
  eiding\nTeachers: *Unsupervised\nModule: M5B Interactive Media\nFrom TimeE
- dit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ dit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:56c0d257764f9dcc3fed@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260917T104500
 DTEND;TZID=Europe/Amsterdam:20260917T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Werkcollege
@@ -616,7 +616,7 @@ LOCATION:OH 111
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nWerkcolle
  ge\nTeachers: J. Goseling\nMap OH 111: https://use.mazemap.com/#v=1&campus
  id=171&sharepoitype=identifier&sharepoi=HCOH111\nModule: M5B Interactive M
- edia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ edia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cr
  eate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -624,7 +624,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b487650c45eae57ceb6b@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260917T134500
 DTEND;TZID=Europe/Amsterdam:20260917T173000
 SUMMARY:Interactive Media Development – Colstructie
@@ -632,7 +632,7 @@ LOCATION:SP 5
 DESCRIPTION:Interactive Media Development (202600256)\nColstructie\nTeacher
  s: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap SP 5: htt
  ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SP
- C110\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. 
+ C110\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026. 
  https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC110
@@ -640,7 +640,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:297ab791d4dfed3d5df4@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260918T104500
 DTEND;TZID=Europe/Amsterdam:20260918T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Werkcollege
@@ -648,7 +648,7 @@ LOCATION:CR 2K
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nWerkcolle
  ge\nTeachers: J. Goseling\nMap CR 2K: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=CRC2183\nModule: M5B Interactive Me
- dia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ dia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cre
  ate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -656,7 +656,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9d36a479055a4fd2e5fb@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260918T134500
 DTEND;TZID=Europe/Amsterdam:20260918T173000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -664,7 +664,7 @@ LOCATION:SP 3
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&
  sharepoitype=identifier&sharepoi=SPC102\nModule: M5B Interactive Media\nFr
- om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ om TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-mod
  ules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC102
@@ -672,7 +672,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:195c915438cb14eed964@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260918T134500
 DTEND;TZID=Europe/Amsterdam:20260918T173000
 SUMMARY:MGETXR – Colstructie
@@ -680,14 +680,14 @@ LOCATION:SP 3
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap SP 3: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identi
  fier&sharepoi=SPC102\nModule: M5B Interactive Media\nFrom TimeEdit\, updat
- ed 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ ed 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC102
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ed2bdc5a4b46ca7f00ca@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260921T104500
 DTEND;TZID=Europe/Amsterdam:20260921T123000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -695,7 +695,7 @@ LOCATION:OH 111
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap OH 111: https://use.mazemap.com/#v=1&campusid=17
  1&sharepoitype=identifier&sharepoi=HCOH111\nModule: M5B Interactive Media\
- nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-
  modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -703,7 +703,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5084ab008da84badb1da@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260921T104500
 DTEND;TZID=Europe/Amsterdam:20260921T123000
 SUMMARY:MGETXR – Colstructie
@@ -711,14 +711,14 @@ LOCATION:OH 111
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap OH 111: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
  tifier&sharepoi=HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, up
- dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ dated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7d9d5a7e9fc6017e7c6c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260921T134500
 DTEND;TZID=Europe/Amsterdam:20260921T173000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -726,7 +726,7 @@ LOCATION:CR 3H
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap CR 3H: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=CRC3194\nModule: M5B Interactive 
- Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/c
  reate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3194
@@ -734,7 +734,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eeb6bcfa30d4e36e4c9d@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260921T134500
 DTEND;TZID=Europe/Amsterdam:20260921T173000
 SUMMARY:Creative Composition – Colstructie
@@ -742,14 +742,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9fe2d18ce7f96908d5e2@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260922T104500
 DTEND;TZID=Europe/Amsterdam:20260922T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Hoorcollege
@@ -757,7 +757,7 @@ LOCATION:RA 2334
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nHoorcolle
  ge\nTeachers: J. Goseling\nMap RA 2334: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=RA2334\nModule: M5B Interactive M
- edia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ edia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cr
  eate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2334
@@ -765,7 +765,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:edd266f34551cb45bd9b@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260922T134500
 DTEND;TZID=Europe/Amsterdam:20260922T173000
 SUMMARY:Game Design & Analysis – Zelfstudie met begeleiding
@@ -773,7 +773,7 @@ LOCATION:CR 2K
 DESCRIPTION:Game Design & Analysis (202600257)\nZelfstudie met begeleiding\
  nTeachers: R.W. van Delden\, T.S.L. Bergsma\nMap CR 2K: https://use.mazema
  p.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2183\nModule: 
- M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroen
+ M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroen
  huis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -781,7 +781,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ed1c3cdff1392e26f8cc@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260923T084500
 DTEND;TZID=Europe/Amsterdam:20260923T173000
 SUMMARY:Game Design & Analysis – Presentatie(s)
@@ -789,7 +789,7 @@ LOCATION:ZI A138
 DESCRIPTION:Game Design & Analysis (202600257)\nPresentatie(s)\nTeachers: R
  .W. van Delden\, T.S.L. Bergsma\nMap ZI A138: https://use.mazemap.com/#v=1
  &campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5B Interac
- tive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ tive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github
  .io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -797,7 +797,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2ec7f82612484966935a@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260924T104500
 DTEND;TZID=Europe/Amsterdam:20260924T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Werkcollege
@@ -805,7 +805,7 @@ LOCATION:RA 3334
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nWerkcolle
  ge\nTeachers: J. Goseling\nMap RA 3334: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=RA3334\nModule: M5B Interactive M
- edia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ edia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cr
  eate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA3334
@@ -813,7 +813,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:15a53aa072ea7a438297@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260924T134500
 DTEND;TZID=Europe/Amsterdam:20260924T173000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -821,7 +821,7 @@ LOCATION:CR 2L
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap CR 2L: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=CRC2178\nModule: M5B Interactive 
- Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/c
  reate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2178
@@ -829,7 +829,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8d0fd19443d2b9219ebc@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260924T134500
 DTEND;TZID=Europe/Amsterdam:20260924T173000
 SUMMARY:Creative Composition – Colstructie
@@ -837,7 +837,7 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: R. Nie
  uwdorp\, T.S.L. Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&ca
  mpusid=171&sharepoitype=identifier&sharepoi=VR101\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
@@ -845,7 +845,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ab74022815940cb446a8@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260925T104500
 DTEND;TZID=Europe/Amsterdam:20260925T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Werkcollege
@@ -853,7 +853,7 @@ LOCATION:CR 2K
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nWerkcolle
  ge\nTeachers: J. Goseling\nMap CR 2K: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=CRC2183\nModule: M5B Interactive Me
- dia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ dia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cre
  ate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -861,7 +861,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d418421c5b27b8a12fbc@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260925T134500
 DTEND;TZID=Europe/Amsterdam:20260925T173000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -869,7 +869,7 @@ LOCATION:CR 2K
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171
  &sharepoitype=identifier&sharepoi=CRC2183\nModule: M5B Interactive Media\n
- From TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-m
+ From TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-m
  odules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -877,7 +877,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7855bc577bd7a6ed6791@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260925T134500
 DTEND;TZID=Europe/Amsterdam:20260925T173000
 SUMMARY:MGETXR – Colstructie
@@ -885,14 +885,14 @@ LOCATION:CR 2K
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ident
  ifier&sharepoi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, upd
- ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ ated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:edd3e97861273b7bfe8a@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260928T104500
 DTEND;TZID=Europe/Amsterdam:20260928T123000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -900,7 +900,7 @@ LOCATION:CR 2K
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171
  &sharepoitype=identifier&sharepoi=CRC2183\nModule: M5B Interactive Media\n
- From TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-m
+ From TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-m
  odules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -908,7 +908,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7e406d044e193a8725b1@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260928T104500
 DTEND;TZID=Europe/Amsterdam:20260928T123000
 SUMMARY:MGETXR – Colstructie
@@ -916,14 +916,14 @@ LOCATION:CR 2K
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ident
  ifier&sharepoi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, upd
- ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ ated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d3a67d987ea90aa8fcef@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260928T134500
 DTEND;TZID=Europe/Amsterdam:20260928T173000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -931,7 +931,7 @@ LOCATION:LA 2101
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap LA 2101: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=LA2101\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2101
@@ -939,7 +939,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:47d7b40dd44c559a1b66@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260928T134500
 DTEND;TZID=Europe/Amsterdam:20260928T173000
 SUMMARY:Creative Composition – Colstructie
@@ -947,14 +947,14 @@ LOCATION:OH 210
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap OH 210: https://use.mazemap.com/#v=1&campusid=171&sharepoity
  pe=identifier&sharepoi=HCOH210\nModule: M5B Interactive Media\nFrom TimeEd
- it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ it\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH210
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:340b118ed71e55e08995@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260929T104500
 DTEND;TZID=Europe/Amsterdam:20260929T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Hoorcollege
@@ -962,7 +962,7 @@ LOCATION:RA 2334
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nHoorcolle
  ge\nTeachers: J. Goseling\nMap RA 2334: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=RA2334\nModule: M5B Interactive M
- edia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ edia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cr
  eate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2334
@@ -970,7 +970,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0353c99c4e4f70cb51d2@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260929T134500
 DTEND;TZID=Europe/Amsterdam:20260929T173000
 SUMMARY:Game Design & Analysis – Colstructie
@@ -978,14 +978,14 @@ LOCATION:CR 2K
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: R.W.
   van Delden\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sharepoi
  type=identifier&sharepoi=CRC2183\nModule: M5B Interactive Media\nFrom Time
- Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ Edit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a5819815a588ca07817d@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260930T084500
 DTEND;TZID=Europe/Amsterdam:20260930T123000
 SUMMARY:Game Design & Analysis – Colstructie
@@ -993,7 +993,7 @@ LOCATION:RA 2334
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: T.S.
  L. Bergsma\nMap RA 2334: https://use.mazemap.com/#v=1&campusid=171&sharepo
  itype=identifier&sharepoi=RA2334\nNote: Experience Day\nModule: M5B Intera
- ctive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.githu
+ ctive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.githu
  b.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2334
@@ -1001,19 +1001,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d775d1388be41cf80d80@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260930T104500
 DTEND;TZID=Europe/Amsterdam:20260930T123000
 SUMMARY:ProfDev – Zelfstudie geen begeleiding
 LOCATION:**No Room Required
 DESCRIPTION:Professional Development M5B (202600262)\nZelfstudie geen begel
  eiding\nTeachers: *Unsupervised\nModule: M5B Interactive Media\nFrom TimeE
- dit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ dit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:83cf5df8531e6f89e869@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260930T123000
 DTEND;TZID=Europe/Amsterdam:20260930T134500
 SUMMARY:Game Design & Analysis – Colstructie
@@ -1021,14 +1021,14 @@ LOCATION:RA 2334
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: T.S.
  L. Bergsma\nMap RA 2334: https://use.mazemap.com/#v=1&campusid=171&sharepo
  itype=identifier&sharepoi=RA2334\nModule: M5B Interactive Media\nFrom Time
- Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ Edit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2334
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b497f53382070d8d6f17@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260930T134500
 DTEND;TZID=Europe/Amsterdam:20260930T173000
 SUMMARY:Game Design & Analysis – Colstructie
@@ -1036,7 +1036,7 @@ LOCATION:RA 2334
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: T.S.
  L. Bergsma\nMap RA 2334: https://use.mazemap.com/#v=1&campusid=171&sharepo
  itype=identifier&sharepoi=RA2334\nNote: Experience Day\nModule: M5B Intera
- ctive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.githu
+ ctive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.githu
  b.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2334
@@ -1044,19 +1044,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:87f5473229c340d23ec3@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260930T134500
 DTEND;TZID=Europe/Amsterdam:20260930T173000
 SUMMARY:ProfDev – Zelfstudie geen begeleiding
 LOCATION:**No Room Required
 DESCRIPTION:Professional Development M5B (202600262)\nZelfstudie geen begel
  eiding\nTeachers: *Unsupervised\nModule: M5B Interactive Media\nFrom TimeE
- dit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ dit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:33c74473dd4cd4191545@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261001T104500
 DTEND;TZID=Europe/Amsterdam:20261001T123000
 SUMMARY:Game Design & Analysis – Colstructie
@@ -1064,7 +1064,7 @@ LOCATION:OH 111
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: T.S.
  L. Bergsma\nMap OH 111: https://use.mazemap.com/#v=1&campusid=171&sharepoi
  type=identifier&sharepoi=HCOH111\nNote: Analysis 3\nModule: M5B Interactiv
- e Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io
+ e Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io
  /create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -1072,7 +1072,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8d3ba9d8b4e051b04043@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261001T134500
 DTEND;TZID=Europe/Amsterdam:20261001T173000
 SUMMARY:Interactive Media Development – Colstructie
@@ -1080,7 +1080,7 @@ LOCATION:CR 3C
 DESCRIPTION:Interactive Media Development (202600256)\nColstructie\nTeacher
  s: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 3C: ht
  tps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=C
- RC3183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026
+ RC3183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026
  . https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3183
@@ -1088,7 +1088,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d9e097885b0e96387a7c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261002T104500
 DTEND;TZID=Europe/Amsterdam:20261002T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Werkcollege
@@ -1096,7 +1096,7 @@ LOCATION:CR 2K
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nWerkcolle
  ge\nTeachers: J. Goseling\nMap CR 2K: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=CRC2183\nModule: M5B Interactive Me
- dia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ dia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cre
  ate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -1104,7 +1104,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d948f1324a6329b31956@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261002T134500
 DTEND;TZID=Europe/Amsterdam:20261002T173000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -1112,7 +1112,7 @@ LOCATION:CR 2K
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171
  &sharepoitype=identifier&sharepoi=CRC2183\nModule: M5B Interactive Media\n
- From TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-m
+ From TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-m
  odules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -1120,7 +1120,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:db1c6915f97629c389d3@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261002T134500
 DTEND;TZID=Europe/Amsterdam:20261002T173000
 SUMMARY:MGETXR – Colstructie
@@ -1128,14 +1128,14 @@ LOCATION:CR 2K
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ident
  ifier&sharepoi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, upd
- ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ ated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:adfc150a61616b7618bd@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261005T104500
 DTEND;TZID=Europe/Amsterdam:20261005T123000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -1143,7 +1143,7 @@ LOCATION:LA 2101
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap LA 2101: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=LA2101\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2101
@@ -1151,7 +1151,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:030e53ebc33cd68ca1dc@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261005T134500
 DTEND;TZID=Europe/Amsterdam:20261005T173000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -1159,7 +1159,7 @@ LOCATION:CR 3H
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap CR 3H: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=CRC3194\nModule: M5B Interactive 
- Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/c
  reate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3194
@@ -1167,7 +1167,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:31bc771a84265d485a15@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261005T134500
 DTEND;TZID=Europe/Amsterdam:20261005T173000
 SUMMARY:Creative Composition – Colstructie
@@ -1175,14 +1175,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5547a4069eb367501fc3@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261006T104500
 DTEND;TZID=Europe/Amsterdam:20261006T123000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -1190,7 +1190,7 @@ LOCATION:SP 2
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap SP 2: https://use.mazemap.com/#v=1&campusid=171&
  sharepoitype=identifier&sharepoi=SPC105\nModule: M5B Interactive Media\nFr
- om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ om TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-mod
  ules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC105
@@ -1198,7 +1198,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8e1afc82846b044de904@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261006T104500
 DTEND;TZID=Europe/Amsterdam:20261006T123000
 SUMMARY:MGETXR – Colstructie
@@ -1206,14 +1206,14 @@ LOCATION:SP 2
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap SP 2: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identi
  fier&sharepoi=SPC105\nModule: M5B Interactive Media\nFrom TimeEdit\, updat
- ed 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ ed 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC105
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a4959c82b75d75104edf@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261006T134500
 DTEND;TZID=Europe/Amsterdam:20261006T173000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -1221,7 +1221,7 @@ LOCATION:LA 2310 + 2312
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap LA 2310 + 2312: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=LA2310\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2310
@@ -1229,7 +1229,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0a0533b48bd37f517029@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261006T134500
 DTEND;TZID=Europe/Amsterdam:20261006T173000
 SUMMARY:MGETXR – Colstructie
@@ -1237,14 +1237,14 @@ LOCATION:LA 2310 + 2312
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap LA 2310 + 2312: https://use.mazemap.com/#v=1&campusid=171&sharepoit
  ype=identifier&sharepoi=LA2310\nModule: M5B Interactive Media\nFrom TimeEd
- it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ it\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2310
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:75c445afe3d274648438@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261007T104500
 DTEND;TZID=Europe/Amsterdam:20261007T123000
 SUMMARY:Game Design & Analysis – Colstructie
@@ -1252,7 +1252,7 @@ LOCATION:OH 111
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: T.S.
  L. Bergsma\nMap OH 111: https://use.mazemap.com/#v=1&campusid=171&sharepoi
  type=identifier&sharepoi=HCOH111\nNote: Analysis 4\nModule: M5B Interactiv
- e Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io
+ e Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io
  /create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -1260,7 +1260,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:03535b5bc4db77e2cbda@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261007T124500
 DTEND;TZID=Europe/Amsterdam:20261007T133000
 SUMMARY:M5B Interactive Media – Overig onderwijs
@@ -1268,7 +1268,7 @@ LOCATION:OH 111
 DESCRIPTION:M5B Interactive Media (202600255)\nOverig onderwijs\nMap OH 111
  : https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharep
  oi=HCOH111\nNote: CRITEEC Panel meeting\nModule: M5B Interactive Media\nFr
- om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ om TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-mod
  ules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -1276,7 +1276,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9a522c1ae9b343303cbf@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261007T134500
 DTEND;TZID=Europe/Amsterdam:20261007T173000
 SUMMARY:Game Design & Analysis – Colstructie
@@ -1284,14 +1284,14 @@ LOCATION:CR 2K
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: R.W.
   van Delden\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sharepoi
  type=identifier&sharepoi=CRC2183\nModule: M5B Interactive Media\nFrom Time
- Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ Edit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d2bf87fbcbf86f68f534@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261008T084500
 DTEND;TZID=Europe/Amsterdam:20261008T103000
 SUMMARY:Game Design & Analysis – Toets Chromebook
@@ -1299,7 +1299,7 @@ LOCATION:Therm 2
 DESCRIPTION:Game Design & Analysis (202600257)\nToets Chromebook\nTeachers:
   R.W. van Delden\, T.S.L. Bergsma\nMap Therm 2: https://use.mazemap.com/#v
  =1&campusid=171&sharepoitype=identifier&sharepoi=TM101\nModule: M5B Intera
- ctive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.githu
+ ctive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.githu
  b.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TM101
@@ -1307,7 +1307,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:da1066c8f34033ab813d@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261008T134500
 DTEND;TZID=Europe/Amsterdam:20261008T173000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -1315,7 +1315,7 @@ LOCATION:CI T100
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap CI T100: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=CIT100\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CIT100
@@ -1323,7 +1323,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3a80ed3d3bf8864db732@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261008T134500
 DTEND;TZID=Europe/Amsterdam:20261008T173000
 SUMMARY:Creative Composition – Colstructie
@@ -1331,7 +1331,7 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: R. Nie
  uwdorp\, T.S.L. Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&ca
  mpusid=171&sharepoitype=identifier&sharepoi=VR101\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
@@ -1339,7 +1339,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2f3febb8bf2232025206@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261009T104500
 DTEND;TZID=Europe/Amsterdam:20261009T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Werkcollege
@@ -1347,7 +1347,7 @@ LOCATION:CR 2K
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nWerkcolle
  ge\nTeachers: J. Goseling\nMap CR 2K: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=CRC2183\nModule: M5B Interactive Me
- dia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ dia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cre
  ate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -1355,19 +1355,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6c94b78adeb75486cf88@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261009T134500
 DTEND;TZID=Europe/Amsterdam:20261009T173000
 SUMMARY:ProfDev – Zelfstudie geen begeleiding
 LOCATION:**No Room Required
 DESCRIPTION:Professional Development M5B (202600262)\nZelfstudie geen begel
  eiding\nTeachers: *Unsupervised\nModule: M5B Interactive Media\nFrom TimeE
- dit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ dit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6fa7ddac5edbb96f69f0@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261012T104500
 DTEND;TZID=Europe/Amsterdam:20261012T123000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -1375,7 +1375,7 @@ LOCATION:LA 2101
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap LA 2101: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=LA2101\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2101
@@ -1383,7 +1383,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c771cb5aa1f66977077e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261012T104500
 DTEND;TZID=Europe/Amsterdam:20261012T123000
 SUMMARY:Creative Composition – Colstructie
@@ -1391,14 +1391,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:63360a5a9e7b664a0ef0@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261012T134500
 DTEND;TZID=Europe/Amsterdam:20261012T173000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -1406,7 +1406,7 @@ LOCATION:LA 2101
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap LA 2101: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=LA2101\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2101
@@ -1414,7 +1414,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:351b5f5e4e6e8cb87c65@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261012T134500
 DTEND;TZID=Europe/Amsterdam:20261012T173000
 SUMMARY:Creative Composition – Colstructie
@@ -1422,14 +1422,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3adb8177ae06a5cd8841@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261013T104500
 DTEND;TZID=Europe/Amsterdam:20261013T123000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -1437,7 +1437,7 @@ LOCATION:OH 113
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap OH 113: https://use.mazemap.com/#v=1&campusid=17
  1&sharepoitype=identifier&sharepoi=HCOH113\nModule: M5B Interactive Media\
- nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-
+ nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-
  modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH113
@@ -1445,7 +1445,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ab9de3adf1ec22144520@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261013T104500
 DTEND;TZID=Europe/Amsterdam:20261013T123000
 SUMMARY:MGETXR – Colstructie
@@ -1453,14 +1453,14 @@ LOCATION:OH 113
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap OH 113: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=iden
  tifier&sharepoi=HCOH113\nModule: M5B Interactive Media\nFrom TimeEdit\, up
- dated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ dated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH113
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:92bfafa89465cea4ec79@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261013T134500
 DTEND;TZID=Europe/Amsterdam:20261013T173000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -1468,7 +1468,7 @@ LOCATION:LA 2310 + 2312
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap LA 2310 + 2312: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=LA2310\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2310
@@ -1476,7 +1476,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1450ebd388b85af12f65@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261013T134500
 DTEND;TZID=Europe/Amsterdam:20261013T173000
 SUMMARY:MGETXR – Colstructie
@@ -1484,14 +1484,14 @@ LOCATION:LA 2310 + 2312
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap LA 2310 + 2312: https://use.mazemap.com/#v=1&campusid=171&sharepoit
  ype=identifier&sharepoi=LA2310\nModule: M5B Interactive Media\nFrom TimeEd
- it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ it\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2310
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:baeebaa34bc202dd50a0@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261014T104500
 DTEND;TZID=Europe/Amsterdam:20261014T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Werkcollege
@@ -1499,7 +1499,7 @@ LOCATION:OH 111
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nWerkcolle
  ge\nTeachers: J. Goseling\nMap OH 111: https://use.mazemap.com/#v=1&campus
  id=171&sharepoitype=identifier&sharepoi=HCOH111\nModule: M5B Interactive M
- edia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ edia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cr
  eate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -1507,7 +1507,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d2be7dd322ee09846aa4@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261014T134500
 DTEND;TZID=Europe/Amsterdam:20261014T153000
 SUMMARY:Game Design & Analysis – Toets Inzage
@@ -1515,7 +1515,7 @@ LOCATION:CR 2G
 DESCRIPTION:Game Design & Analysis (202600257)\nToets Inzage\nTeachers: R.W
  . van Delden\, T.S.L. Bergsma\nMap CR 2G: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=CRC2173\nModule: M5B Interactiv
- e Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io
+ e Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io
  /create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2173
@@ -1523,7 +1523,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e93aee8ba8f767d9bddb@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261014T154500
 DTEND;TZID=Europe/Amsterdam:20261014T173000
 SUMMARY:Game Design & Analysis – Colstructie
@@ -1531,7 +1531,7 @@ LOCATION:OH 111
 DESCRIPTION:Game Design & Analysis (202600257)\nColstructie\nTeachers: T.S.
  L. Bergsma\nMap OH 111: https://use.mazemap.com/#v=1&campusid=171&sharepoi
  type=identifier&sharepoi=HCOH111\nNote: Experience Day resit\nModule: M5B 
- Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis
+ Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis
  .github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -1539,7 +1539,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:85cff81eede5302d8a55@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261015T084500
 DTEND;TZID=Europe/Amsterdam:20261015T104500
 SUMMARY:Maths for 3D Graphics & Game Development – Toets Schriftelijk
@@ -1547,7 +1547,7 @@ LOCATION:Therm 2
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nToets Sch
  riftelijk\nTeachers: J. Goseling\, L.H. van der Meer\nMap Therm 2: https:/
  /use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TM101\
- nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https
+ nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026. https
  ://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TM101
@@ -1555,7 +1555,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ce97b73700be80645d53@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261015T134500
 DTEND;TZID=Europe/Amsterdam:20261015T173000
 SUMMARY:Interactive Media Development – Colstructie
@@ -1563,7 +1563,7 @@ LOCATION:TL 3138
 DESCRIPTION:Interactive Media Development (202600256)\nColstructie\nTeacher
  s: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap TL 3138: 
  https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi
- =TL3138\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 202
+ =TL3138\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 202
  6. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -1571,7 +1571,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:002a160527acced33d31@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261016T104500
 DTEND;TZID=Europe/Amsterdam:20261016T123000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -1579,7 +1579,7 @@ LOCATION:CR 2K
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171
  &sharepoitype=identifier&sharepoi=CRC2183\nModule: M5B Interactive Media\n
- From TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-m
+ From TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-m
  odules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -1587,7 +1587,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8d997b10fe8ee4fe9e29@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261016T104500
 DTEND;TZID=Europe/Amsterdam:20261016T123000
 SUMMARY:MGETXR – Colstructie
@@ -1595,14 +1595,14 @@ LOCATION:CR 2K
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ident
  ifier&sharepoi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, upd
- ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ ated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1b5bd429d943a88da2ee@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261016T134500
 DTEND;TZID=Europe/Amsterdam:20261016T173000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -1610,7 +1610,7 @@ LOCATION:CR 2K
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171
  &sharepoitype=identifier&sharepoi=CRC2183\nModule: M5B Interactive Media\n
- From TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-m
+ From TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-m
  odules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -1618,7 +1618,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e4df62c218023cb4aa86@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261016T134500
 DTEND;TZID=Europe/Amsterdam:20261016T173000
 SUMMARY:MGETXR – Colstructie
@@ -1626,14 +1626,14 @@ LOCATION:CR 2K
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ident
  ifier&sharepoi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, upd
- ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ ated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aec12e944c5f5efd5e83@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261019T084500
 DTEND;TZID=Europe/Amsterdam:20261019T173000
 SUMMARY:ProfDev – Presentatie(s)
@@ -1641,7 +1641,7 @@ LOCATION:HB 2E
 DESCRIPTION:Professional Development M5B (202600262)\nPresentatie(s)\nTeach
  ers: R.B.M. Oumenad\nMap HB 2E: https://use.mazemap.com/#v=1&campusid=171&
  sharepoitype=identifier&sharepoi=CRB2009\nModule: M5B Interactive Media\nF
- rom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mo
+ rom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-mo
  dules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2009
@@ -1649,7 +1649,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7c686a0e6a9677db4113@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261019T104500
 DTEND;TZID=Europe/Amsterdam:20261019T123000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -1657,7 +1657,7 @@ LOCATION:CR 3G
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap CR 3G: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=CRC3190\nModule: M5B Interactive 
- Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/c
  reate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3190
@@ -1665,7 +1665,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3d3b1acd1695e1080404@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261019T104500
 DTEND;TZID=Europe/Amsterdam:20261019T123000
 SUMMARY:Creative Composition – Colstructie
@@ -1673,14 +1673,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5998242d18b0dab4b8ce@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261019T134500
 DTEND;TZID=Europe/Amsterdam:20261019T173000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -1688,7 +1688,7 @@ LOCATION:CR 3G
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap CR 3G: https://use.mazemap.com/#v=1&campu
  sid=171&sharepoitype=identifier&sharepoi=CRC3190\nModule: M5B Interactive 
- Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/c
  reate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3190
@@ -1696,7 +1696,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cd527562c41e2b9e662b@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261019T134500
 DTEND;TZID=Europe/Amsterdam:20261019T173000
 SUMMARY:Creative Composition – Colstructie
@@ -1704,14 +1704,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9333e83a863fa6dc1e3b@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261020T104500
 DTEND;TZID=Europe/Amsterdam:20261020T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Werkcollege
@@ -1719,7 +1719,7 @@ LOCATION:OH 111
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nWerkcolle
  ge\nTeachers: J. Goseling\nMap OH 111: https://use.mazemap.com/#v=1&campus
  id=171&sharepoitype=identifier&sharepoi=HCOH111\nModule: M5B Interactive M
- edia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ edia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cr
  eate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -1727,7 +1727,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:41c4e9f71d8e3bd5a43c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261020T134500
 DTEND;TZID=Europe/Amsterdam:20261020T173000
 SUMMARY:Game Engine Tech & XR Dev – Colstructie
@@ -1735,7 +1735,7 @@ LOCATION:CR 2K
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nColstructie\nTeachers: M
  . A. Gómez Maureira\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171
  &sharepoitype=identifier&sharepoi=CRC2183\nModule: M5B Interactive Media\n
- From TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-m
+ From TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-m
  odules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -1743,7 +1743,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a22a26a5a0635cfe07d8@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261020T134500
 DTEND;TZID=Europe/Amsterdam:20261020T173000
 SUMMARY:MGETXR – Colstructie
@@ -1751,14 +1751,14 @@ LOCATION:CR 2K
 DESCRIPTION:MGETXR (202600054)\nColstructie\nTeachers: M. A. Gómez Maureir
  a\nMap CR 2K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=ident
  ifier&sharepoi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, upd
- ated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ ated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a92072cf9013d7929364@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261021T084500
 DTEND;TZID=Europe/Amsterdam:20261021T173000
 SUMMARY:ProfDev – Presentatie(s)
@@ -1766,7 +1766,7 @@ LOCATION:HB 2E
 DESCRIPTION:Professional Development M5B (202600262)\nPresentatie(s)\nTeach
  ers: R.B.M. Oumenad\nMap HB 2E: https://use.mazemap.com/#v=1&campusid=171&
  sharepoitype=identifier&sharepoi=CRB2009\nModule: M5B Interactive Media\nF
- rom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mo
+ rom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-mo
  dules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2009
@@ -1774,7 +1774,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f5d04ab1997130be8a4e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261021T134500
 DTEND;TZID=Europe/Amsterdam:20261021T153000
 SUMMARY:Game Design & Analysis – Toets Chromebook
@@ -1782,7 +1782,7 @@ LOCATION:Therm 2
 DESCRIPTION:Game Design & Analysis (202600257)\nToets Chromebook\nTeachers:
   R.W. van Delden\, T.S.L. Bergsma\nMap Therm 2: https://use.mazemap.com/#v
  =1&campusid=171&sharepoitype=identifier&sharepoi=TM101\nNote: Resit\nModul
- e: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgr
+ e: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgr
  oenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TM101
@@ -1790,7 +1790,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3dea4937050cb178dfae@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261022T094500
 DTEND;TZID=Europe/Amsterdam:20261022T103000
 SUMMARY:Maths for 3D Graphics & Game Development – Toets Inzage
@@ -1798,7 +1798,7 @@ LOCATION:SP 5
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nToets Inz
  age\nTeachers: J. Goseling\nMap SP 5: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=SPC110\nModule: M5B Interactive Med
- ia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/crea
+ ia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/crea
  te-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC110
@@ -1806,7 +1806,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:89fa19d50536081074f6@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261022T104500
 DTEND;TZID=Europe/Amsterdam:20261022T123000
 SUMMARY:Maths for 3D Graphics & Game Development – Werkcollege
@@ -1814,7 +1814,7 @@ LOCATION:SP 5
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nWerkcolle
  ge\nTeachers: J. Goseling\nMap SP 5: https://use.mazemap.com/#v=1&campusid
  =171&sharepoitype=identifier&sharepoi=SPC110\nModule: M5B Interactive Medi
- a\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ a\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/creat
  e-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC110
@@ -1822,7 +1822,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2740558c809342b90d0e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261022T134500
 DTEND;TZID=Europe/Amsterdam:20261022T173000
 SUMMARY:Advanced 3D Modeling & Animation – Colstructie
@@ -1830,7 +1830,7 @@ LOCATION:RA 2502
 DESCRIPTION:Advanced 3D Modeling & Animation (202600258)\nColstructie\nTeac
  hers: M. A. Gómez Maureira\nMap RA 2502: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=RA2502\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2502
@@ -1838,7 +1838,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f3f4848e4dc25cd20b9d@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261022T134500
 DTEND;TZID=Europe/Amsterdam:20261022T173000
 SUMMARY:Creative Composition – Colstructie
@@ -1846,14 +1846,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6f0f5d5d348b6a0ccde8@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261023T134500
 DTEND;TZID=Europe/Amsterdam:20261023T153000
 SUMMARY:Game Design & Analysis – Toets Schriftelijk
@@ -1861,7 +1861,7 @@ LOCATION:SP 3
 DESCRIPTION:Game Design & Analysis (202600257)\nToets Schriftelijk\nTeacher
  s: R.W. van Delden\, T.S.L. Bergsma\nMap SP 3: https://use.mazemap.com/#v=
  1&campusid=171&sharepoitype=identifier&sharepoi=SPC102\nNote: Resit\nModul
- e: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgr
+ e: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgr
  oenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC102
@@ -1869,7 +1869,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:794a0053491bca59aefb@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261026T104500
 DTEND;TZID=Europe/Amsterdam:20261026T123000
 SUMMARY:Interactive Media Development – Colstructie
@@ -1877,7 +1877,7 @@ LOCATION:OH 111
 DESCRIPTION:Interactive Media Development (202600256)\nColstructie\nTeacher
  s: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap OH 111: h
  ttps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=
- HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 202
+ HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 202
  6. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -1885,7 +1885,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0d1447d92ded6d7cb8ca@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261026T134500
 DTEND;TZID=Europe/Amsterdam:20261026T173000
 SUMMARY:Game Engine Tech & XR Dev – Presentatie(s)
@@ -1893,7 +1893,7 @@ LOCATION:RA 2237
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nPresentatie(s)\nTeachers
  : M. A. Gómez Maureira\nMap RA 2237: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=RA2237\nModule: M5B Interactive Med
- ia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/crea
+ ia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/crea
  te-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2237
@@ -1901,7 +1901,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:de6c166babf222979bb5@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261026T134500
 DTEND;TZID=Europe/Amsterdam:20261026T173000
 SUMMARY:Interactive Media Development – Project begeleid
@@ -1909,7 +1909,7 @@ LOCATION:CR 2K
 DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
  achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 2
  K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
- poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec
+ poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec
   2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -1917,7 +1917,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fea5eb670c0f64fa8622@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261026T134500
 DTEND;TZID=Europe/Amsterdam:20261026T173000
 SUMMARY:MGETXR – Presentatie(s)
@@ -1925,14 +1925,14 @@ LOCATION:RA 2237
 DESCRIPTION:MGETXR (202600054)\nPresentatie(s)\nTeachers: M. A. Gómez Maur
  eira\nMap RA 2237: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=
  identifier&sharepoi=RA2237\nModule: M5B Interactive Media\nFrom TimeEdit\,
-  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+  updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2237
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b05867f1800d841cd2dd@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261027T084500
 DTEND;TZID=Europe/Amsterdam:20261027T173000
 SUMMARY:Interactive Media Development – Project begeleid
@@ -1940,7 +1940,7 @@ LOCATION:CR 2K
 DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
  achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 2
  K: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
- poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec
+ poi=CRC2183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec
   2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2183
@@ -1948,7 +1948,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d0fc923193a14fa94a68@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261027T134500
 DTEND;TZID=Europe/Amsterdam:20261027T173000
 SUMMARY:Game Engine Tech & XR Dev – Presentatie(s)
@@ -1956,7 +1956,7 @@ LOCATION:CR 3B
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nPresentatie(s)\nTeachers
  : M. A. Gómez Maureira\nMap CR 3B: https://use.mazemap.com/#v=1&campusid=
  171&sharepoitype=identifier&sharepoi=CRC3175\nModule: M5B Interactive Medi
- a\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/creat
+ a\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/creat
  e-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3175
@@ -1964,7 +1964,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:21cf6dbdf4b7f59528b1@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261027T134500
 DTEND;TZID=Europe/Amsterdam:20261027T173000
 SUMMARY:MGETXR – Presentatie(s)
@@ -1972,14 +1972,14 @@ LOCATION:CR 3B
 DESCRIPTION:MGETXR (202600054)\nPresentatie(s)\nTeachers: M. A. Gómez Maur
  eira\nMap CR 3B: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=id
  entifier&sharepoi=CRC3175\nModule: M5B Interactive Media\nFrom TimeEdit\, 
- updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3175
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:38ad4754da885a3daa0c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261028T084500
 DTEND;TZID=Europe/Amsterdam:20261028T173000
 SUMMARY:Interactive Media Development – Project begeleid
@@ -1987,7 +1987,7 @@ LOCATION:OH 111
 DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
  achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap OH 1
  11: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&shar
- epoi=HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 De
+ epoi=HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 De
  c 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -1995,7 +1995,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:89d12ed9123b20ebf9d4@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261028T134500
 DTEND;TZID=Europe/Amsterdam:20261028T173000
 SUMMARY:Game Engine Tech & XR Dev – Presentatie(s)
@@ -2003,7 +2003,7 @@ LOCATION:LA 2312
 DESCRIPTION:Game Engine Tech & XR Dev (202600261)\nPresentatie(s)\nTeachers
  : M. A. Gómez Maureira\nMap LA 2312: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=LA2312\nModule: M5B Interactive Med
- ia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/crea
+ ia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/crea
  te-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2312
@@ -2011,7 +2011,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:97a00444c94f39851280@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261028T134500
 DTEND;TZID=Europe/Amsterdam:20261028T173000
 SUMMARY:MGETXR – Presentatie(s)
@@ -2019,14 +2019,14 @@ LOCATION:LA 2312
 DESCRIPTION:MGETXR (202600054)\nPresentatie(s)\nTeachers: M. A. Gómez Maur
  eira\nMap LA 2312: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=
  identifier&sharepoi=LA2312\nModule: M5B Interactive Media\nFrom TimeEdit\,
-  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+  updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2312
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ddf0fbb812098690139b@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261029T084500
 DTEND;TZID=Europe/Amsterdam:20261029T173000
 SUMMARY:Interactive Media Development – Project begeleid
@@ -2035,14 +2035,14 @@ DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
  achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap LA 2
  310 + 2312: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identif
  ier&sharepoi=LA2310\nModule: M5B Interactive Media\nFrom TimeEdit\, update
- d 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ d 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2310
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7aea334405ece1bcd15a@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261029T084500
 DTEND;TZID=Europe/Amsterdam:20261029T104500
 SUMMARY:Maths for 3D Graphics & Game Development – Toets Schriftelijk
@@ -2050,7 +2050,7 @@ LOCATION:SC 1
 DESCRIPTION:Maths for 3D Graphics & Game Development (202600260)\nToets Sch
  riftelijk\nTeachers: J. Goseling\, L.H. van der Meer\nMap SC 1: https://us
  e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SC012\nNo
- te: Resit\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2
+ te: Resit\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 2
  026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SC012
@@ -2058,7 +2058,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5208a2170da88dbab104@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261029T134500
 DTEND;TZID=Europe/Amsterdam:20261029T173000
 SUMMARY:Creative Composition – Presentatie(s)
@@ -2066,14 +2066,14 @@ LOCATION:RA 1501
 DESCRIPTION:Creative Composition (202600259)\nPresentatie(s)\nTeachers: T.S
  .L. Bergsma\nMap RA 1501: https://use.mazemap.com/#v=1&campusid=171&sharep
  oitype=identifier&sharepoi=RA1501\nModule: M5B Interactive Media\nFrom Tim
- eEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ eEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA1501
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:683485ed2c2cae97334e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261030T084500
 DTEND;TZID=Europe/Amsterdam:20261030T173000
 SUMMARY:Interactive Media Development – Project begeleid
@@ -2082,14 +2082,14 @@ DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
  achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap LA 2
  310 + 2312: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identif
  ier&sharepoi=LA2310\nModule: M5B Interactive Media\nFrom TimeEdit\, update
- d 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ d 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=LA2310
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:195ef7d38e7c155ed2bd@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261102T084500
 DTEND;TZID=Europe/Amsterdam:20261102T173000
 SUMMARY:Interactive Media Development – Project begeleid
@@ -2097,7 +2097,7 @@ LOCATION:OH 111
 DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
  achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap OH 1
  11: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&shar
- epoi=HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 De
+ epoi=HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 De
  c 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -2105,7 +2105,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8c8c4d58299b5a33c208@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261103T084500
 DTEND;TZID=Europe/Amsterdam:20261103T173000
 SUMMARY:Interactive Media Development – Project begeleid
@@ -2113,7 +2113,7 @@ LOCATION:CR 3C
 DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
  achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap CR 3
  C: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
- poi=CRC3183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec
+ poi=CRC3183\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec
   2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3183
@@ -2121,7 +2121,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:dafccb856d43ee659931@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261104T084500
 DTEND;TZID=Europe/Amsterdam:20261104T173000
 SUMMARY:Interactive Media Development – Project begeleid
@@ -2129,7 +2129,7 @@ LOCATION:OH 111
 DESCRIPTION:Interactive Media Development (202600256)\nProject begeleid\nTe
  achers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap OH 1
  11: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&shar
- epoi=HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 De
+ epoi=HCOH111\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 De
  c 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111
@@ -2137,7 +2137,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3076c7c40106d7ddeb9b@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261105T084500
 DTEND;TZID=Europe/Amsterdam:20261105T173000
 SUMMARY:Interactive Media Development – Presentatie(s)
@@ -2145,7 +2145,7 @@ LOCATION:RA 2504
 DESCRIPTION:Interactive Media Development (202600256)\nPresentatie(s)\nTeac
  hers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap RA 250
  4: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
- poi=RA2504\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 
+ poi=RA2504\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 
  2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2504
@@ -2153,7 +2153,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:83aa69bfd77e25eef29a@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261105T084500
 DTEND;TZID=Europe/Amsterdam:20261105T123000
 SUMMARY:ProfDev – Presentatie(s)
@@ -2161,7 +2161,7 @@ LOCATION:RA 2334
 DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
  ers: R.B.M. Oumenad\nMap RA 2334: https://use.mazemap.com/#v=1&campusid=17
  1&sharepoitype=identifier&sharepoi=RA2334\nModule: M5A Smart Technology\, 
- M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroen
+ M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroen
  huis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2334
@@ -2169,7 +2169,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2f15e1e98b6e4257aaf5@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261105T084500
 DTEND;TZID=Europe/Amsterdam:20261105T123000
 SUMMARY:ProfDev – Presentatie(s)
@@ -2177,7 +2177,7 @@ LOCATION:RA 2334
 DESCRIPTION:Professional Development M5B (202600262)\nPresentatie(s)\nTeach
  ers: R.B.M. Oumenad\nMap RA 2334: https://use.mazemap.com/#v=1&campusid=17
  1&sharepoitype=identifier&sharepoi=RA2334\nModule: M5A Smart Technology\, 
- M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroen
+ M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroen
  huis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2334
@@ -2185,7 +2185,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:89ebcccbfc29c5f97803@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261105T134500
 DTEND;TZID=Europe/Amsterdam:20261105T173000
 SUMMARY:ProfDev – Presentatie(s)
@@ -2194,7 +2194,7 @@ DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
  ers: R.B.M. Oumenad\nMap RA 3237: https://use.mazemap.com/#v=1&campusid=17
  1&sharepoitype=identifier&sharepoi=RA3237\nMap RA 3334: https://use.mazema
  p.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA3334\nModule: M
- 5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 09 De
+ 5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 14 De
  c 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA3237
@@ -2202,7 +2202,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1a604934e0ad404f33b7@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261105T134500
 DTEND;TZID=Europe/Amsterdam:20261105T173000
 SUMMARY:ProfDev – Presentatie(s)
@@ -2211,7 +2211,7 @@ DESCRIPTION:Professional Development M5B (202600262)\nPresentatie(s)\nTeach
  ers: R.B.M. Oumenad\nMap RA 3237: https://use.mazemap.com/#v=1&campusid=17
  1&sharepoitype=identifier&sharepoi=RA3237\nMap RA 3334: https://use.mazema
  p.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA3334\nModule: M
- 5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 09 De
+ 5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 14 De
  c 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA3237
@@ -2219,7 +2219,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:64a20d3046ed59f40d0c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261106T084500
 DTEND;TZID=Europe/Amsterdam:20261106T173000
 SUMMARY:Interactive Media Development – Presentatie(s)
@@ -2227,7 +2227,7 @@ LOCATION:ZI A138
 DESCRIPTION:Interactive Media Development (202600256)\nPresentatie(s)\nTeac
  hers: M. A. Gómez Maureira\, R.W. van Delden\, T.S.L. Bergsma\nMap ZI A13
  8: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
- poi=ZIA138\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 
+ poi=ZIA138\nModule: M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 
  2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -2235,7 +2235,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3d591e36e6ae621a2ed1@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261106T084500
 DTEND;TZID=Europe/Amsterdam:20261106T173000
 SUMMARY:MGETXR – Presentatie(s)
@@ -2243,7 +2243,7 @@ LOCATION:ZI A138
 DESCRIPTION:MGETXR (202600054)\nPresentatie(s)\nTeachers: M. A. Gómez Maur
  eira\, R.W. van Delden\, T.S.L. Bergsma\nMap ZI A138: https://use.mazemap.
  com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M5B
-  Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+  Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhui
  s.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138

@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:74d27baa1a79f17ef482@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270209T134500
 DTEND;TZID=Europe/Amsterdam:20270209T153000
 SUMMARY:Ethics of AI – Hoorcollege
@@ -36,14 +36,14 @@ LOCATION:RA 2501
 DESCRIPTION:Ethics of AI (202300279)\nHoorcollege\nTeachers: A.K. Poole\, E
  .M.A. Konig\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharep
  oitype=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\,
-  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+  updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2501
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:480b72d8fccd896940e1@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270216T134500
 DTEND;TZID=Europe/Amsterdam:20270216T153000
 SUMMARY:Ethics of AI – Hoorcollege
@@ -51,14 +51,14 @@ LOCATION:RA 1501
 DESCRIPTION:Ethics of AI (202300279)\nHoorcollege\nTeachers: A.K. Poole\, E
  .M.A. Konig\nMap RA 1501: https://use.mazemap.com/#v=1&campusid=171&sharep
  oitype=identifier&sharepoi=RA1501\nModule: M7 Hands-on AI\nFrom TimeEdit\,
-  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+  updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA1501
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cb80207475759f1239e5@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270302T134500
 DTEND;TZID=Europe/Amsterdam:20270302T153000
 SUMMARY:Ethics of AI – Hoorcollege
@@ -66,14 +66,14 @@ LOCATION:HR N109
 DESCRIPTION:Ethics of AI (202300279)\nHoorcollege\nTeachers: A.K. Poole\, E
  .M.A. Konig\nMap HR N109: https://use.mazemap.com/#v=1&campusid=171&sharep
  oitype=identifier&sharepoi=HCN109\nModule: M7 Hands-on AI\nFrom TimeEdit\,
-  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+  updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5f8699a381de4f7b55ce@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270309T134500
 DTEND;TZID=Europe/Amsterdam:20270309T153000
 SUMMARY:Ethics of AI – Hoorcollege
@@ -81,14 +81,14 @@ LOCATION:RA 1501
 DESCRIPTION:Ethics of AI (202300279)\nHoorcollege\nTeachers: A.K. Poole\, E
  .M.A. Konig\nMap RA 1501: https://use.mazemap.com/#v=1&campusid=171&sharep
  oitype=identifier&sharepoi=RA1501\nModule: M7 Hands-on AI\nFrom TimeEdit\,
-  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+  updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA1501
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aee6a78179530007c14e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270316T134500
 DTEND;TZID=Europe/Amsterdam:20270316T153000
 SUMMARY:Ethics of AI – Hoorcollege
@@ -96,14 +96,14 @@ LOCATION:RA 2501
 DESCRIPTION:Ethics of AI (202300279)\nHoorcollege\nTeachers: A.K. Poole\, E
  .M.A. Konig\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharep
  oitype=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\,
-  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+  updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2501
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:610513a8eb2862fd6783@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270323T134500
 DTEND;TZID=Europe/Amsterdam:20270323T153000
 SUMMARY:Ethics of AI – Hoorcollege
@@ -111,7 +111,7 @@ LOCATION:RA 2501
 DESCRIPTION:Ethics of AI (202300279)\nHoorcollege\nTeachers: A.K. Poole\, E
  .M.A. Konig\nMap RA 2501: https://use.mazemap.com/#v=1&campusid=171&sharep
  oitype=identifier&sharepoi=RA2501\nModule: M7 Hands-on AI\nFrom TimeEdit\,
-  updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+  updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2501
 TRANSP:OPAQUE

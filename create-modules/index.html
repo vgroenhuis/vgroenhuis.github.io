@@ -14,7 +14,7 @@
   --border:#e3e1d8; --border-strong:#cfcdc0; --accent:#1d6e5c; --accent-bg:#e1f1eb; --accent-text:#0f4b3d;
   --mine-bg:#fbf6e9; --mine-border:#c9a227; --mine-text:#6b5308;
   --chip:#edeae0; --danger:#b3261e;
-  --t-hc:#8fb0e6; --t-wc:#a9d18e; --t-pr:#fde28a; --t-ex:#d27a78; --t-pres:#bfe5da; --t-proj:#e2b4e2;
+  --t-hc:#8fb0e6; --t-wc:#a9d18e; --t-pr:#fde28a; --t-ex:#d27a78; --t-pres:#bfe5da; --t-proj:#e2b4e2; --stripe:rgba(255,255,255,.35);
   --t-self:#d9d2f0; --t-info:#ffd6cc; --t-oth:#e4e2da; --t-ink:#1d1d1b; --t-ink2:#3d3c37;
   --fade:color-mix(in srgb, var(--surface) 55%, transparent);
   --ac-edu:#e4f5f6; --ac-edu-text:#1d3a3c; --ac-exam:#0aa0c8; --ac-hol:#35ae99; --ac-special:#999a1e; --ac-open:#f48fa0;
@@ -28,7 +28,7 @@
     --border:#39372f; --border-strong:#4a473b; --accent:#5fc4a8; --accent-bg:#1d332d; --accent-text:#9fe3cc;
     --mine-bg:#332b14; --mine-border:#c9a227; --mine-text:#e8cf72;
     --chip:#302e27; --danger:#ff8a80;
-    --t-hc:#3d5585; --t-wc:#4a6b3a; --t-pr:#7a6a26; --t-ex:#8a3f3d; --t-pres:#2f6356; --t-proj:#6e3f6e;
+    --t-hc:#3d5585; --t-wc:#4a6b3a; --t-pr:#7a6a26; --t-ex:#8a3f3d; --t-pres:#2f6356; --t-proj:#6e3f6e; --stripe:rgba(0,0,0,.22);
     --t-self:#4c4570; --t-info:#7a4f46; --t-oth:#45433c; --t-ink:#f2f0ea; --t-ink2:#d6d3c8;
     --ac-edu:#183a3d; --ac-edu-text:#d3eced; --ac-line:#5e5c53; --ac-weekend:#242320;
   }
@@ -39,7 +39,7 @@
   --border:#39372f; --border-strong:#4a473b; --accent:#5fc4a8; --accent-bg:#1d332d; --accent-text:#9fe3cc;
   --mine-bg:#332b14; --mine-border:#c9a227; --mine-text:#e8cf72;
   --chip:#302e27; --danger:#ff8a80;
-  --t-hc:#3d5585; --t-wc:#4a6b3a; --t-pr:#7a6a26; --t-ex:#8a3f3d; --t-pres:#2f6356; --t-proj:#6e3f6e;
+  --t-hc:#3d5585; --t-wc:#4a6b3a; --t-pr:#7a6a26; --t-ex:#8a3f3d; --t-pres:#2f6356; --t-proj:#6e3f6e; --stripe:rgba(0,0,0,.22);
   --t-self:#4c4570; --t-info:#7a4f46; --t-oth:#45433c; --t-ink:#f2f0ea; --t-ink2:#d6d3c8;
   --ac-edu:#183a3d; --ac-edu-text:#d3eced; --ac-line:#5e5c53; --ac-weekend:#242320;
 }
@@ -76,19 +76,19 @@ header.page p{margin:0;color:var(--text-2);font-size:14px}
 .t-pres{--tcol:var(--t-pres)} .t-proj{--tcol:var(--t-proj)} .t-self{--tcol:var(--t-self)} .t-info{--tcol:var(--t-info)} .t-oth{--tcol:var(--t-oth)}
 .tc,.chip.tc{background-color:var(--tcol)}
 .tc.t-col{background-image:linear-gradient(90deg,var(--t-hc) 50%,var(--t-wc) 50%)}
-.tc.t-ins,.tc.t-proj{background-image:repeating-linear-gradient(135deg,transparent 0 4px,rgba(255,255,255,.45) 4px 8px)}
+.tc.t-ins,.tc.t-proj{background-image:repeating-linear-gradient(135deg,transparent 0 5px,var(--stripe) 5px 8px)}
 .chip.tc:not(.mine){background-image:linear-gradient(var(--fade),var(--fade))}
 .chip.tc.t-col:not(.mine){background-image:linear-gradient(var(--fade),var(--fade)),linear-gradient(90deg,var(--t-hc) 50%,var(--t-wc) 50%)}
-.chip.tc.t-ins:not(.mine),.chip.tc.t-proj:not(.mine){background-image:linear-gradient(var(--fade),var(--fade)),repeating-linear-gradient(135deg,transparent 0 4px,rgba(255,255,255,.45) 4px 8px)}
+.chip.tc.t-ins:not(.mine),.chip.tc.t-proj:not(.mine){background-image:linear-gradient(var(--fade),var(--fade)),repeating-linear-gradient(135deg,transparent 0 5px,var(--stripe) 5px 8px)}
 .chip.tc.mine{border:1.5px solid var(--mine-border);box-shadow:inset 3px 0 0 var(--mine-border)}
 .chip.tc .cn{color:var(--t-ink)}
 .chip.tc .ct,.chip.tc .cm,.chip.tc .cr{color:var(--t-ink2)}
 .act .badge.tc{background-color:var(--tcol);color:var(--t-ink)}
 .act .badge.tc.t-col{background-image:linear-gradient(90deg,var(--t-hc) 50%,var(--t-wc) 50%)}
-.act .badge.tc.t-ins,.act .badge.tc.t-proj{background-image:repeating-linear-gradient(135deg,transparent 0 4px,rgba(255,255,255,.45) 4px 8px)}
+.act .badge.tc.t-ins,.act .badge.tc.t-proj{background-image:repeating-linear-gradient(135deg,transparent 0 5px,var(--stripe) 5px 8px)}
 .modmode .chip.tc:not(.mine){background-image:none}
 .modmode .chip.tc.t-col:not(.mine){background-image:linear-gradient(90deg,var(--t-hc) 50%,var(--t-wc) 50%)}
-.modmode .chip.tc.t-ins:not(.mine),.modmode .chip.tc.t-proj:not(.mine){background-image:repeating-linear-gradient(135deg,transparent 0 4px,rgba(255,255,255,.45) 4px 8px)}
+.modmode .chip.tc.t-ins:not(.mine),.modmode .chip.tc.t-proj:not(.mine){background-image:repeating-linear-gradient(135deg,transparent 0 5px,var(--stripe) 5px 8px)}
 .qrow{display:flex;gap:6px 16px;align-items:center;flex-wrap:wrap;margin-top:10px}
 .qswitch{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--text);cursor:pointer}
 .qswitch input{appearance:none;-webkit-appearance:none;flex:none;width:34px;height:20px;margin:0;border-radius:999px;background:var(--border-strong);position:relative;cursor:pointer;transition:background .15s}
@@ -259,7 +259,7 @@ try { var t = localStorage.getItem('te_theme'); if (t === 'light' || t === 'dark
 <h2 class="sr-only">All educational activities of a Creative Technology module, with a checkbox per course</h2>
 <header class="page">
   <h1>Creative Technology modules</h1>
-  <p id="subtitle"><span id="ayLabel">Academic year 2026/2027</span> &middot; Creative Technology, University of Twente &middot; updated 09 Dec 2026</p>
+  <p id="subtitle"><span id="ayLabel">Academic year 2026/2027</span> &middot; Creative Technology, University of Twente &middot; updated 14 Dec 2026</p>
 </header>
 
 <div class="toolbar">
@@ -1017,7 +1017,7 @@ const DATA = {"activities": [{"date": "2026-08-31", "start": "08:45", "end": "17
   if (ays.length) document.getElementById('ayLabel').textContent =
     (ays.length > 1 ? 'Academic years ' : 'Academic year ') + ays.map(y => y + '/' + (y + 1)).join(' and ');
   const ICS = DATA.ics || {};
-  const UPDATED = '09 Dec 2026';
+  const UPDATED = '14 Dec 2026';
   const headerEl = document.querySelector('header.page');
   const subRow = document.createElement('div');
   subRow.className = 'sub-row';

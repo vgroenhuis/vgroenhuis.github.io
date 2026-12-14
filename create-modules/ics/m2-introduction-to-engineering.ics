@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1ea7db98bd6e431bd013@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261110T084500
 DTEND;TZID=Europe/Amsterdam:20261110T103000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -37,7 +37,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nHoo
  rcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\nMap TL 3138: https://us
  e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TL3138\nM
- odule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https:/
+ odule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https:/
  /vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -45,7 +45,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f100da84cce4dec0010a@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261110T104500
 DTEND;TZID=Europe/Amsterdam:20261110T123000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -53,7 +53,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap TL 
  3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
- arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 D
+ arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 D
  ec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -61,7 +61,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1a52a1dc78e729bf5544@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261111T104500
 DTEND;TZID=Europe/Amsterdam:20261111T123000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -69,7 +69,7 @@ LOCATION:VR Amphitheater
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nHoorcollege\nTeachers: E.J. Faber\nMap VR Amphitheater: https://use
  .mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=VR102\nMod
- ule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://v
+ ule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://v
  groenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR102
@@ -77,7 +77,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:96a363b7e49901480e8f@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261112T084500
 DTEND;TZID=Europe/Amsterdam:20261112T103000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -86,7 +86,7 @@ DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nWerkcollege\nTeachers: E.J. Faber\nMap DR 102A: https://use.mazemap
  .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=DR102A\nMap DR 102
  B: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
- poi=DR102B\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 
+ poi=DR102B\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 
  2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=DR102A
@@ -94,7 +94,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8c689c9c635acb29362d@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261112T104500
 DTEND;TZID=Europe/Amsterdam:20261112T123000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -102,7 +102,7 @@ LOCATION:VR Amphitheater
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nHoorcollege\nTeachers: E.J. Faber\nMap VR Amphitheater: https://use
  .mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=VR102\nMod
- ule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://v
+ ule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://v
  groenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR102
@@ -110,7 +110,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:47ef2b5eaff92f94b791@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261112T134500
 DTEND;TZID=Europe/Amsterdam:20261112T153000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -118,7 +118,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nWerkcollege\nTeachers: E.J. Faber\nMap TL 3138: https://use.mazemap
  .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TL3138\nModule: M2
-  Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhu
+  Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhu
  is.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -126,7 +126,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:06103dd9294fac6d3166@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261113T084500
 DTEND;TZID=Europe/Amsterdam:20261113T103000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -134,7 +134,7 @@ LOCATION:RA 1501
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nHoo
  rcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\nMap RA 1501: https://us
  e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA1501\nM
- odule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https:/
+ odule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https:/
  /vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA1501
@@ -142,7 +142,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6175c743ad7b464da486@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261113T104500
 DTEND;TZID=Europe/Amsterdam:20261113T123000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -150,7 +150,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap TL 
  3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
- arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 D
+ arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 D
  ec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -158,7 +158,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c414ce47bf8b94e9a1d5@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261117T084500
 DTEND;TZID=Europe/Amsterdam:20261117T103000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -166,7 +166,7 @@ LOCATION:HR N109
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nHoo
  rcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\nMap HR N109: https://us
  e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCN109\nM
- odule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https:/
+ odule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https:/
  /vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
@@ -174,7 +174,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:450a759478b9858d1e3c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261117T104500
 DTEND;TZID=Europe/Amsterdam:20261117T123000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -182,7 +182,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap TL 
  3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
- arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 D
+ arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 D
  ec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -190,7 +190,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6832728c692965d98df8@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261118T104500
 DTEND;TZID=Europe/Amsterdam:20261118T123000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -198,7 +198,7 @@ LOCATION:VR Agora
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nHoorcollege\nTeachers: E.J. Faber\nMap VR Agora: https://use.mazema
  p.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=VR126\nModule: M2
-  Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhu
+  Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhu
  is.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR126
@@ -206,7 +206,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:60962a7e0a5f0842ba45@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261118T134500
 DTEND;TZID=Europe/Amsterdam:20261118T153000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -214,7 +214,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nWerkcollege\nTeachers: E.J. Faber\nMap TL 3138: https://use.mazemap
  .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TL3138\nModule: M2
-  Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhu
+  Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhu
  is.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -222,7 +222,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4e583057f8347ef1a44a@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261120T084500
 DTEND;TZID=Europe/Amsterdam:20261120T103000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -230,7 +230,7 @@ LOCATION:VR Amphitheater
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nHoorcollege\nTeachers: E.J. Faber\nMap VR Amphitheater: https://use
  .mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=VR102\nMod
- ule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://v
+ ule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://v
  groenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR102
@@ -238,7 +238,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:52d61273d186c8c99742@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261120T104500
 DTEND;TZID=Europe/Amsterdam:20261120T123000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -246,7 +246,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nWerkcollege\nTeachers: E.J. Faber\nMap TL 3138: https://use.mazemap
  .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TL3138\nModule: M2
-  Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhu
+  Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhu
  is.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -254,7 +254,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9b60a758dc7a04cb0a1c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261123T084500
 DTEND;TZID=Europe/Amsterdam:20261123T101500
 SUMMARY:Introduction to Engineering – Toets Schriftelijk
@@ -263,14 +263,14 @@ DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nToe
  ts Schriftelijk\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\n
  Map SC 1: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifie
  r&sharepoi=SC012\nNote: Exam 1\nModule: M2 Smart Environments\nFrom TimeEd
- it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ it\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SC012
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:473f06613e9563e28254@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261124T084500
 DTEND;TZID=Europe/Amsterdam:20261124T103000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -278,7 +278,7 @@ LOCATION:HR N109
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nHoo
  rcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\nMap HR N109: https://us
  e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCN109\nM
- odule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https:/
+ odule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https:/
  /vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
@@ -286,7 +286,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:62e8147541c96488a5c8@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261124T104500
 DTEND;TZID=Europe/Amsterdam:20261124T123000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -294,7 +294,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap TL 
  3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
- arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 D
+ arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 D
  ec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -302,7 +302,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:796440c1a108d86cca87@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261125T084500
 DTEND;TZID=Europe/Amsterdam:20261125T103000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -310,7 +310,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap TL 
  3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
- arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 D
+ arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 D
  ec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -318,7 +318,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:127b0d7f6eb78076a3fc@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261125T104500
 DTEND;TZID=Europe/Amsterdam:20261125T123000
 SUMMARY:Introduction to Engineering – Zelfstudie geen begeleiding
@@ -326,7 +326,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Engineering (202600440)\nZelfstudie geen begele
  iding\nTeachers: *Unsupervised\nMap ZI A138: https://use.mazemap.com/#v=1&
  campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M2 Smart Env
- ironments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ ironments\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.
  io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -334,7 +334,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e2b67ce03fff1fd9a130@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261125T134500
 DTEND;TZID=Europe/Amsterdam:20261125T173000
 SUMMARY:Introduction to Engineering – Practicum
@@ -343,7 +343,7 @@ DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nPracticum\nTeachers: E.J. Faber\nMap ZI A138: https://use.mazemap.c
  om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nMap ZI Westz
  aal: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sha
- repoi=ZIA220\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 De
+ repoi=ZIA220\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 De
  c 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -351,7 +351,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:562e4830e16eb57bba03@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261130T084500
 DTEND;TZID=Europe/Amsterdam:20261130T101500
 SUMMARY:Introduction to Engineering – Toets Schriftelijk
@@ -359,7 +359,7 @@ LOCATION:SC 1
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nToets Schriftelijk\nTeachers: E.J. Faber\nMap SC 1: https://use.maz
  emap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=SC012\nNote: E
- xam 1\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026.
+ xam 1\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026.
   https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SC012
@@ -367,7 +367,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5fac9805f85be3cc6b36@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261201T084500
 DTEND;TZID=Europe/Amsterdam:20261201T103000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -375,7 +375,7 @@ LOCATION:HR N109
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nHoo
  rcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\nMap HR N109: https://us
  e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCN109\nM
- odule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https:/
+ odule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https:/
  /vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
@@ -383,7 +383,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d43b7d3381a657153787@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261201T104500
 DTEND;TZID=Europe/Amsterdam:20261201T123000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -391,7 +391,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap TL 
  3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
- arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 D
+ arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 D
  ec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -399,7 +399,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:61f37255f97e834a6502@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261202T084500
 DTEND;TZID=Europe/Amsterdam:20261202T103000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -407,7 +407,7 @@ LOCATION:RA 1501
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nHoorcollege\nTeachers: E.J. Faber\nMap RA 1501: https://use.mazemap
  .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA1501\nModule: M2
-  Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhu
+  Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhu
  is.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA1501
@@ -415,7 +415,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1e6ca9ba68eb9126d9e1@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261202T104500
 DTEND;TZID=Europe/Amsterdam:20261202T123000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -423,7 +423,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap TL 
  3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
- arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 D
+ arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 D
  ec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -431,7 +431,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:19e2107d34bc23479465@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261202T134500
 DTEND;TZID=Europe/Amsterdam:20261202T153000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -439,7 +439,7 @@ LOCATION:CR 3C
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nWerkcollege\nTeachers: E.J. Faber\nMap CR 3C: https://use.mazemap.c
  om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC3183\nModule: M2 
- Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhui
  s.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3183
@@ -447,7 +447,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a06f29050e392d5897a3@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261207T084500
 DTEND;TZID=Europe/Amsterdam:20261207T101500
 SUMMARY:Introduction to Engineering – Toets Schriftelijk
@@ -456,14 +456,14 @@ DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nToe
  ts Schriftelijk\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\n
  Map SC 2: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifie
  r&sharepoi=SC072\nNote: Exam 2\nModule: M2 Smart Environments\nFrom TimeEd
- it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ it\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SC072
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1b13aaabdb5808581621@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261208T084500
 DTEND;TZID=Europe/Amsterdam:20261208T103000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -471,7 +471,7 @@ LOCATION:HR N109
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nHoo
  rcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\nMap HR N109: https://us
  e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCN109\nM
- odule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https:/
+ odule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https:/
  /vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
@@ -479,7 +479,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:bb456c09179e73e69796@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261208T104500
 DTEND;TZID=Europe/Amsterdam:20261208T123000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -487,7 +487,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap TL 
  3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
- arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 D
+ arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 D
  ec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -495,7 +495,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:516e2af963c5c3c2e7e3@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261209T084500
 DTEND;TZID=Europe/Amsterdam:20261209T103000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -503,7 +503,7 @@ LOCATION:OH 215
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nHoorcollege\nTeachers: E.J. Faber\nMap OH 215: https://use.mazemap.
  com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCOH215\nModule: M2
-  Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhu
+  Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhu
  is.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH215
@@ -511,7 +511,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eef854e5ab691a708257@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261209T104500
 DTEND;TZID=Europe/Amsterdam:20261209T123000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -519,7 +519,7 @@ LOCATION:CR 3C
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap CR 
  3C: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&shar
- epoi=CRC3183\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 De
+ epoi=CRC3183\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 De
  c 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3183
@@ -527,7 +527,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:13845f1e91f2f7ae4d53@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261209T134500
 DTEND;TZID=Europe/Amsterdam:20261209T153000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -535,7 +535,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nWerkcollege\nTeachers: E.J. Faber\nMap TL 3138: https://use.mazemap
  .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TL3138\nModule: M2
-  Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhu
+  Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhu
  is.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -543,7 +543,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:680aaf2bd489015d88e6@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261215T084500
 DTEND;TZID=Europe/Amsterdam:20261215T103000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -551,7 +551,7 @@ LOCATION:HR N109
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nHoo
  rcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\nMap HR N109: https://us
  e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCN109\nM
- odule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https:/
+ odule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https:/
  /vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
@@ -559,7 +559,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e8eb7c5e7fd1a7729fb7@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261215T104500
 DTEND;TZID=Europe/Amsterdam:20261215T123000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -567,7 +567,7 @@ LOCATION:SP 5
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap SP 
  5: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
- poi=SPC110\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 
+ poi=SPC110\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 
  2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC110
@@ -575,7 +575,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d0a683a2fa0049426f14@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261216T084500
 DTEND;TZID=Europe/Amsterdam:20261216T103000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -583,7 +583,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap TL 
  3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
- arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 D
+ arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 D
  ec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -591,7 +591,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1153298de6c497a5d682@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261216T104500
 DTEND;TZID=Europe/Amsterdam:20261216T123000
 SUMMARY:Introduction to Engineering – Zelfstudie geen begeleiding
@@ -599,7 +599,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nZelfstudie geen begeleiding\nTeachers: *Unsupervised\nMap ZI A138: 
  https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi
- =ZIA138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 202
+ =ZIA138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 202
  6. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -607,7 +607,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8ab884739ecba232de86@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261216T134500
 DTEND;TZID=Europe/Amsterdam:20261216T173000
 SUMMARY:Introduction to Engineering – Practicum
@@ -616,7 +616,7 @@ DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nPracticum\nTeachers: E.J. Faber\nMap ZI A138: https://use.mazemap.c
  om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nMap ZI Westz
  aal: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sha
- repoi=ZIA220\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 De
+ repoi=ZIA220\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 De
  c 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -624,7 +624,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:561a207b46297158198e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270104T084500
 DTEND;TZID=Europe/Amsterdam:20270104T103000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -632,7 +632,7 @@ LOCATION:RA 1501
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nHoo
  rcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\nMap RA 1501: https://us
  e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA1501\nM
- odule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https:/
+ odule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https:/
  /vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA1501
@@ -640,7 +640,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c0ed801f3644db95c1a5@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270104T104500
 DTEND;TZID=Europe/Amsterdam:20270104T123000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -648,7 +648,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap TL 
  3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
- arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 D
+ arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 D
  ec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -656,7 +656,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d33f9fe0dc35ee1184d3@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270105T084500
 DTEND;TZID=Europe/Amsterdam:20270105T103000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -664,7 +664,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: A. Braaksma\, E. Dellepiane\, E.L. de Weerd\nMap TL 31
  38: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&shar
- epoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec
+ epoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec
   2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -672,7 +672,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a9567f094ea673d6a236@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270106T134500
 DTEND;TZID=Europe/Amsterdam:20270106T153000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -680,7 +680,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap TL 
  3138: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sh
- arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 D
+ arepoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 D
  ec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -688,7 +688,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:30242a26700ec7997ca8@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270107T104500
 DTEND;TZID=Europe/Amsterdam:20270107T123000
 SUMMARY:Introduction to Engineering – Toets Inzage
@@ -697,14 +697,14 @@ DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nToe
  ts Inzage\nTeachers: A. Braaksma\, E. Dellepiane\, E.L. de Weerd\nMap SP 5
  : https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharep
  oi=SPC110\nNote: Exam 1+2\nModule: M2 Smart Environments\nFrom TimeEdit\, 
- updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC110
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ff99f8151504e226d40a@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270108T084500
 DTEND;TZID=Europe/Amsterdam:20270108T101500
 SUMMARY:Introduction to Engineering – Toets Schriftelijk
@@ -714,14 +714,14 @@ DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TL3130\nMap
   TL 3330: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifie
  r&sharepoi=TL3330\nNote: Exam 2\nModule: M2 Smart Environments\nFrom TimeE
- dit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ dit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3130
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0a0f1d88d3d2474b340a@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270111T134500
 DTEND;TZID=Europe/Amsterdam:20270111T153000
 SUMMARY:Introduction to Engineering – Hoorcollege
@@ -729,7 +729,7 @@ LOCATION:HT 1100
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nHoo
  rcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\nMap HT 1100: https://us
  e.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCT1100\n
- Module: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https:
+ Module: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https:
  //vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCT1100
@@ -737,7 +737,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:36d645cc7745660bd91e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270111T154500
 DTEND;TZID=Europe/Amsterdam:20270111T173000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -745,7 +745,7 @@ LOCATION:CR 3C
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\nMap CR 
  3C: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&shar
- epoi=CRC3183\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 De
+ epoi=CRC3183\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 De
  c 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3183
@@ -753,7 +753,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:151d69947186652b6d10@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270112T084500
 DTEND;TZID=Europe/Amsterdam:20270112T103000
 SUMMARY:Introduction to Engineering – Werkcollege
@@ -761,7 +761,7 @@ LOCATION:TL 3138
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nWer
  kcollege\nTeachers: A. Braaksma\, E. Dellepiane\, E.L. de Weerd\nMap TL 31
  38: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&shar
- epoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec
+ epoi=TL3138\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec
   2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TL3138
@@ -769,7 +769,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3f06d8adb8002cfd4b6e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270113T084500
 DTEND;TZID=Europe/Amsterdam:20270113T101500
 SUMMARY:Introduction to Engineering – Toets Schriftelijk
@@ -779,7 +779,7 @@ DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nToe
   Piceghello\nMap NH 205: https://use.mazemap.com/#v=1&campusid=171&sharepo
  itype=identifier&sharepoi=HCNH205\nMap NH 209: https://use.mazemap.com/#v=
  1&campusid=171&sharepoitype=identifier&sharepoi=HCNH209\nNote: Exam 3\nMod
- ule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://v
+ ule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://v
  groenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCNH205
@@ -787,7 +787,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0c34a2ef10fd5a7247c1@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270115T084500
 DTEND;TZID=Europe/Amsterdam:20270115T103000
 SUMMARY:Introduction to Engineering – Toets Inzage
@@ -795,7 +795,7 @@ LOCATION:OH 115
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nToets Inzage\nTeachers: E.J. Faber\nMap OH 115: https://use.mazemap
  .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCOH115\nModule: M
- 2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenh
+ 2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenh
  uis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH115
@@ -803,33 +803,33 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:824e5c9832bd33de288f@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270118T084500
 DTEND;TZID=Europe/Amsterdam:20270118T101500
 SUMMARY:Introduction to Engineering – Toets Schriftelijk
 LOCATION:*Request Exam Room Allocation
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nToe
  ts Schriftelijk\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\n
- Note: Resit\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec
+ Note: Resit\nModule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec
   2026. https://vgroenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e41e2a6f55e4477601e3@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270119T084500
 DTEND;TZID=Europe/Amsterdam:20270119T101500
 SUMMARY:Introduction to Engineering – Toets Schriftelijk
 LOCATION:*Request Exam Room Allocation
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nToets Schriftelijk\nTeachers: E.J. Faber\nNote: Resit\; Exam 1\nMod
- ule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://v
+ ule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://v
  groenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ff2d4d9e0f7a4795a886@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270121T104500
 DTEND;TZID=Europe/Amsterdam:20270121T123000
 SUMMARY:Introduction to Engineering – Toets Inzage
@@ -838,14 +838,14 @@ DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nToe
  ts Inzage\nTeachers: A. Braaksma\, E. Dellepiane\, E.L. de Weerd\nMap CR 3
  H: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3194\nNote: Exam 3\nModule: M2 Smart Environments\nFrom TimeEdit\, 
- updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3194
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:537f6c930884cfabdd5e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270125T084500
 DTEND;TZID=Europe/Amsterdam:20270125T101500
 SUMMARY:Introduction to Engineering – Toets Schriftelijk
@@ -853,25 +853,25 @@ LOCATION:*Request Exam Room Allocation
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nToe
  ts Schriftelijk\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\n
  Note: Resit\; Exam 2\nModule: M2 Smart Environments\nFrom TimeEdit\, updat
- ed 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ ed 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:08c9f2adc5ee2ec032cb@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270126T084500
 DTEND;TZID=Europe/Amsterdam:20270126T101500
 SUMMARY:Introduction to Engineering – Toets Schriftelijk
 LOCATION:*Request Exam Room Allocation
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nToets Schriftelijk\nTeachers: E.J. Faber\nNote: Resit\; Exam 2\nMod
- ule: M2 Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://v
+ ule: M2 Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://v
  groenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5129eb61d3a5bb1407df@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270126T134500
 DTEND;TZID=Europe/Amsterdam:20270126T173000
 SUMMARY:Introduction to Engineering – Practicum
@@ -879,7 +879,7 @@ LOCATION:CR 2114
 DESCRIPTION:Introduction to Engineering (202600440)\nSounds & Circuits 2026
  00440\nPracticum\nTeachers: E.J. Faber\nMap CR 2114: https://use.mazemap.c
  om/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2114\nModule: M2 
- Smart Environments\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhui
+ Smart Environments\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhui
  s.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2114
@@ -887,7 +887,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b475fba6794592828941@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270129T084500
 DTEND;TZID=Europe/Amsterdam:20270129T101500
 SUMMARY:Introduction to Engineering – Toets Schriftelijk
@@ -895,7 +895,7 @@ LOCATION:*Request Exam Room Allocation
 DESCRIPTION:Introduction to Engineering (202600440)\nMaths 2 202600440\nToe
  ts Schriftelijk\nTeachers: E. Dellepiane\, E.L. de Weerd\, S. Piceghello\n
  Note: Resit\; Exam 3\nModule: M2 Smart Environments\nFrom TimeEdit\, updat
- ed 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ ed 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR

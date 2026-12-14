@@ -29,14 +29,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:63ba2c234137a1a76f94@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261119T153000
 DTEND;TZID=Europe/Amsterdam:20261119T200000
 SUMMARY:M12 CreaTe Impact – Overig niet-onderwijsgerelateerd
 LOCATION:
 DESCRIPTION:M12 CreaTe Impact (202400424)\nOverig niet-onderwijsgerelateerd
  \nNote: Master Open Day\nModule: M12 CreaTe Impact (quartile 2)\nFrom Time
- Edit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ Edit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR

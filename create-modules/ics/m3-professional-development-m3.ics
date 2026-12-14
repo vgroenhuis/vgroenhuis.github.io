@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b97d5545438add44fed3@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270210T134500
 DTEND;TZID=Europe/Amsterdam:20270210T173000
 SUMMARY:ProfDev – Hoorcollege
@@ -37,7 +37,7 @@ LOCATION:HT 900
 DESCRIPTION:Professional Development M3 (202000970)\nHoorcollege\nTeachers:
   D.S. Okonga - Halman\nMap HT 900: https://use.mazemap.com/#v=1&campusid=1
  71&sharepoitype=identifier&sharepoi=HCT900\nModule: M3 Living and Working 
- Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.i
+ Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.i
  o/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCT900
@@ -45,20 +45,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:79d2168551bc6dd1d035@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270217T134500
 DTEND;TZID=Europe/Amsterdam:20270217T173000
 SUMMARY:ProfDev – Zelfstudie geen begeleiding
 LOCATION:**No Room Required
 DESCRIPTION:Professional Development M3 (202000970)\nZelfstudie geen begele
  iding\nTeachers: D.S. Okonga - Halman\nModule: M3 Living and Working Tomor
- row\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ row\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cre
  ate-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:98a5b7d18bab3cfcc334@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270303T134500
 DTEND;TZID=Europe/Amsterdam:20270303T153000
 SUMMARY:ProfDev – Overig onderwijs
@@ -66,7 +66,7 @@ LOCATION:CR 3B
 DESCRIPTION:Professional Development M3 (202000970)\nOverig onderwijs\nTeac
  hers: P. Tuinman\nMap CR 3B: https://use.mazemap.com/#v=1&campusid=171&sha
  repoitype=identifier&sharepoi=CRC3175\nModule: M3 Living and Working Tomor
- row\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ row\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cre
  ate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3175
@@ -74,7 +74,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e86a7fc95d194b53e4dd@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270303T134500
 DTEND;TZID=Europe/Amsterdam:20270303T153000
 SUMMARY:ProfDev – Overig onderwijs
@@ -82,7 +82,7 @@ LOCATION:CR 3H
 DESCRIPTION:Professional Development M3 (202000970)\nOverig onderwijs\nTeac
  hers: D.S. Okonga - Halman\nMap CR 3H: https://use.mazemap.com/#v=1&campus
  id=171&sharepoitype=identifier&sharepoi=CRC3194\nModule: M3 Living and Wor
- king Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ king Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.git
  hub.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3194
@@ -90,7 +90,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d24ff659d70ecbaf3042@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270303T154500
 DTEND;TZID=Europe/Amsterdam:20270303T173000
 SUMMARY:ProfDev – Overig onderwijs
@@ -98,7 +98,7 @@ LOCATION:CR 3B
 DESCRIPTION:Professional Development M3 (202000970)\nOverig onderwijs\nTeac
  hers: D.S. Okonga - Halman\nMap CR 3B: https://use.mazemap.com/#v=1&campus
  id=171&sharepoitype=identifier&sharepoi=CRC3175\nModule: M3 Living and Wor
- king Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ king Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.git
  hub.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3175
@@ -106,7 +106,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:dd5894b76d3bb7c091bd@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270310T134500
 DTEND;TZID=Europe/Amsterdam:20270310T173000
 SUMMARY:ProfDev – Overig onderwijs
@@ -114,7 +114,7 @@ LOCATION:HB 2A
 DESCRIPTION:Professional Development M3 (202000970)\nOverig onderwijs\nTeac
  hers: D.S. Okonga - Halman\nMap HB 2A: https://use.mazemap.com/#v=1&campus
  id=171&sharepoitype=identifier&sharepoi=CRB2001\nModule: M3 Living and Wor
- king Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ king Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.git
  hub.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2001
@@ -122,7 +122,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0bdc9998307bd1e94ba2@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270310T134500
 DTEND;TZID=Europe/Amsterdam:20270310T173000
 SUMMARY:ProfDev – Overig onderwijs
@@ -130,7 +130,7 @@ LOCATION:HB 2D
 DESCRIPTION:Professional Development M3 (202000970)\nOverig onderwijs\nTeac
  hers: P. Tuinman\nMap HB 2D: https://use.mazemap.com/#v=1&campusid=171&sha
  repoitype=identifier&sharepoi=CRB2007\nModule: M3 Living and Working Tomor
- row\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cre
+ row\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cre
  ate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2007
@@ -138,7 +138,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c0e1de2a0ebb3741d771@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270317T134500
 DTEND;TZID=Europe/Amsterdam:20270317T173000
 SUMMARY:ProfDev – Overig onderwijs
@@ -146,7 +146,7 @@ LOCATION:HB 2E
 DESCRIPTION:Professional Development M3 (202000970)\nOverig onderwijs\nTeac
  hers: D.S. Okonga - Halman\nMap HB 2E: https://use.mazemap.com/#v=1&campus
  id=171&sharepoitype=identifier&sharepoi=CRB2009\nModule: M3 Living and Wor
- king Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ king Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.git
  hub.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2009
@@ -154,7 +154,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e7f08f724473feb4c321@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270319T134500
 DTEND;TZID=Europe/Amsterdam:20270319T173000
 SUMMARY:ProfDev – Overig onderwijs
@@ -162,7 +162,7 @@ LOCATION:HB 2D
 DESCRIPTION:Professional Development M3 (202000970)\nOverig onderwijs\nTeac
  hers: D.S. Okonga - Halman\nMap HB 2D: https://use.mazemap.com/#v=1&campus
  id=171&sharepoitype=identifier&sharepoi=CRB2007\nModule: M3 Living and Wor
- king Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.git
+ king Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.git
  hub.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2007
@@ -170,7 +170,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:92d790874df3f28d3945@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270324T134500
 DTEND;TZID=Europe/Amsterdam:20270324T173000
 SUMMARY:ProfDev – Hoorcollege
@@ -178,7 +178,7 @@ LOCATION:VR 212
 DESCRIPTION:Professional Development M3 (202000970)\nHoorcollege\nTeachers:
   D.S. Okonga - Halman\nMap VR 212: https://use.mazemap.com/#v=1&campusid=1
  71&sharepoitype=identifier&sharepoi=VR212\nModule: M3 Living and Working T
- omorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io
+ omorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io
  /create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR212
@@ -186,7 +186,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2e0a10c9ecf77503b535@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270331T134500
 DTEND;TZID=Europe/Amsterdam:20270331T173000
 SUMMARY:ProfDev – Hoorcollege
@@ -194,7 +194,7 @@ LOCATION:VR 212
 DESCRIPTION:Professional Development M3 (202000970)\nHoorcollege\nTeachers:
   D.S. Okonga - Halman\nMap VR 212: https://use.mazemap.com/#v=1&campusid=1
  71&sharepoitype=identifier&sharepoi=VR212\nModule: M3 Living and Working T
- omorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io
+ omorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io
  /create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR212
@@ -202,7 +202,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e849eae7aeefd50256dc@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270407T134500
 DTEND;TZID=Europe/Amsterdam:20270407T173000
 SUMMARY:ProfDev – Presentatie(s)
@@ -210,7 +210,7 @@ LOCATION:OH 110
 DESCRIPTION:Professional Development M3 (202000970)\nPresentatie(s)\nTeache
  rs: D.S. Okonga - Halman\nMap OH 110: https://use.mazemap.com/#v=1&campusi
  d=171&sharepoitype=identifier&sharepoi=HCOH110\nModule: M3 Living and Work
- ing Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.gith
+ ing Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.gith
  ub.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH110
@@ -218,7 +218,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ef92233c074c4f4ad085@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270408T084500
 DTEND;TZID=Europe/Amsterdam:20270408T123000
 SUMMARY:ProfDev – Presentatie(s)
@@ -227,7 +227,7 @@ DESCRIPTION:Professional Development M3 (202000970)\nPresentatie(s)\nTeache
  rs: D.S. Okonga - Halman\, P. Tuinman\nMap HB 2C: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2005\nMap HB 2E: htt
  ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CR
- B2009\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 
+ B2009\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 14 
  Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2005
@@ -235,7 +235,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fe55edab60a056e2d63c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270409T134500
 DTEND;TZID=Europe/Amsterdam:20270409T173000
 SUMMARY:ProfDev – Presentatie(s)
@@ -244,7 +244,7 @@ DESCRIPTION:Professional Development M3 (202000970)\nPresentatie(s)\nTeache
  rs: D.S. Okonga - Halman\, P. Tuinman\nMap HB 2C: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=CRB2005\nMap HB 2E: htt
  ps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=CR
- B2009\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 
+ B2009\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 14 
  Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2005
@@ -252,7 +252,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c80db84efdaf0770a0d2@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270413T134500
 DTEND;TZID=Europe/Amsterdam:20270413T173000
 SUMMARY:ProfDev – Presentatie(s)
@@ -261,15 +261,15 @@ DESCRIPTION:Professional Development M3 (202000970)\nPresentatie(s)\nTeache
  rs: D.S. Okonga - Halman\, P. Tuinman\nMap OH 110: https://use.mazemap.com
  /#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCOH110\nMap OH 112: h
  ttps://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=
- HCOH112\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 0
- 9 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ HCOH112\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 1
+ 4 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH110
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e8c786864e2b51e18f61@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270414T084500
 DTEND;TZID=Europe/Amsterdam:20270414T173000
 SUMMARY:ProfDev – Presentatie(s)
@@ -277,7 +277,7 @@ LOCATION:HB 2C
 DESCRIPTION:Professional Development M3 (202000970)\nPresentatie(s)\nTeache
  rs: D.S. Okonga - Halman\nMap HB 2C: https://use.mazemap.com/#v=1&campusid
  =171&sharepoitype=identifier&sharepoi=CRB2005\nModule: M3 Living and Worki
- ng Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.githu
+ ng Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.githu
  b.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2005

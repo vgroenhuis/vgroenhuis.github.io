@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:96674976b77b013d27d9@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260901T084500
 DTEND;TZID=Europe/Amsterdam:20260901T123000
 SUMMARY:Creative Composition – Colstructie
@@ -36,7 +36,7 @@ LOCATION:CR 3C
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: M. A. 
  Gómez Maureira\, T.S.L. Bergsma\nMap CR 3C: https://use.mazemap.com/#v=1&
  campusid=171&sharepoitype=identifier&sharepoi=CRC3183\nModule: M5B Interac
- tive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github
+ tive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github
  .io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC3183
@@ -44,7 +44,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9db90ccdd6152f57e412@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260907T134500
 DTEND;TZID=Europe/Amsterdam:20260907T173000
 SUMMARY:Creative Composition – Colstructie
@@ -52,14 +52,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6e5d158ede45fca09efc@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260910T134500
 DTEND;TZID=Europe/Amsterdam:20260910T173000
 SUMMARY:Creative Composition – Colstructie
@@ -67,7 +67,7 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: R. Nie
  uwdorp\, T.S.L. Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&ca
  mpusid=171&sharepoitype=identifier&sharepoi=VR101\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
@@ -75,7 +75,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:adf9ec4fa229f715487b@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260914T134500
 DTEND;TZID=Europe/Amsterdam:20260914T173000
 SUMMARY:Creative Composition – Colstructie
@@ -83,14 +83,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eeb6bcfa30d4e36e4c9d@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260921T134500
 DTEND;TZID=Europe/Amsterdam:20260921T173000
 SUMMARY:Creative Composition – Colstructie
@@ -98,14 +98,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8d0fd19443d2b9219ebc@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260924T134500
 DTEND;TZID=Europe/Amsterdam:20260924T173000
 SUMMARY:Creative Composition – Colstructie
@@ -113,7 +113,7 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: R. Nie
  uwdorp\, T.S.L. Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&ca
  mpusid=171&sharepoitype=identifier&sharepoi=VR101\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
@@ -121,7 +121,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:47d7b40dd44c559a1b66@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260928T134500
 DTEND;TZID=Europe/Amsterdam:20260928T173000
 SUMMARY:Creative Composition – Colstructie
@@ -129,14 +129,14 @@ LOCATION:OH 210
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap OH 210: https://use.mazemap.com/#v=1&campusid=171&sharepoity
  pe=identifier&sharepoi=HCOH210\nModule: M5B Interactive Media\nFrom TimeEd
- it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ it\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH210
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:31bc771a84265d485a15@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261005T134500
 DTEND;TZID=Europe/Amsterdam:20261005T173000
 SUMMARY:Creative Composition – Colstructie
@@ -144,14 +144,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3a80ed3d3bf8864db732@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261008T134500
 DTEND;TZID=Europe/Amsterdam:20261008T173000
 SUMMARY:Creative Composition – Colstructie
@@ -159,7 +159,7 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: R. Nie
  uwdorp\, T.S.L. Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&ca
  mpusid=171&sharepoitype=identifier&sharepoi=VR101\nModule: M5B Interactive
-  Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+  Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
@@ -167,7 +167,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c771cb5aa1f66977077e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261012T104500
 DTEND;TZID=Europe/Amsterdam:20261012T123000
 SUMMARY:Creative Composition – Colstructie
@@ -175,14 +175,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:351b5f5e4e6e8cb87c65@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261012T134500
 DTEND;TZID=Europe/Amsterdam:20261012T173000
 SUMMARY:Creative Composition – Colstructie
@@ -190,14 +190,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3d3b1acd1695e1080404@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261019T104500
 DTEND;TZID=Europe/Amsterdam:20261019T123000
 SUMMARY:Creative Composition – Colstructie
@@ -205,14 +205,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cd527562c41e2b9e662b@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261019T134500
 DTEND;TZID=Europe/Amsterdam:20261019T173000
 SUMMARY:Creative Composition – Colstructie
@@ -220,14 +220,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f3f4848e4dc25cd20b9d@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261022T134500
 DTEND;TZID=Europe/Amsterdam:20261022T173000
 SUMMARY:Creative Composition – Colstructie
@@ -235,14 +235,14 @@ LOCATION:VR Audiozaal
 DESCRIPTION:Creative Composition (202600259)\nColstructie\nTeachers: T.S.L.
   Bergsma\nMap VR Audiozaal: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=VR101\nModule: M5B Interactive Media\nFrom Ti
- meEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ meEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=VR101
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5208a2170da88dbab104@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261029T134500
 DTEND;TZID=Europe/Amsterdam:20261029T173000
 SUMMARY:Creative Composition – Presentatie(s)
@@ -250,7 +250,7 @@ LOCATION:RA 1501
 DESCRIPTION:Creative Composition (202600259)\nPresentatie(s)\nTeachers: T.S
  .L. Bergsma\nMap RA 1501: https://use.mazemap.com/#v=1&campusid=171&sharep
  oitype=identifier&sharepoi=RA1501\nModule: M5B Interactive Media\nFrom Tim
- eEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ eEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA1501
 TRANSP:OPAQUE

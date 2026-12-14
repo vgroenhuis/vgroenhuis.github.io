@@ -29,14 +29,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9e3982225baa0e0ca2ac@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270318T153000
 DTEND;TZID=Europe/Amsterdam:20270318T200000
 SUMMARY:M11 CreaTive Explorations – Overig niet-onderwijsgerelateerd
 LOCATION:
 DESCRIPTION:M11 CreaTive Explorations (202400420)\nOverig niet-onderwijsger
  elateerd\nNote: Master Open Day\nModule: M11 CreaTive Explorations (quarti
- le 3)\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/c
+ le 3)\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/c
  reate-modules/
 TRANSP:OPAQUE
 END:VEVENT

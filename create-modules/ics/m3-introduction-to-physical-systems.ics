@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7e7b10362b1285ebc0df@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270203T154500
 DTEND;TZID=Europe/Amsterdam:20270203T173000
 SUMMARY:IPS – Hoorcollege
@@ -37,7 +37,7 @@ LOCATION:WA 3
 DESCRIPTION:Introduction to Physical Systems (202000968)\nHoorcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap WA 3: https://use.mazemap.com/#v=
  1&campusid=171&sharepoitype=identifier&sharepoi=WA143\nModule: M3 Living a
- nd Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhu
+ nd Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhu
  is.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=WA143
@@ -45,7 +45,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f9b7e8ae33ad29a1fa40@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270204T084500
 DTEND;TZID=Europe/Amsterdam:20270204T103000
 SUMMARY:IPS – Werkcollege
@@ -53,7 +53,7 @@ LOCATION:CR 2M
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap CR 2M: https://use.mazemap.com/#v
  =1&campusid=171&sharepoitype=identifier&sharepoi=CRC2182\nModule: M3 Livin
- g and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroe
+ g and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroe
  nhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2182
@@ -61,7 +61,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7cf7b17842a8277e2fc3@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270204T104500
 DTEND;TZID=Europe/Amsterdam:20270204T123000
 SUMMARY:IPS – Werkcollege
@@ -69,7 +69,7 @@ LOCATION:CR 2M
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap CR 2M: https://use.mazemap.com/#v
  =1&campusid=171&sharepoitype=identifier&sharepoi=CRC2182\nModule: M3 Livin
- g and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroe
+ g and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroe
  nhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2182
@@ -77,7 +77,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0a4831826a50ef9886a6@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270209T134500
 DTEND;TZID=Europe/Amsterdam:20270209T153000
 SUMMARY:IPS – Hoorcollege
@@ -85,7 +85,7 @@ LOCATION:WA 3
 DESCRIPTION:Introduction to Physical Systems (202000968)\nHoorcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap WA 3: https://use.mazemap.com/#v=
  1&campusid=171&sharepoitype=identifier&sharepoi=WA143\nModule: M3 Living a
- nd Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhu
+ nd Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhu
  is.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=WA143
@@ -93,7 +93,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:89ec718bad20c43d5795@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270210T104500
 DTEND;TZID=Europe/Amsterdam:20270210T123000
 SUMMARY:IPS – Hoorcollege
@@ -101,7 +101,7 @@ LOCATION:WA 3
 DESCRIPTION:Introduction to Physical Systems (202000968)\nHoorcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap WA 3: https://use.mazemap.com/#v=
  1&campusid=171&sharepoitype=identifier&sharepoi=WA143\nModule: M3 Living a
- nd Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhu
+ nd Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhu
  is.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=WA143
@@ -109,7 +109,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:285c34b7a95bff480e0c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270211T084500
 DTEND;TZID=Europe/Amsterdam:20270211T103000
 SUMMARY:IPS – Werkcollege
@@ -117,7 +117,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -125,7 +125,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3f2b9f056f5177446533@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270211T104500
 DTEND;TZID=Europe/Amsterdam:20270211T123000
 SUMMARY:IPS – Werkcollege
@@ -133,7 +133,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -141,7 +141,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:085daf213ad1971e7e14@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270212T134500
 DTEND;TZID=Europe/Amsterdam:20270212T173000
 SUMMARY:IPS – Practicum
@@ -149,7 +149,7 @@ LOCATION:ZI Westzaal
 DESCRIPTION:Introduction to Physical Systems (202000968)\nPracticum\nTeache
  rs: G.J.M. Krijnen\, V. Groenhuis\nMap ZI Westzaal: https://use.mazemap.co
  m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA220\nModule: M3 Li
- ving and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vg
+ ving and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vg
  roenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA220
@@ -157,7 +157,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b6b908744a6c02b08a61@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270216T134500
 DTEND;TZID=Europe/Amsterdam:20270216T153000
 SUMMARY:IPS – Hoorcollege
@@ -165,7 +165,7 @@ LOCATION:HR N109
 DESCRIPTION:Introduction to Physical Systems (202000968)\nHoorcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap HR N109: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=HCN109\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
@@ -173,7 +173,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:752d04fbc0680f53a660@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270218T084500
 DTEND;TZID=Europe/Amsterdam:20270218T103000
 SUMMARY:IPS – Werkcollege
@@ -181,7 +181,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -189,7 +189,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1fe687a0a0679c79c0a0@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270218T104500
 DTEND;TZID=Europe/Amsterdam:20270218T123000
 SUMMARY:IPS – Werkcollege
@@ -197,7 +197,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -205,7 +205,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:50f28420194987cfd242@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270302T154500
 DTEND;TZID=Europe/Amsterdam:20270302T173000
 SUMMARY:IPS – Hoorcollege
@@ -213,7 +213,7 @@ LOCATION:HR N109
 DESCRIPTION:Introduction to Physical Systems (202000968)\nHoorcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap HR N109: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=HCN109\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
@@ -221,7 +221,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a800c5be91ecef2a1d87@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270304T084500
 DTEND;TZID=Europe/Amsterdam:20270304T103000
 SUMMARY:IPS – Werkcollege
@@ -229,7 +229,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -237,7 +237,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d272adef9765af203e60@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270304T104500
 DTEND;TZID=Europe/Amsterdam:20270304T123000
 SUMMARY:IPS – Werkcollege
@@ -245,7 +245,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -253,7 +253,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:95343671a3cb48b89a43@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270310T104500
 DTEND;TZID=Europe/Amsterdam:20270310T123000
 SUMMARY:IPS – Hoorcollege
@@ -261,7 +261,7 @@ LOCATION:HR N109
 DESCRIPTION:Introduction to Physical Systems (202000968)\nHoorcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap HR N109: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=HCN109\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
@@ -269,7 +269,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5a46df2f40b4495124d1@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270311T084500
 DTEND;TZID=Europe/Amsterdam:20270311T103000
 SUMMARY:IPS – Werkcollege
@@ -277,7 +277,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -285,7 +285,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6be38a392823a3194ff2@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270311T104500
 DTEND;TZID=Europe/Amsterdam:20270311T123000
 SUMMARY:IPS – Werkcollege
@@ -293,7 +293,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -301,20 +301,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7c6ab13ba5fd94cb3d52@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270312T084500
 DTEND;TZID=Europe/Amsterdam:20270312T123000
 SUMMARY:IPS – Practicum
 LOCATION:
 DESCRIPTION:Introduction to Physical Systems (202000968)\nPracticum\nTeache
  rs: G.J.M. Krijnen\, V. Groenhuis\nNote: Thuis-lab\nModule: M3 Living and 
- Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.
+ Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.
  github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:23c3cc80fcdd70288d68@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270316T134500
 DTEND;TZID=Europe/Amsterdam:20270316T153000
 SUMMARY:IPS – Hoorcollege
@@ -322,7 +322,7 @@ LOCATION:HR N109
 DESCRIPTION:Introduction to Physical Systems (202000968)\nHoorcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap HR N109: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=HCN109\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
@@ -330,7 +330,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ccbf85e6d468227fa908@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270318T084500
 DTEND;TZID=Europe/Amsterdam:20270318T103000
 SUMMARY:IPS – Werkcollege
@@ -338,7 +338,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -346,7 +346,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8a0c706d39294807584c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270318T104500
 DTEND;TZID=Europe/Amsterdam:20270318T123000
 SUMMARY:IPS – Werkcollege
@@ -354,7 +354,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -362,7 +362,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:da956303cab41551570e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270322T154500
 DTEND;TZID=Europe/Amsterdam:20270322T173000
 SUMMARY:IPS – Hoorcollege
@@ -370,7 +370,7 @@ LOCATION:HR N109
 DESCRIPTION:Introduction to Physical Systems (202000968)\nHoorcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap HR N109: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=HCN109\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCN109
@@ -378,7 +378,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3c6b83d39cec3798e775@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270323T134500
 DTEND;TZID=Europe/Amsterdam:20270323T153000
 SUMMARY:IPS – Werkcollege
@@ -386,7 +386,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -394,7 +394,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:50b7bf98cc72d15cc5ac@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270323T154500
 DTEND;TZID=Europe/Amsterdam:20270323T173000
 SUMMARY:IPS – Werkcollege
@@ -402,7 +402,7 @@ LOCATION:ZI A138
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap ZI A138: https://use.mazemap.com/
  #v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA138\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA138
@@ -410,7 +410,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c773dcc93984fba3f880@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270324T084500
 DTEND;TZID=Europe/Amsterdam:20270324T123000
 SUMMARY:IPS – Werkcollege
@@ -418,7 +418,7 @@ LOCATION:HT 900
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap HT 900: https://use.mazemap.com/#
  v=1&campusid=171&sharepoitype=identifier&sharepoi=HCT900\nModule: M3 Livin
- g and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroe
+ g and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroe
  nhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCT900
@@ -426,7 +426,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2a98aae7e892ee6efb3b@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270325T134500
 DTEND;TZID=Europe/Amsterdam:20270325T173000
 SUMMARY:IPS – Werkcollege
@@ -434,7 +434,7 @@ LOCATION:HT 900
 DESCRIPTION:Introduction to Physical Systems (202000968)\nWerkcollege\nTeac
  hers: G.J.M. Krijnen\, V. Groenhuis\nMap HT 900: https://use.mazemap.com/#
  v=1&campusid=171&sharepoitype=identifier&sharepoi=HCT900\nModule: M3 Livin
- g and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroe
+ g and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroe
  nhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCT900
@@ -442,7 +442,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:163835af500cebdc616b@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270330T134500
 DTEND;TZID=Europe/Amsterdam:20270330T173000
 SUMMARY:IPS – Practicum
@@ -450,7 +450,7 @@ LOCATION:ZI Westzaal
 DESCRIPTION:Introduction to Physical Systems (202000968)\nPracticum\nTeache
  rs: G.J.M. Krijnen\, V. Groenhuis\nMap ZI Westzaal: https://use.mazemap.co
  m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA220\nModule: M3 Li
- ving and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vg
+ ving and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vg
  roenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA220
@@ -458,7 +458,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:57206739050a8208b626@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270405T153000
 DTEND;TZID=Europe/Amsterdam:20270405T170000
 SUMMARY:IPS – Toets Chromebook
@@ -466,7 +466,7 @@ LOCATION:Therm 1
 DESCRIPTION:Introduction to Physical Systems (202000968)\nToets Chromebook\
  nTeachers: G.J.M. Krijnen\, V. Groenhuis\nMap Therm 1: https://use.mazemap
  .com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=TM103\nModule: M3 
- Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://
+ Living and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://
  vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=TM103
@@ -474,7 +474,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3caaea155b67dfe8cbb0@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270408T134500
 DTEND;TZID=Europe/Amsterdam:20270408T153000
 SUMMARY:IPS – Toets Inzage
@@ -482,7 +482,7 @@ LOCATION:CR 2G
 DESCRIPTION:Introduction to Physical Systems (202000968)\nToets Inzage\nTea
  chers: G.J.M. Krijnen\, V. Groenhuis\nMap CR 2G: https://use.mazemap.com/#
  v=1&campusid=171&sharepoitype=identifier&sharepoi=CRC2173\nModule: M3 Livi
- ng and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 2026. https://vgro
+ ng and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 2026. https://vgro
  enhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2173
@@ -490,7 +490,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e2e171bacf1d270c2c76@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270415T134500
 DTEND;TZID=Europe/Amsterdam:20270415T173000
 SUMMARY:IPS – Practicum
@@ -498,7 +498,7 @@ LOCATION:ZI Westzaal
 DESCRIPTION:Introduction to Physical Systems (202000968)\nPracticum\nTeache
  rs: G.J.M. Krijnen\, V. Groenhuis\nMap ZI Westzaal: https://use.mazemap.co
  m/#v=1&campusid=171&sharepoitype=identifier&sharepoi=ZIA220\nNote: Resit\n
- Module: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 202
+ Module: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 202
  6. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=ZIA220
@@ -506,7 +506,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1dfb91a3302879c6383c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270416T153000
 DTEND;TZID=Europe/Amsterdam:20270416T170000
 SUMMARY:IPS – Toets Chromebook
@@ -514,7 +514,7 @@ LOCATION:NH 207
 DESCRIPTION:Introduction to Physical Systems (202000968)\nToets Chromebook\
  nTeachers: G.J.M. Krijnen\, V. Groenhuis\nMap NH 207: https://use.mazemap.
  com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=HCNH207\nNote: Resi
- t\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 09 Dec 
+ t\nModule: M3 Living and Working Tomorrow\nFrom TimeEdit\, updated 14 Dec 
  2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCNH207

@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dd6b43d86765ae65093c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260908T154500
 DTEND;TZID=Europe/Amsterdam:20260908T173000
 SUMMARY:ProfDev – Hoorcollege
@@ -38,14 +38,14 @@ DESCRIPTION:Professional Development M5A (202400434)\nHoorcollege\nTeachers
  : R.B.M. Oumenad\nMap HB 2F: https://use.mazemap.com/#v=1&campusid=171&sha
  repoitype=identifier&sharepoi=CRB2011\nNote: Only for minor students\nModu
  le: M5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 
- 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2011
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:83aa69bfd77e25eef29a@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261105T084500
 DTEND;TZID=Europe/Amsterdam:20261105T123000
 SUMMARY:ProfDev – Presentatie(s)
@@ -53,7 +53,7 @@ LOCATION:RA 2334
 DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
  ers: R.B.M. Oumenad\nMap RA 2334: https://use.mazemap.com/#v=1&campusid=17
  1&sharepoitype=identifier&sharepoi=RA2334\nModule: M5A Smart Technology\, 
- M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroen
+ M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroen
  huis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2334
@@ -61,7 +61,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:89ebcccbfc29c5f97803@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261105T134500
 DTEND;TZID=Europe/Amsterdam:20261105T173000
 SUMMARY:ProfDev – Presentatie(s)
@@ -70,7 +70,7 @@ DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
  ers: R.B.M. Oumenad\nMap RA 3237: https://use.mazemap.com/#v=1&campusid=17
  1&sharepoitype=identifier&sharepoi=RA3237\nMap RA 3334: https://use.mazema
  p.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA3334\nModule: M
- 5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 09 De
+ 5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 14 De
  c 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA3237

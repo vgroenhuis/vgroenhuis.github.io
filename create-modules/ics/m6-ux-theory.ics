@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:725606e87aa299ed2cd8@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20270129T084500
 DTEND;TZID=Europe/Amsterdam:20270129T173000
 SUMMARY:UX Theory – Presentatie(s)
@@ -43,7 +43,7 @@ DESCRIPTION:UX Theory (202600108)\nDesResUX Project 202400411\, DesResUX Pr
  ap SP 4: https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier
  &sharepoi=SPC106\nMap SP 5: https://use.mazemap.com/#v=1&campusid=171&shar
  epoitype=identifier&sharepoi=SPC110\nModule: M6 Interaction Design\nFrom T
- imeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ imeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=SPC101
 TRANSP:OPAQUE

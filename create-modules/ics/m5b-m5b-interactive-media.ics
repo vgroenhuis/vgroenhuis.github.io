@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:27246a48281a1558f4a5@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260831T094500
 DTEND;TZID=Europe/Amsterdam:20260831T123000
 SUMMARY:M5B Interactive Media – Hoorcollege
@@ -37,7 +37,7 @@ LOCATION:OH 115
 DESCRIPTION:M5B Interactive Media (202600255)\nHoorcollege\nTeachers: T.S.L
  . Bergsma\nMap OH 115: https://use.mazemap.com/#v=1&campusid=171&sharepoit
  ype=identifier&sharepoi=HCOH115\nNote: Kick-off\nModule: M5B Interactive M
- edia\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/cr
+ edia\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/cr
  eate-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH115
@@ -45,7 +45,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:03535b5bc4db77e2cbda@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261007T124500
 DTEND;TZID=Europe/Amsterdam:20261007T133000
 SUMMARY:M5B Interactive Media – Overig onderwijs
@@ -53,7 +53,7 @@ LOCATION:OH 111
 DESCRIPTION:M5B Interactive Media (202600255)\nOverig onderwijs\nMap OH 111
  : https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&sharep
  oi=HCOH111\nNote: CRITEEC Panel meeting\nModule: M5B Interactive Media\nFr
- om TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-mod
+ om TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-mod
  ules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=HCOH111

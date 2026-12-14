@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ebaa2385f5c3cbb4851e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260907T084500
 DTEND;TZID=Europe/Amsterdam:20260907T103000
 SUMMARY:ProfDev – Hoorcollege
@@ -37,7 +37,7 @@ LOCATION:RA 1501
 DESCRIPTION:Professional Development M5A (202400434)\nHoorcollege\nTeachers
  : P. Tuinman\, R.B.M. Oumenad\nMap RA 1501: https://use.mazemap.com/#v=1&c
  ampusid=171&sharepoitype=identifier&sharepoi=RA1501\nModule: M5A Smart Tec
- hnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io
+ hnology\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io
  /create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA1501
@@ -45,7 +45,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:dd6b43d86765ae65093c@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260908T154500
 DTEND;TZID=Europe/Amsterdam:20260908T173000
 SUMMARY:ProfDev – Hoorcollege
@@ -54,14 +54,14 @@ DESCRIPTION:Professional Development M5A (202400434)\nHoorcollege\nTeachers
  : R.B.M. Oumenad\nMap HB 2F: https://use.mazemap.com/#v=1&campusid=171&sha
  repoitype=identifier&sharepoi=CRB2011\nNote: Only for minor students\nModu
  le: M5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 
- 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2011
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b92d78b7c6a20bf5ccbd@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260914T084500
 DTEND;TZID=Europe/Amsterdam:20260914T103000
 SUMMARY:ProfDev – Hoorcollege
@@ -69,7 +69,7 @@ LOCATION:CR 2N
 DESCRIPTION:Professional Development M5A (202400434)\nHoorcollege\nTeachers
  : P. Tuinman\, R.B.M. Oumenad\nMap CR 2N: https://use.mazemap.com/#v=1&cam
  pusid=171&sharepoitype=identifier&sharepoi=CRC2186\nModule: M5A Smart Tech
- nology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.io/
+ nology\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.io/
  create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRC2186
@@ -77,55 +77,55 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:85d6a74e89b415e1a059@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260921T104500
 DTEND;TZID=Europe/Amsterdam:20260921T123000
 SUMMARY:ProfDev – Zelfstudie geen begeleiding
 LOCATION:**No Room Required
 DESCRIPTION:Professional Development M5A (202400434)\nZelfstudie geen begel
  eiding\nTeachers: *Unsupervised\nModule: M5A Smart Technology\nFrom TimeEd
- it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ it\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1bb18a077c1bca4ce461@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20260928T104500
 DTEND;TZID=Europe/Amsterdam:20260928T123000
 SUMMARY:ProfDev – Zelfstudie geen begeleiding
 LOCATION:**No Room Required
 DESCRIPTION:Professional Development M5A (202400434)\nZelfstudie geen begel
  eiding\nTeachers: *Unsupervised\nModule: M5A Smart Technology\nFrom TimeEd
- it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ it\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8aee47c96519efd594c4@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261005T104500
 DTEND;TZID=Europe/Amsterdam:20261005T123000
 SUMMARY:ProfDev – Zelfstudie geen begeleiding
 LOCATION:**No Room Required
 DESCRIPTION:Professional Development M5A (202400434)\nZelfstudie geen begel
  eiding\nTeachers: *Unsupervised\nModule: M5A Smart Technology\nFrom TimeEd
- it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ it\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fdc5cedb784b087e5d7a@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261013T084500
 DTEND;TZID=Europe/Amsterdam:20261013T103000
 SUMMARY:ProfDev – Zelfstudie geen begeleiding
 LOCATION:**No Room Required
 DESCRIPTION:Professional Development M5A (202400434)\nZelfstudie geen begel
  eiding\nTeachers: *Unsupervised\nModule: M5A Smart Technology\nFrom TimeEd
- it\, updated 09 Dec 2026. https://vgroenhuis.github.io/create-modules/
+ it\, updated 14 Dec 2026. https://vgroenhuis.github.io/create-modules/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4cec0546325147e63b3a@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261019T084500
 DTEND;TZID=Europe/Amsterdam:20261019T123000
 SUMMARY:ProfDev – Presentatie(s)
@@ -133,7 +133,7 @@ LOCATION:HB 2E
 DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
  ers: P. Tuinman\, R.B.M. Oumenad\nMap HB 2E: https://use.mazemap.com/#v=1&
  campusid=171&sharepoitype=identifier&sharepoi=CRB2009\nModule: M5A Smart T
- echnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ echnology\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.
  io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2009
@@ -141,7 +141,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7a5fcd54ca0d9bb5df7e@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261020T084500
 DTEND;TZID=Europe/Amsterdam:20261020T173000
 SUMMARY:ProfDev – Presentatie(s)
@@ -149,7 +149,7 @@ LOCATION:HB 2B
 DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
  ers: P. Tuinman\, R.B.M. Oumenad\nMap HB 2B: https://use.mazemap.com/#v=1&
  campusid=171&sharepoitype=identifier&sharepoi=CRB2003\nModule: M5A Smart T
- echnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ echnology\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.
  io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2003
@@ -157,7 +157,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:92387a7ac1ddb2c73515@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261021T134500
 DTEND;TZID=Europe/Amsterdam:20261021T173000
 SUMMARY:ProfDev – Presentatie(s)
@@ -165,7 +165,7 @@ LOCATION:HB 2E
 DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
  ers: P. Tuinman\, R.B.M. Oumenad\nMap HB 2E: https://use.mazemap.com/#v=1&
  campusid=171&sharepoitype=identifier&sharepoi=CRB2009\nModule: M5A Smart T
- echnology\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroenhuis.github.
+ echnology\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroenhuis.github.
  io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=CRB2009
@@ -173,7 +173,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:83aa69bfd77e25eef29a@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261105T084500
 DTEND;TZID=Europe/Amsterdam:20261105T123000
 SUMMARY:ProfDev – Presentatie(s)
@@ -181,7 +181,7 @@ LOCATION:RA 2334
 DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
  ers: R.B.M. Oumenad\nMap RA 2334: https://use.mazemap.com/#v=1&campusid=17
  1&sharepoitype=identifier&sharepoi=RA2334\nModule: M5A Smart Technology\, 
- M5B Interactive Media\nFrom TimeEdit\, updated 09 Dec 2026. https://vgroen
+ M5B Interactive Media\nFrom TimeEdit\, updated 14 Dec 2026. https://vgroen
  huis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA2334
@@ -189,7 +189,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:89ebcccbfc29c5f97803@vgroenhuis.github.io
-DTSTAMP:20261211T123407Z
+DTSTAMP:20261214T164900Z
 DTSTART;TZID=Europe/Amsterdam:20261105T134500
 DTEND;TZID=Europe/Amsterdam:20261105T173000
 SUMMARY:ProfDev – Presentatie(s)
@@ -198,7 +198,7 @@ DESCRIPTION:Professional Development M5A (202400434)\nPresentatie(s)\nTeach
  ers: R.B.M. Oumenad\nMap RA 3237: https://use.mazemap.com/#v=1&campusid=17
  1&sharepoitype=identifier&sharepoi=RA3237\nMap RA 3334: https://use.mazema
  p.com/#v=1&campusid=171&sharepoitype=identifier&sharepoi=RA3334\nModule: M
- 5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 09 De
+ 5A Smart Technology\, M5B Interactive Media\nFrom TimeEdit\, updated 14 De
  c 2026. https://vgroenhuis.github.io/create-modules/
 URL:https://use.mazemap.com/#v=1&campusid=171&sharepoitype=identifier&share
  poi=RA3237
