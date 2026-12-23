@@ -9,9 +9,9 @@
   const tag = document.currentScript;
   if (!tag || window.self !== window.top) return;  // not inside other pages' frames
   // On GitHub Pages this file is a copy at the same address (vgroenhuis.github.io/feedback/widget.js), never loaded from
-  // CloSer: those pages share a browser origin with the chess admin's GitHub token. Visits are reported there too.
+  // cls: those pages share a browser origin with the chess admin's GitHub token. Visits are reported there too.
   const outside = location.hostname === "vgroenhuis.github.io";
-  const api = outside ? "https://closer.ram.eemcs.utwente.nl/feedback/api/" : new URL("api/", tag.src);
+  const api = outside ? "https://cls.eemcs.utwente.nl/feedback/api/" : new URL("api/", tag.src);
   // The address, with only ?id= and ?e= (which demo or experiment): other parameters can hold keys.
   const here = () => {
     const q = new URLSearchParams(location.search), keep = new URLSearchParams();
